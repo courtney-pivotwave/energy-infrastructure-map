@@ -2522,6 +2522,36 @@
     "EnergySecurity"
    ],
    "reply_to": null
+  },
+  {
+   "id": "2026-11-29-digest",
+   "created": "2026-11-29",
+   "type": "digest",
+   "text": "Quiet 24 hours: no new attack on energy infrastructure since the Nov 26 Jazan refinery strike. Brent holds its first November weekly gain at $95.44/bbl; US diesel eased to $5.70/gal. OPEC+ meets today to set 2027 output quotas.",
+   "url": "https://strategicenergymap.org/",
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "OilPrices",
+    "Diesel"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-11-29-explainer-ras-al-juaymah-terminal",
+   "created": "2026-11-29",
+   "type": "explainer",
+   "text": "Saudi Arabia's Ras al-Ju'aymah is Aramco's top LPG export terminal, but has shipped none since a February pipeline failure. It and Ras Tanura loaded 12 million barrels of crude in a day on Sep 21 (Kpler).",
+   "url": "https://strategicenergymap.org/facilities/ras-al-juaymah-terminal/",
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "SaudiArabia",
+    "Tankers"
+   ],
+   "reply_to": null
   }
  ]
 }

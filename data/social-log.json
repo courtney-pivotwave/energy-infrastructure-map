@@ -2614,6 +2614,23 @@
     "at": "2026-11-28T18:58:11.390Z",
     "media": "daily-board"
    }
+  },
+  "2026-11-28-explainer-abqaiq-processing-plant": {
+   "x": {
+    "id": "2126993856764023043",
+    "at": "2026-11-29T10:57:07.958Z",
+    "media": "asset-card"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n3h2nxxurz2x",
+    "cid": "bafyreibgiwafk3wkdh6ybw4bhmhy2urmqf6e3c7ydmfigm7bzxfsjnftfm",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n3h2nxxurz2x",
+     "cid": "bafyreibgiwafk3wkdh6ybw4bhmhy2urmqf6e3c7ydmfigm7bzxfsjnftfm"
+    },
+    "at": "2026-11-29T10:57:14.160Z",
+    "media": "asset-card"
+   }
   }
  }
 }

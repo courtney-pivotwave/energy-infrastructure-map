@@ -2648,6 +2648,23 @@
     "at": "2026-11-29T19:14:52.903Z",
     "media": "daily-board"
    }
+  },
+  "2026-11-29-explainer-ras-al-juaymah-terminal": {
+   "x": {
+    "id": "2127356388066177474",
+    "at": "2026-11-30T10:57:42.175Z",
+    "media": "asset-card"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n3jl5rwmxg2w",
+    "cid": "bafyreicncmxvliyichgvcjwa2s5qoscvnzxs7jgfogivagfkow3sof5dam",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n3jl5rwmxg2w",
+     "cid": "bafyreicncmxvliyichgvcjwa2s5qoscvnzxs7jgfogivagfkow3sof5dam"
+    },
+    "at": "2026-11-30T10:57:44.252Z",
+    "media": "asset-card"
+   }
   }
  }
 }

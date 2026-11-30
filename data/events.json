@@ -66,7 +66,7 @@
    "id": "2026-11-27-brent-weekly-gain-jizan-hormuz",
    "date": "2026-11-27",
    "title": "Brent settles at $95.44, logs first November weekly gain, after Jazan refinery strike",
-   "summary": "Brent crude futures settled down $1.13 (1.2%) at $95.44/bbl on 27 November in a holiday-shortened session, but still posted their first weekly gain in November, up about 3% (confirmed settlement, per CNBC/Reuters). WTI settled at $83.08, down about 1% from the prior settlement (no Thursday close for the US Thanksgiving holiday). The market continued to price in the Houthi strike that killed a worker and halted some operations at Aramco's Jazan refinery on 26 November, plus continuing Iranian attacks on Hormuz-area shipping; OPEC+ was reported set to keep Q1 2027 output targets unchanged at its Sunday meeting.",
+   "summary": "Brent crude futures settled down $1.13 (1.2%) at $95.44/bbl on 27 November in a holiday-shortened session, but still posted their first weekly gain in November, up about 3% (confirmed settlement, per CNBC/Reuters). WTI settled at $83.08, down about 1% from the prior settlement (no Thursday close for the US Thanksgiving holiday). The market continued to price in the Houthi strike that killed a worker and halted some operations at Aramco's Jazan refinery on 26 November, plus continuing Iranian attacks on Hormuz-area shipping; OPEC+'s Sunday (29 Nov) meeting was expected to set 2027 output targets. Correction (30 Nov): the meeting ended without new 2027 quotas, deferring that decision to June 2027 — see the 29 November OPEC+ event.",
    "category": "market",
    "severity": "medium",
    "coords": null,
@@ -75,11 +75,17 @@
     "strait-of-hormuz"
    ],
    "confidence": "confirmed",
+   "updated": "2026-11-30",
    "sources": [
     {
      "name": "CNBC — Brent oil posts weekly gain on Middle East supply fears",
      "url": "https://www.cnbc.com/2026/11/27/brent-oil-wti-hormuz-middle-east.html",
      "date": "2026-11-27"
+    },
+    {
+     "name": "CNBC — Oil prices: Brent, WTI set for first monthly decline since June",
+     "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
+     "date": "2026-11-30"
     }
    ]
   },

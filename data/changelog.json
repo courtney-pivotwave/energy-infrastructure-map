@@ -1,6 +1,17 @@
 {
  "entries": [
   {
+   "date": "2026-11-30",
+   "kind": "data",
+   "headline": "OPEC+ punts 2027 oil quotas to June; Iran claims third Hormuz mine strike",
+   "changes": [
+    "OPEC+'s Nov 29 meeting ended without new 2027 production quotas after a dispute with Iraq over capacity assessments; the decision moves to a June 6, 2027 meeting, and current output levels stay unchanged for now.",
+    "Iran's navy said a tanker caught fire after hitting a mine in the Strait of Hormuz on Nov 30, the third such claim in about a week (unverified); CENTCOM said it destroyed an Iranian drone boat laying mines and denied other Iranian claims.",
+    "The Saudi-led coalition and the Houthis traded strikes and threats on Nov 29: the coalition said it intercepted a missile aimed at Riyadh and struck a launch site tied to the Jazan refinery attack, and the Houthis vowed to target Jeddah and other Saudi Red Sea ports (all unverified claims; no attack on those ports reported).",
+    "Refreshed the Strait of Hormuz status summary and sources to current reporting."
+   ]
+  },
+  {
    "date": "2026-11-29",
    "kind": "data",
    "headline": "Quiet day: Iran vows to keep contesting the Hormuz blockade, OPEC+ meets on 2027 quotas",

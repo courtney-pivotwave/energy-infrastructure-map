@@ -1,8 +1,67 @@
 {
- "updated": "2026-11-29",
- "situation_headline": "No major new attack since the Jazan refinery strike on Nov 26: Brent held its first November weekly gain at $95.44 on Nov 27. The Hormuz blockade standoff continues; OPEC+ meets Nov 29 to set 2027 output quotas.",
+ "updated": "2026-11-30",
+ "situation_headline": "OPEC+'s Nov 29 meeting ended without new 2027 quotas, deferring the decision to June 2027 after a dispute with Iraq. Iran's navy claimed a third tanker hit a mine in Hormuz on Nov 30 (unverified); CENTCOM said it destroyed a mine-laying drone boat.",
  "situation_summary": "US-Israeli strikes on Iran on 28 February 2026 set off a regional war. Iran closed the Strait of Hormuz, and it has not reopened to normal traffic, cutting off most Gulf oil and LNG exports; the IEA calls it the largest supply disruption in oil-market history. Retaliatory strikes damaged Gulf energy assets: Qatar lost ~17% of its LNG capacity for 3-5 years at Ras Laffan, Israel hit South Pars, and Saudi (Ras Tanura, SAMREF, Abqaiq, Jazan), Emirati (Fujairah, Shah, Habshan) and Kuwaiti (Mina al-Ahmadi) facilities were hit. An 8 April ceasefire and a 17 June US-Iran MoU briefly revived traffic and pushed oil back to pre-war levels, but the truce collapsed on 7-8 July. Since then the US has blockaded Iranian ports (from 14 July), Iran runs a permit-and-toll regime, and tanker attacks continue. The second front is the Red Sea: the Houthis declared a ban on Saudi shipping from 20 July, struck tankers and the Jazan refinery, and seized Mocha on 10 September. Drones from Iraq hit Abqaiq (27 July) and shut the East-West bypass pipeline (10-11 September); it restarted at reduced rates around 22 September and by 28 September flows had recovered to roughly 3.5 mb/d, about half its 7 mb/d capacity. Saudi Arabia has also offset the outage by selling roughly 60 million barrels for ship-to-ship transfer at Sohar, Oman, pushing STS capacity there and at Fujairah to its limit and tightening the VLCC market. In the Black Sea, Ukrainian strikes on Russian ports and refineries (Baltic ports in March, Novorossiysk/CPC, Tuapse, Moscow) and Turkey briefly halted Novorossiysk-bound transit permits in early August before resuming them two days later. Policy responses include a record 400 mb IEA stock release (US 172 mb), the UAE's exit from OPEC (1 May) and US consideration of diesel export curbs. US LNG exports are at records as new trains start up (Golden Pass, Corpus Christi Stage 3), and Panama Canal and Trans Mountain flows to Asia have risen. As of 1 October Brent was around $99-100 (pre-crisis ~$72.5) and TTF ~€73/MWh (pre-crisis ~€32). Iran offered at the UN to reopen the strait within a week if the US lifted its naval blockade; Trump rejected the offer on 26 September. By late September, JPMorgan and Goldman Sachs estimated regional oil flows had recovered close to pre-war volumes even as tanker attacks and reporting gaps persist, while Trump and Iran continued trading claims over sanctions relief and the sequencing of any reopening.",
  "events": [
+  {
+   "id": "2026-11-30-irgc-third-tanker-mine-hormuz",
+   "date": "2026-11-30",
+   "title": "Iran's navy claims third tanker hit mine in Hormuz; US says it destroyed mine-laying drone boat",
+   "summary": "Iran's Revolutionary Guard Corps said a tanker caught fire and was abandoned early on 30 November after hitting a naval mine in the Strait of Hormuz's southern waters off Oman's Ghanam (Umm al-Ghanam) Island, the third such mine claim by Iran's navy in about a week; Tasnim said the vessel was one of three tankers that had entered a \"prohibited area\" with navigation systems off, and that the other two turned back (Iranian state media claims, unverified — no vessel name, flag or independent confirmation found this run). US Central Command said on 29 November it struck an Iranian unmanned surface vessel attempting to lay mines in the strait and that primary transit routes remain clear of mines, and separately denied Iranian navy claims that US forces had seized two Iranian tankers (CENTCOM statements, unverified). Iran's army commander, Amir Hatami, repeated that the strait will stay closed until Iran's conditions are met (unverified). A JMIC advisory cited by CNBC recorded 109 Hormuz crossings in the 72 hours to 29 November, versus a roughly 138-a-day pre-war average (reported).",
+   "category": "shipping",
+   "severity": "medium",
+   "coords": [26.2, 56.48],
+   "assets": ["strait-of-hormuz"],
+   "confidence": "unverified",
+   "sources": [
+    {
+     "name": "CNBC — Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
+     "url": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html",
+     "date": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-houthis-vow-target-saudi-red-sea-ports",
+   "date": "2026-11-29",
+   "title": "Saudi-led coalition strikes Houthi targets; Houthis vow to target Jeddah, other Red Sea ports",
+   "summary": "The Saudi-led coalition said it intercepted a Houthi ballistic missile aimed at Riyadh on 29 November and destroyed a missile-launch platform in Yemen's Saada governorate that it said had been used to attack Aramco's Jazan refinery, and it warned civilians to leave the Yemeni Red Sea port of Ras Isa (coalition claims via spokesman Turki al-Maliki, unverified). Houthi military spokesman Yahya Saree said on X that the group would target the port of Jeddah and all Saudi Red Sea ports in response (Houthi claim, unverified); no attack on those ports has been reported. Those ports, along with Yanbu, are among the bypass routes used to move Saudi crude around the Strait of Hormuz, so a materialized attack would be energy-relevant.",
+   "category": "military",
+   "severity": "medium",
+   "coords": null,
+   "assets": ["jazan-refinery", "yanbu-terminal"],
+   "confidence": "unverified",
+   "sources": [
+    {
+     "name": "CNBC — Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports",
+     "url": "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html",
+     "date": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-opec-defers-2027-quotas",
+   "date": "2026-11-29",
+   "title": "OPEC+ defers 2027 output-quota decision to June after dispute with Iraq",
+   "summary": "OPEC+'s 29 November ministerial meeting ended without new 2027 production quotas: the group endorsed a Maximum Sustainable Production Capacity (MSC) assessment as the reference for setting 2027 baselines, but after Iraq and Kazakhstan pushed for higher allocations tied to their own capacity estimates, the group pushed the quota decision to its 43rd ministerial meeting on 6 June 2027 (or earlier, market conditions permitting), with further MSC deliberation due to conclude by end-March 2027. The seven core members (including Saudi Arabia, Russia and Iraq) kept existing output levels unchanged for now (confirmed; CNBC, Upstox).",
+   "category": "policy",
+   "severity": "medium",
+   "coords": null,
+   "assets": [],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "CNBC — Oil prices: Brent, WTI set for first monthly decline since June",
+     "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
+     "date": "2026-11-30"
+    },
+    {
+     "name": "Upstox — OPEC+ fails to agree on 2027 output levels, defers decision to June",
+     "url": "https://upstox.com/news/business-news/latest-updates/opec-fails-to-agree-on-2027-output-levels-defers-decision-to-june/article-204138",
+     "date": "2026-11-29"
+    }
+   ]
+  },
   {
    "id": "2026-11-27-brent-weekly-gain-jizan-hormuz",
    "date": "2026-11-27",

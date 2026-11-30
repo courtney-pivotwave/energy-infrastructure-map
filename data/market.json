@@ -152,7 +152,7 @@
    ]
   }
  ],
- "note": "Brent posted its first weekly gain in November (+3%) as the Jazan refinery strike and continued Hormuz-area tanker attacks offset supply-surplus expectations; OPEC+ was reported set to hold Q1 2027 output targets steady at its 29 Nov meeting (CNBC).",
+ "note": "Brent posted its first weekly gain in November (+3%) as the Jazan refinery strike and continued Hormuz-area tanker attacks offset supply-surplus expectations. OPEC+'s 29 Nov meeting ended without new 2027 quotas: the group deferred that decision to a 6 June 2027 meeting after a dispute with Iraq over capacity assessments, keeping current output levels unchanged for now (CNBC, Upstox). Both benchmarks were on track for their first monthly decline since June, per CNBC's 30 Nov report, even as Hormuz-area attacks limited the drop; no new settlement had posted as of this run.",
  "note_sources": [
   {
    "name": "CNBC — Brent oil posts weekly gain on Middle East supply fears",
@@ -163,6 +163,16 @@
    "name": "The Jerusalem Post (Reuters) — Houthi attack on Saudi Aramco's Jazan refinery kills worker, halts some operations",
    "url": "https://www.jpost.com/middle-east/article-916252",
    "date": "2026-11-26"
+  },
+  {
+   "name": "CNBC — Oil prices: Brent, WTI set for first monthly decline since June",
+   "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
+   "date": "2026-11-30"
+  },
+  {
+   "name": "Upstox — OPEC+ fails to agree on 2027 output levels, defers decision to June",
+   "url": "https://upstox.com/news/business-news/latest-updates/opec-fails-to-agree-on-2027-output-levels-defers-decision-to-june/article-204138",
+   "date": "2026-11-29"
   }
  ]
 }

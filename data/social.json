@@ -2583,6 +2583,38 @@
     "Diesel"
    ],
    "reply_to": null
+  },
+  {
+   "id": "2026-12-01-digest",
+   "created": "2026-12-01",
+   "type": "digest",
+   "text": "Reuters: Iraq is weighing a pause or exit from OPEC after a Saudi capacity dispute; Baghdad denies it. Houthis claimed a drone strike on a Saudi gas facility Nov 30. Brent settled $95.66/bbl, WTI's worst month since March 2020.",
+   "url": "https://strategicenergymap.org/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Iraq",
+    "OPEC"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-01-explainer-basra-oil-terminal",
+   "created": "2026-12-01",
+   "type": "explainer",
+   "text": "Iraq's Basra Oil Terminal ships nearly all its crude, pre-war capacity ~3.3-3.5M b/d. Exports fell to ~0.1M b/d in May, recovered to ~3.5M b/d by October. Iraq now reportedly weighs leaving OPEC (reported).",
+   "url": "https://strategicenergymap.org/facilities/basra-oil-terminal/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Tankers",
+    "Iraq"
+   ],
+   "reply_to": null
   }
  ]
 }

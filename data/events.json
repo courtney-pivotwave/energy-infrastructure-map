@@ -1,8 +1,44 @@
 {
- "updated": "2026-11-30",
- "situation_headline": "OPEC+'s Nov 29 meeting ended without new 2027 quotas, deferring the decision to June 2027 after a dispute with Iraq. Iran's navy claimed a third tanker hit a mine in Hormuz on Nov 30 (unverified); CENTCOM said it destroyed a mine-laying drone boat.",
+ "updated": "2026-12-01",
+ "situation_headline": "Reuters reported Iraq is weighing a pause or exit from OPEC after a capacity dispute with Saudi Arabia (Baghdad denies it). Houthis claimed a drone strike on a Saudi gas facility on Nov 30.",
  "situation_summary": "US-Israeli strikes on Iran on 28 February 2026 set off a regional war. Iran closed the Strait of Hormuz, and it has not reopened to normal traffic, cutting off most Gulf oil and LNG exports; the IEA calls it the largest supply disruption in oil-market history. Retaliatory strikes damaged Gulf energy assets: Qatar lost ~17% of its LNG capacity for 3-5 years at Ras Laffan, Israel hit South Pars, and Saudi (Ras Tanura, SAMREF, Abqaiq, Jazan), Emirati (Fujairah, Shah, Habshan) and Kuwaiti (Mina al-Ahmadi) facilities were hit. An 8 April ceasefire and a 17 June US-Iran MoU briefly revived traffic and pushed oil back to pre-war levels, but the truce collapsed on 7-8 July. Since then the US has blockaded Iranian ports (from 14 July), Iran runs a permit-and-toll regime, and tanker attacks continue. The second front is the Red Sea: the Houthis declared a ban on Saudi shipping from 20 July, struck tankers and the Jazan refinery, and seized Mocha on 10 September. Drones from Iraq hit Abqaiq (27 July) and shut the East-West bypass pipeline (10-11 September); it restarted at reduced rates around 22 September and by 28 September flows had recovered to roughly 3.5 mb/d, about half its 7 mb/d capacity. Saudi Arabia has also offset the outage by selling roughly 60 million barrels for ship-to-ship transfer at Sohar, Oman, pushing STS capacity there and at Fujairah to its limit and tightening the VLCC market. In the Black Sea, Ukrainian strikes on Russian ports and refineries (Baltic ports in March, Novorossiysk/CPC, Tuapse, Moscow) and Turkey briefly halted Novorossiysk-bound transit permits in early August before resuming them two days later. Policy responses include a record 400 mb IEA stock release (US 172 mb), the UAE's exit from OPEC (1 May) and US consideration of diesel export curbs. US LNG exports are at records as new trains start up (Golden Pass, Corpus Christi Stage 3), and Panama Canal and Trans Mountain flows to Asia have risen. As of 1 October Brent was around $99-100 (pre-crisis ~$72.5) and TTF ~€73/MWh (pre-crisis ~€32). Iran offered at the UN to reopen the strait within a week if the US lifted its naval blockade; Trump rejected the offer on 26 September. By late September, JPMorgan and Goldman Sachs estimated regional oil flows had recovered close to pre-war volumes even as tanker attacks and reporting gaps persist, while Trump and Iran continued trading claims over sanctions relief and the sequencing of any reopening.",
  "events": [
+  {
+   "id": "2026-11-30-iraq-opec-exit-report",
+   "date": "2026-11-30",
+   "title": "Reuters: Iraq weighs pause or exit from OPEC amid Saudi capacity dispute; Baghdad, Saudi minister downplay",
+   "summary": "Reuters reported, citing people familiar with the matter, that Iraq is weighing suspending or ending its OPEC membership after a dispute with Saudi Arabia over an independent review of members' production capacity (reported). Iraq's Oil Ministry denied the reports in a post on X. Saudi Energy Minister Prince Abdulaziz bin Salman told CNBC he had not been told Iraq was considering leaving, and said OPEC+ delayed its 2027 output-quota decision to June 2027 because of Middle East security uncertainty rather than the capacity dispute.",
+   "category": "policy",
+   "severity": "medium",
+   "coords": null,
+   "assets": [],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "CNBC — Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
+     "url": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html",
+     "date": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-houthi-gas-facility-drone-strike-claim",
+   "date": "2026-11-30",
+   "title": "Houthis claim drone strike on Saudi gas facility, small fire reported",
+   "summary": "Houthi military spokesman Yahya Saree said the group struck a civilian gas facility in southwestern Saudi Arabia with a drone on 30 November, calling it retaliation for \"Saudi aggression\" (Houthi claim, unverified). A small fire resulted, per CNBC; no casualties were reported, and neither the facility nor its operator was identified by name, so no asset tracked here can be tied to the claim and no independent confirmation was found this run.",
+   "category": "military",
+   "severity": "low",
+   "coords": null,
+   "assets": [],
+   "confidence": "unverified",
+   "sources": [
+    {
+     "name": "CNBC — Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says",
+     "url": "https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html",
+     "date": "2026-11-30"
+    }
+   ]
+  },
   {
    "id": "2026-11-30-irgc-third-tanker-mine-hormuz",
    "date": "2026-11-30",

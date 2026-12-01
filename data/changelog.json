@@ -1,6 +1,17 @@
 {
  "entries": [
   {
+   "date": "2026-12-01",
+   "kind": "data",
+   "headline": "Reuters: Iraq weighs leaving OPEC; Houthis claim strike on Saudi gas facility",
+   "changes": [
+    "Reuters reported Iraq is weighing a pause or exit from OPEC after a dispute with Saudi Arabia over an independent review of members' production capacity; Iraq's Oil Ministry denied the reports, and Saudi Arabia's energy minister said he had not been told Iraq was considering leaving.",
+    "Houthi forces claimed a drone strike on a civilian gas facility in southwestern Saudi Arabia on Nov 30, saying it caused a small fire (unverified; no facility named, no independent confirmation).",
+    "Brent settled at $95.66/bbl and WTI at $82.40/bbl on Nov 30, both logging their first monthly decline since June — WTI's steepest since March 2020, down nearly 21%.",
+    "Re-audited Iraq's Basra Oil Terminal entry; its reference figures still hold."
+   ]
+  },
+  {
    "date": "2026-11-30",
    "kind": "data",
    "headline": "OPEC+ punts 2027 oil quotas to June; Iran claims third Hormuz mine strike",

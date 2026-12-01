@@ -2665,6 +2665,23 @@
     "at": "2026-11-30T10:57:44.252Z",
     "media": "asset-card"
    }
+  },
+  "2026-11-30-digest": {
+   "x": {
+    "id": "2127718823294074926",
+    "at": "2026-12-01T10:57:53.431Z",
+    "media": "daily-board"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n3m3mzzmlt2d",
+    "cid": "bafyreig53a2ricagri24qpjfevwzfnvvr43crzzw4633fj5asvegb2l6ki",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n3m3mzzmlt2d",
+     "cid": "bafyreig53a2ricagri24qpjfevwzfnvvr43crzzw4633fj5asvegb2l6ki"
+    },
+    "at": "2026-12-01T10:57:55.379Z",
+    "media": "daily-board"
+   }
   }
  }
 }

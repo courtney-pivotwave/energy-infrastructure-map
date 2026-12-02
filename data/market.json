@@ -1,11 +1,11 @@
 {
- "as_of": "2026-11-30",
+ "as_of": "2026-12-01",
  "benchmarks": [
   {
    "id": "brent",
    "label": "Brent",
    "unit": "$/bbl",
-   "value": 95.66,
+   "value": 94.79,
    "week_ago": 95.44,
    "pre_crisis": 72.48,
    "peak": {
@@ -13,17 +13,17 @@
     "date": "2026-04-30",
     "note": "Futures intraday wartime high (Wikipedia chronology). Physical Dated Brent (EIA spot via FRED) peaked at $138.21 on 2026-04-07 and was $114.89 on 2026-09-22."
    },
-   "note": "Brent (January contract) rose 22 cents to settle at $95.66/bbl on 30 Nov (CNBC, citing Reuters), even as the benchmark fell more than 18% over November — continued Hormuz-area tanker attacks and the Houthi strike on Aramco's Jazan refinery offset expectations of a supply surplus. week_ago is the 27 Nov settlement, $95.44.",
+   "note": "Brent rose $4.35 (4.81%) to settle at $94.79/bbl on 1 Dec (CNBC, citing Reuters), on renewed Iranian mine claims in the Strait of Hormuz and Houthi attacks near Saudi energy infrastructure; note the front-month contract rolled from January (settled $95.66 on 30 Nov) to February on 1 Dec, so the two settlements aren't directly comparable. week_ago is the 27 Nov settlement, $95.44.",
    "source": {
-    "name": "CNBC — U.S. crude oil posts biggest monthly loss since March 2020",
-    "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
-    "date": "2026-11-30"
+    "name": "CNBC — Oil rises as Mideast disruptions offset ample supply",
+    "url": "https://www.cnbc.com/2026/12/01/oil-mideast-disruptions-supply-wti-brent-hormuz.html",
+    "date": "2026-12-01"
    },
    "extra_sources": [
     {
-     "name": "CNBC — Oil climbs after Houthis say they attacked Saudi refinery",
-     "url": "https://www.cnbc.com/2026/11/25/oil-wti-brent-hormuz-middle-east.html",
-     "date": "2026-11-25"
+     "name": "CNBC — U.S. crude oil posts biggest monthly loss since March 2020",
+     "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
+     "date": "2026-11-30"
     }
    ]
   },
@@ -31,7 +31,7 @@
    "id": "wti",
    "label": "WTI",
    "unit": "$/bbl",
-   "value": 82.40,
+   "value": 86.41,
    "week_ago": 83.08,
    "pre_crisis": 67.02,
    "peak": {
@@ -39,12 +39,19 @@
     "date": "2026-04-07",
     "note": "EIA Cushing spot high via FRED."
    },
-   "note": "WTI (January contract) fell 68 cents to settle at $82.40/bbl on 30 Nov (CNBC, citing Reuters), its biggest monthly loss since March 2020 — down nearly 21% in November. week_ago is the 27 Nov settlement, $83.08.",
+   "note": "WTI rose $4.01 (4.87%) to settle at $86.41/bbl on 1 Dec (CNBC, citing Reuters), after posting its biggest monthly loss since March 2020 in November (down nearly 21%); the rise is attributed to renewed Hormuz mine claims and Houthi attacks near Saudi energy infrastructure. week_ago is the 27 Nov settlement, $83.08.",
    "source": {
-    "name": "CNBC — U.S. crude oil posts biggest monthly loss since March 2020",
-    "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
-    "date": "2026-11-30"
-   }
+    "name": "CNBC — Oil rises as Mideast disruptions offset ample supply",
+    "url": "https://www.cnbc.com/2026/12/01/oil-mideast-disruptions-supply-wti-brent-hormuz.html",
+    "date": "2026-12-01"
+   },
+   "extra_sources": [
+    {
+     "name": "CNBC — U.S. crude oil posts biggest monthly loss since March 2020",
+     "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
+     "date": "2026-11-30"
+    }
+   ]
   },
   {
    "id": "ttf",
@@ -140,8 +147,13 @@
    ]
   }
  ],
- "note": "Brent settled at $95.66/bbl and WTI at $82.40/bbl on 30 Nov (CNBC, citing Reuters), both still posting their first monthly decline since June — WTI's steepest since March 2020, down nearly 21% — even as continued Hormuz-area tanker attacks and the Jazan refinery strike limited the drop. OPEC+'s 29 Nov meeting ended without new 2027 quotas, deferring that decision to a 6 June 2027 meeting after a dispute with Iraq over capacity assessments; Reuters separately reported on 30 Nov that Iraq is weighing a pause or exit from OPEC over the same dispute, which Iraq's Oil Ministry denied (CNBC, citing Reuters).",
+ "note": "Brent settled at $94.79/bbl and WTI at $86.41/bbl on 1 Dec, up about 4.8% (CNBC, citing Reuters), as Iran's navy claimed fresh mine strikes on tankers near Hormuz and the Saudi-led coalition reported intercepting Houthi cruise missiles and drones aimed at Riyadh and the Eastern Province — reversing part of November's steepest monthly drop since March 2020. Gains were capped by Gulf crude exports running near 15 million b/d in September and October, the highest since February (Kpler data via Reuters). OPEC+'s 29 Nov meeting ended without new 2027 quotas, deferring that decision to a 6 June 2027 meeting after a dispute with Iraq over capacity assessments; Reuters separately reported Iraq is weighing a pause or exit from OPEC over the same dispute, which Iraq's Oil Ministry denied (CNBC, citing Reuters).",
  "note_sources": [
+  {
+   "name": "CNBC — Oil rises as Mideast disruptions offset ample supply",
+   "url": "https://www.cnbc.com/2026/12/01/oil-mideast-disruptions-supply-wti-brent-hormuz.html",
+   "date": "2026-12-01"
+  },
   {
    "name": "CNBC — U.S. crude oil posts biggest monthly loss since March 2020",
    "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
@@ -153,9 +165,9 @@
    "date": "2026-11-30"
   },
   {
-   "name": "The Jerusalem Post (Reuters) — Houthi attack on Saudi Aramco's Jazan refinery kills worker, halts some operations",
-   "url": "https://www.jpost.com/middle-east/article-916252",
-   "date": "2026-11-26"
+   "name": "Reuters via Investing.com — Oil heads for first monthly loss in five on Middle East exports",
+   "url": "https://www.investing.com/news/commodities-news/oil-heads-for-first-monthly-loss-in-five-on-middle-east-exports-5054808",
+   "date": "2026-11-28"
   },
   {
    "name": "Upstox — OPEC+ fails to agree on 2027 output levels, defers decision to June",

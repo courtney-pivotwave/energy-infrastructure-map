@@ -1,13 +1,23 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "assets": {
   "strait-of-hormuz": {
    "status": "closed",
-   "summary": "Effectively closed to normal commercial traffic since 28 Feb 2026: Iran's Strait Authority requires permits and fees, a US naval blockade of Iranian ports has been in force since 14 July, and both sides continue to report new incidents. Iran's navy/IRGC said a tanker caught fire and was abandoned after hitting a mine in the strait's southern waters on 30 November — the third such mine claim in about a week — while US Central Command said it destroyed an Iranian drone boat laying mines on 29 November, that primary transit routes remain clear of mines, and denied other Iranian navy claims, including that Iran had seized two tankers (all unverified, per party statements; CNBC). Iran's army commander Amir Hatami repeated that the strait will stay closed until Iran's conditions are met (unverified). A JMIC advisory for 29 November recorded 109 Hormuz crossings in the preceding 72 hours, versus a roughly 138-a-day pre-war average — a partial recovery but still well below baseline (reported, per CNBC).",
+   "summary": "Effectively closed to normal commercial traffic since 28 Feb 2026: Iran's Strait Authority requires permits and fees, a US naval blockade of Iranian ports has been in force since 14 July, and both sides continue to report new incidents. Iran's navy/IRGC said a tanker caught fire and was abandoned after hitting a mine in the strait's southern waters on 30 November — the third such mine claim in about a week — while US Central Command said it destroyed an Iranian drone boat laying mines on 29 November, that primary transit routes remain clear of mines, and denied other Iranian navy claims, including that Iran had seized two tankers (all unverified, per party statements; CNBC). Iran's army commander Amir Hatami repeated that the strait will stay closed until Iran's conditions are met (unverified). A JMIC advisory for 29 November recorded 109 Hormuz crossings in the preceding 72 hours, versus a roughly 138-a-day pre-war average — a partial recovery but still well below baseline (reported, per CNBC). The Saudi-led coalition said it intercepted Houthi cruise missiles and drones aimed at Riyadh and the Eastern Province on 1 December (coalition claim, unverified). Iran's chief negotiator, Mohammad Baqer Qalibaf, said that if Iran cannot export its oil, no one else should (Iranian official statement, unverified). An analyst cited by CNBC estimated empty tanker capacity heading into the strait has fallen about 40% since late August amid the tanker shortage (reported). Oil prices rose nearly 5% on 1 December on this renewed risk, after November's steepest monthly drop since March 2020.",
    "since": "2026-02-28",
-   "updated": "2026-11-30",
+   "updated": "2026-12-01",
    "confidence": "confirmed",
    "sources": [
+    {
+     "name": "CNBC — Oil rises as Mideast disruptions offset ample supply",
+     "url": "https://www.cnbc.com/2026/12/01/oil-mideast-disruptions-supply-wti-brent-hormuz.html",
+     "date": "2026-12-01"
+    },
+    {
+     "name": "CNBC — Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says",
+     "url": "https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html",
+     "date": "2026-12-01"
+    },
     {
      "name": "CNBC — Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
      "url": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html",
@@ -349,9 +359,9 @@
   },
   "ghawar-oil": {
    "status": "reduced",
-   "summary": "Saudi crude supply was 6.0 mb/d in August (IEA), the lowest in over three decades, as exports are squeezed by Hormuz, the Red Sea blockade and attacks. September exports were recovering via Gulf terminals (>4 mb/d provisional, Kpler).",
+   "summary": "Saudi crude supply was 6.0 mb/d in August (IEA), the lowest in over three decades, as exports are squeezed by Hormuz, the Red Sea blockade and attacks. September exports were recovering via Gulf terminals (>4 mb/d provisional, Kpler). Reuters reported on 28 November, citing Kpler ship-tracking data, that combined Gulf crude exports (Saudi Arabia, UAE, Kuwait, Qatar and Iraq) ran at about 15 million b/d in September and October, the highest since February, as the region's loading and shuttle-tanker workarounds matured (reported).",
    "since": "2026-03-01",
-   "updated": "2026-09-21",
+   "updated": "2026-11-28",
    "confidence": "confirmed",
    "sources": [
     {
@@ -363,6 +373,11 @@
      "name": "Gulf News — Saudi Arabia loads nearly 12 million barrels in a day as Hormuz tanker traffic adapts",
      "url": "https://gulfnews.com/business/energy/saudi-arabia-loads-nearly-12-million-barrels-in-one-day-as-hormuz-tanker-traffic-adapts-1.500684479",
      "date": "2026-09"
+    },
+    {
+     "name": "Reuters via Investing.com — Oil heads for first monthly loss in five on Middle East exports",
+     "url": "https://www.investing.com/news/commodities-news/oil-heads-for-first-monthly-loss-in-five-on-middle-east-exports-5054808",
+     "date": "2026-11-28"
     }
    ]
   },

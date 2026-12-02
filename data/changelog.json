@@ -1,6 +1,17 @@
 {
  "entries": [
   {
+   "date": "2026-12-02",
+   "kind": "data",
+   "headline": "Brent jumps 4.8% on renewed Hormuz, Houthi risk; AP: Netanyahu paused a planned Iran strike",
+   "changes": [
+    "Brent settled at $94.79/bbl and WTI at $86.41/bbl on Dec 1, both up about 4.8%, as Iran's navy claimed fresh mine strikes near the Strait of Hormuz and the Saudi-led coalition said it intercepted Houthi missiles and drones aimed at Riyadh and the Eastern Province.",
+    "The Associated Press reported Israeli Prime Minister Netanyahu paused a planned strike on Iran this week after failing to secure US backing; President Trump separately said the US isn't seeking a deal with Iran but wants a long-term end to the war.",
+    "Reuters, citing Kpler ship-tracking data, reported combined Gulf oil exports (Saudi Arabia, UAE, Kuwait, Qatar, Iraq) ran near 15 million b/d in September and October, the highest since February.",
+    "Re-audited the Bab el-Mandeb chokepoint entry; its reference figures still hold."
+   ]
+  },
+  {
    "date": "2026-12-01",
    "kind": "data",
    "headline": "Reuters: Iraq weighs leaving OPEC; Houthis claim strike on Saudi gas facility",

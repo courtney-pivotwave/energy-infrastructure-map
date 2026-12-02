@@ -2615,6 +2615,38 @@
     "Iraq"
    ],
    "reply_to": null
+  },
+  {
+   "id": "2026-12-02-digest",
+   "created": "2026-12-02",
+   "type": "digest",
+   "text": "Brent jumped 4.8% to $94.79 and WTI rose nearly 5% to $86.41 on Dec 1 as Iran's Hormuz mine claims and Houthi attacks near Saudi energy sites revived the war-risk premium (CNBC). US diesel is $5.47/gal, down from $5.70 a week ago.",
+   "url": "https://strategicenergymap.org/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Hormuz",
+    "OilPrices"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-02-explainer-bab-el-mandeb",
+   "created": "2026-12-02",
+   "type": "explainer",
+   "text": "Houthi attacks have disrupted Bab el-Mandeb, the Red Sea gateway that normally carries about 4.2 million b/d of oil, since Jul 20. Ships rerouting around the Cape of Good Hope add about 12 days to the voyage.",
+   "url": "https://strategicenergymap.org/chokepoints/bab-el-mandeb/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "RedSea",
+    "SupplyChain"
+   ],
+   "reply_to": null
   }
  ]
 }

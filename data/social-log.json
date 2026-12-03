@@ -2716,6 +2716,21 @@
     "at": "2026-12-03T10:55:40.488Z",
     "media": "daily-board"
    }
+  },
+  "2026-12-02-explainer-bab-el-mandeb": {
+   "x": {
+    "id": "2128481500609806577",
+    "at": "2026-12-03T13:28:29.862Z"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n3rey74ejq2f",
+    "cid": "bafyreiblvhrecwdr3ox4kqeylavet2cucebkhta4tyicwd4olnn224bng4",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n3rey74ejq2f",
+     "cid": "bafyreiblvhrecwdr3ox4kqeylavet2cucebkhta4tyicwd4olnn224bng4"
+    },
+    "at": "2026-12-03T13:28:31.566Z"
+   }
   }
  }
 }

@@ -1,11 +1,11 @@
 {
- "as_of": "2026-12-01",
+ "as_of": "2026-12-02",
  "benchmarks": [
   {
    "id": "brent",
    "label": "Brent",
    "unit": "$/bbl",
-   "value": 94.79,
+   "value": 95.33,
    "week_ago": 95.44,
    "pre_crisis": 72.48,
    "peak": {
@@ -13,17 +13,17 @@
     "date": "2026-04-30",
     "note": "Futures intraday wartime high (Wikipedia chronology). Physical Dated Brent (EIA spot via FRED) peaked at $138.21 on 2026-04-07 and was $114.89 on 2026-09-22."
    },
-   "note": "Brent rose $4.35 (4.81%) to settle at $94.79/bbl on 1 Dec (CNBC, citing Reuters), on renewed Iranian mine claims in the Strait of Hormuz and Houthi attacks near Saudi energy infrastructure; note the front-month contract rolled from January (settled $95.66 on 30 Nov) to February on 1 Dec, so the two settlements aren't directly comparable. week_ago is the 27 Nov settlement, $95.44.",
+   "note": "Brent rose 54 cents to settle at $95.33/bbl on 2 Dec (CNBC), extending the prior session's 4.8% jump, as UKMTO and India's shipping minister confirmed two Liberia-flagged tankers (MT Leader, MT Glasgow) were struck exiting the Strait of Hormuz and Iran's navy claimed further mine strikes. week_ago is the 27 Nov settlement, $95.44.",
    "source": {
     "name": "CNBC — Oil rises as Mideast disruptions offset ample supply",
-    "url": "https://www.cnbc.com/2026/12/01/oil-mideast-disruptions-supply-wti-brent-hormuz.html",
-    "date": "2026-12-01"
+    "url": "https://www.cnbc.com/2026/12/02/oil-price-shipping-hormuz-wti-brent.html",
+    "date": "2026-12-02"
    },
    "extra_sources": [
     {
-     "name": "CNBC — U.S. crude oil posts biggest monthly loss since March 2020",
-     "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
-     "date": "2026-11-30"
+     "name": "CNBC — Oil rises as Mideast disruptions offset ample supply (1 Dec)",
+     "url": "https://www.cnbc.com/2026/12/01/oil-mideast-disruptions-supply-wti-brent-hormuz.html",
+     "date": "2026-12-01"
     }
    ]
   },
@@ -31,7 +31,7 @@
    "id": "wti",
    "label": "WTI",
    "unit": "$/bbl",
-   "value": 86.41,
+   "value": 86.99,
    "week_ago": 83.08,
    "pre_crisis": 67.02,
    "peak": {
@@ -39,17 +39,17 @@
     "date": "2026-04-07",
     "note": "EIA Cushing spot high via FRED."
    },
-   "note": "WTI rose $4.01 (4.87%) to settle at $86.41/bbl on 1 Dec (CNBC, citing Reuters), after posting its biggest monthly loss since March 2020 in November (down nearly 21%); the rise is attributed to renewed Hormuz mine claims and Houthi attacks near Saudi energy infrastructure. week_ago is the 27 Nov settlement, $83.08.",
+   "note": "WTI rose 58 cents to settle at $86.99/bbl on 2 Dec (CNBC), extending the prior session's jump, as UKMTO and India's shipping minister confirmed two Liberia-flagged tankers (MT Leader, MT Glasgow) were struck exiting the Strait of Hormuz and Iran's navy claimed further mine strikes. week_ago is the 27 Nov settlement, $83.08.",
    "source": {
     "name": "CNBC — Oil rises as Mideast disruptions offset ample supply",
-    "url": "https://www.cnbc.com/2026/12/01/oil-mideast-disruptions-supply-wti-brent-hormuz.html",
-    "date": "2026-12-01"
+    "url": "https://www.cnbc.com/2026/12/02/oil-price-shipping-hormuz-wti-brent.html",
+    "date": "2026-12-02"
    },
    "extra_sources": [
     {
-     "name": "CNBC — U.S. crude oil posts biggest monthly loss since March 2020",
-     "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
-     "date": "2026-11-30"
+     "name": "CNBC — Oil rises as Mideast disruptions offset ample supply (1 Dec)",
+     "url": "https://www.cnbc.com/2026/12/01/oil-mideast-disruptions-supply-wti-brent-hormuz.html",
+     "date": "2026-12-01"
     }
    ]
   },
@@ -147,12 +147,22 @@
    ]
   }
  ],
- "note": "Brent settled at $94.79/bbl and WTI at $86.41/bbl on 1 Dec, up about 4.8% (CNBC, citing Reuters), as Iran's navy claimed fresh mine strikes on tankers near Hormuz and the Saudi-led coalition reported intercepting Houthi cruise missiles and drones aimed at Riyadh and the Eastern Province — reversing part of November's steepest monthly drop since March 2020. Gains were capped by Gulf crude exports running near 15 million b/d in September and October, the highest since February (Kpler data via Reuters). OPEC+'s 29 Nov meeting ended without new 2027 quotas, deferring that decision to a 6 June 2027 meeting after a dispute with Iraq over capacity assessments; Reuters separately reported Iraq is weighing a pause or exit from OPEC over the same dispute, which Iraq's Oil Ministry denied (CNBC, citing Reuters).",
+ "note": "Brent settled at $95.33/bbl and WTI at $86.99/bbl on 2 Dec, extending the prior session's roughly 4.8% jump (CNBC), after UKMTO and India's shipping minister confirmed two Liberia-flagged tankers (the crude tanker MT Leader, hit by a drone 1 Dec, and the LNG carrier MT Glasgow, struck by a projectile 2 Dec) while exiting the Strait of Hormuz, and Iran's navy claimed further mine strikes. ING said oil continues to flow from the Persian Gulf, pointing to a growing 2027 supply surplus that should limit further gains. OPEC+'s 29 Nov meeting ended without new 2027 quotas, deferring that decision to a 6 June 2027 meeting after a dispute with Iraq over capacity assessments; Reuters separately reported Iraq is weighing a pause or exit from OPEC over the same dispute, which Iraq's Oil Ministry denied (CNBC, citing Reuters).",
  "note_sources": [
   {
    "name": "CNBC — Oil rises as Mideast disruptions offset ample supply",
-   "url": "https://www.cnbc.com/2026/12/01/oil-mideast-disruptions-supply-wti-brent-hormuz.html",
-   "date": "2026-12-01"
+   "url": "https://www.cnbc.com/2026/12/02/oil-price-shipping-hormuz-wti-brent.html",
+   "date": "2026-12-02"
+  },
+  {
+   "name": "Arab News — LNG tanker struck in Hormuz Strait, maritime agency says",
+   "url": "https://www.arabnews.com/middle-east/lng-tanker-struck-in-hormuz-strait-maritime-agency-3014942",
+   "date": "2026-12-02"
+  },
+  {
+   "name": "India Shipping News — Another Liberia-flagged vessel carrying 2 Indian seafarers attacked in Hormuz, all crew safe: Shipping Minister",
+   "url": "https://indiashippingnews.com/maritime/another-liberia-flagged-vessel-carrying-2-indian-seafarers-attacked-in-hormuz-all-crew-safe-shipping-minister/",
+   "date": "2026-12-02"
   },
   {
    "name": "CNBC — U.S. crude oil posts biggest monthly loss since March 2020",

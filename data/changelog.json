@@ -1,6 +1,16 @@
 {
  "entries": [
   {
+   "date": "2026-12-03",
+   "kind": "data",
+   "headline": "Two tankers confirmed hit exiting Hormuz; Brent extends gains to $95.33; Houthi missile debris injures four in Riyadh",
+   "changes": [
+    "UKMTO and India's shipping minister confirmed the Liberia-flagged crude tanker MT Leader (drone, Dec 1) and the Liberia-flagged LNG carrier MT Glasgow (projectile, Dec 2) were struck while exiting the Strait of Hormuz; all crew were reported safe.",
+    "Brent settled at $95.33/bbl and WTI at $86.99/bbl on Dec 2, extending the prior session's jump, as Iran's navy claimed further unverified mine strikes and its armed forces chief warned Tehran would target regional energy infrastructure if Iran's own facilities were attacked.",
+    "The Saudi-led coalition said it intercepted a Houthi missile fired toward Riyadh on Dec 3; Saudi Civil Defence said falling debris hit an office tower, injuring four. No energy facility was reported hit."
+   ]
+  },
+  {
    "date": "2026-12-02",
    "kind": "data",
    "headline": "Brent jumps 4.8% on renewed Hormuz, Houthi risk; AP: Netanyahu paused a planned Iran strike",

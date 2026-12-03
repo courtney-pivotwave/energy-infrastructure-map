@@ -1,13 +1,38 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "assets": {
   "strait-of-hormuz": {
    "status": "closed",
-   "summary": "Effectively closed to normal commercial traffic since 28 Feb 2026: Iran's Strait Authority requires permits and fees, a US naval blockade of Iranian ports has been in force since 14 July, and both sides continue to report new incidents. Iran's navy/IRGC said a tanker caught fire and was abandoned after hitting a mine in the strait's southern waters on 30 November — the third such mine claim in about a week — while US Central Command said it destroyed an Iranian drone boat laying mines on 29 November, that primary transit routes remain clear of mines, and denied other Iranian navy claims, including that Iran had seized two tankers (all unverified, per party statements; CNBC). Iran's army commander Amir Hatami repeated that the strait will stay closed until Iran's conditions are met (unverified). A JMIC advisory for 29 November recorded 109 Hormuz crossings in the preceding 72 hours, versus a roughly 138-a-day pre-war average — a partial recovery but still well below baseline (reported, per CNBC). The Saudi-led coalition said it intercepted Houthi cruise missiles and drones aimed at Riyadh and the Eastern Province on 1 December (coalition claim, unverified). Iran's chief negotiator, Mohammad Baqer Qalibaf, said that if Iran cannot export its oil, no one else should (Iranian official statement, unverified). An analyst cited by CNBC estimated empty tanker capacity heading into the strait has fallen about 40% since late August amid the tanker shortage (reported). Oil prices rose nearly 5% on 1 December on this renewed risk, after November's steepest monthly drop since March 2020.",
+   "summary": "Effectively closed to normal commercial traffic since 28 Feb 2026: Iran's Strait Authority requires permits and fees, a US naval blockade of Iranian ports has been in force since 14 July, and both sides continue to report new incidents. UKMTO reported the Liberia-flagged crude tanker MT Leader was hit by a drone on 1 December and the Liberia-flagged LNG carrier MT Glasgow was struck by an unidentified projectile on 2 December while exiting the strait; India's shipping minister said all crew aboard both vessels were safe and no group claimed responsibility (confirmed, UKMTO and Indian government via Arab News and India Shipping News). Iran's navy separately claimed three tankers struck mines leaving the strait on 1 December, revised to two tankers on fire on 2 December, and a further tanker fire on 3 December after a mine strike on an \"unauthorised\" southern route — no vessel names, flags or independent confirmation found for any of these claims (Iranian state media/IRGC, unverified). Armed forces chief of staff Ali Abdollahi said Tehran would target regional energy infrastructure, including oil terminals, if Iran's own facilities were attacked (Iranian official statement, unverified), and Iran's Foreign Ministry said Iran \"reserves the right\" to counter the US blockade (unverified). Brent settled at $95.33/bbl and WTI at $86.99/bbl on 2 December, extending the prior session's jump, as the renewed attacks kept a geopolitical risk premium in the market; ING said oil continues to flow from the Persian Gulf, pointing to a growing 2027 supply surplus that should limit further gains (confirmed settlement and analyst view, CNBC). A JMIC advisory for 29 November recorded 109 Hormuz crossings in the preceding 72 hours, versus a roughly 138-a-day pre-war average — a partial recovery but still well below baseline (reported, per CNBC).",
    "since": "2026-02-28",
-   "updated": "2026-12-01",
+   "updated": "2026-12-03",
    "confidence": "confirmed",
    "sources": [
+    {
+     "name": "CNBC — Oil rises as Mideast disruptions offset ample supply",
+     "url": "https://www.cnbc.com/2026/12/02/oil-price-shipping-hormuz-wti-brent.html",
+     "date": "2026-12-02"
+    },
+    {
+     "name": "Arab News — LNG tanker struck in Hormuz Strait, maritime agency says",
+     "url": "https://www.arabnews.com/middle-east/lng-tanker-struck-in-hormuz-strait-maritime-agency-3014942",
+     "date": "2026-12-02"
+    },
+    {
+     "name": "India Shipping News — Another Liberia-flagged vessel carrying 2 Indian seafarers attacked in Hormuz, all crew safe: Shipping Minister",
+     "url": "https://indiashippingnews.com/maritime/another-liberia-flagged-vessel-carrying-2-indian-seafarers-attacked-in-hormuz-all-crew-safe-shipping-minister/",
+     "date": "2026-12-02"
+    },
+    {
+     "name": "UPI — Iran claims three oil tankers struck mines near Strait of Hormuz",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/01/iran-hormuz-strait-oil-tankers-mines/9231796155567",
+     "date": "2026-12-01"
+    },
+    {
+     "name": "Al Jazeera — Iran war live: IRGC says tanker hit in Hormuz; 4 injured in Riyadh attack",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked",
+     "date": "2026-12-03"
+    },
     {
      "name": "CNBC — Oil rises as Mideast disruptions offset ample supply",
      "url": "https://www.cnbc.com/2026/12/01/oil-mideast-disruptions-supply-wti-brent-hormuz.html",
@@ -17,36 +42,26 @@
      "name": "CNBC — Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says",
      "url": "https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html",
      "date": "2026-12-01"
-    },
-    {
-     "name": "CNBC — Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
-     "url": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html",
-     "date": "2026-11-30"
-    },
-    {
-     "name": "CNBC — Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports",
-     "url": "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html",
-     "date": "2026-11-29"
-    },
-    {
-     "name": "CNBC — Brent oil posts weekly gain on Middle East supply fears",
-     "url": "https://www.cnbc.com/2026/11/27/brent-oil-wti-hormuz-middle-east.html",
-     "date": "2026-11-27"
-    },
-    {
-     "name": "Critical Threats Project / ISW — Iran Update, November 25, 2026",
-     "url": "https://www.criticalthreats.org/analysis/iran-update-november-25-2026",
-     "date": "2026-11-25"
     }
    ]
   },
   "bab-el-mandeb": {
    "status": "disrupted",
-   "summary": "The Houthis have enforced a 'ban' on Saudi-linked shipping since 20 July, hitting ships (Tihamah 12 Aug, Bahri VLCC off Yanbu 24 Aug) and seizing Mocha and Red Sea islands on 10-11 Sep. Tanker transits fell sharply; overall transits were ~15% below pre-ban levels by late August. Saudi-backed Yemeni government forces launched a counteroffensive ('Operation Yemen Dawn') around 3-5 Oct, backed by a reported 100 Saudi-led coalition jets, and said they had taken full control of the strait plus Dhubab town, its airport and the road to Mokha; on 9 Oct the Saudi-led coalition said it struck 136 further 'high-value' Houthi targets and Yemeni officials additionally claimed Mayyun (Perim) Island, which the Houthis had seized in September, had been retaken. On 10 Oct Houthi media said they repelled the Yemeni-government push on Mayyun and still hold the island, directly contradicting the 9 Oct claim. A Houthi missile strike on Riyadh's main airport over the weekend of 10-11 Oct killed at least 13 people, the deadliest attack on Saudi Arabia in a decade, and the Saudi-led coalition responded on 13 Oct with strikes on Houthi-linked sites in Sanaa, Hodeidah and Dhamar, including a Yemen Petroleum Company fuel depot the company said held no stocks; Houthi spokesman Yahya Saree threatened retaliation against Aramco's Dhahran headquarters and a Saudi refinery. Both sides' claims about territorial and shipping-lane control remain unverified and independent confirmation is unavailable, so the status here is unchanged. JMIC recorded 58 transits through Bab el-Mandeb over 22-24 October, against a baseline near 61/day, continuing the sharp falloff from normal traffic. A JMIC advisory distributed by UKMTO (dated 5 Nov) showed transits recovering modestly even as the security picture stayed volatile: an industry tracker counted an average of about 34 commercial transits a day from 1-4 November (daily counts 38, 37, 35 and 26), up from about 28/day the prior week but still below pre-ban levels; JMIC logged one unconfirmed suspicious-activity report in the southern Red Sea (ref. MSCIO 168/26) and said the strait remains open to commercial shipping. Yemeni government-aligned Southern Armed Forces announced on 15 November they had withdrawn from Dhubab Airport and the Bab el-Mandeb area to reinforce Aden; other factions, including the Southern Giants Brigades, also pulled back to positions in Lahij governorate. ISW/CTP assessed the withdrawal was a likely response to a Houthi offensive in southeastern Lahij on 12 November that threatened the Mokha-Aden supply route. The pullback let the Houthis reoccupy the Ras Menhali peninsula and Perim (Mayyun) Island, which overlook the strait's southern approach, according to satellite-imagery analysis reported by The Maritime Executive — reversing the Yemeni government's early-October claim to have retaken the island during 'Operation Yemen Dawn.' Commercial shipping through the strait has continued without a reported rise in attacks since the handover. CTP-ISW assessed on 17 November that the Houthis' gains since 15 November could make it easier for the group to target international shipping, and that war-risk insurance rates are unlikely to return to pre-crisis levels for a long time after the crisis ends. UKMTO received a report on 28 November that armed individuals briefly boarded and took command of a cargo ship about 64 nautical miles southwest of Balhaf, Yemen, before leaving; the crew was reported safe and the ship continued its voyage. It was not immediately clear who was responsible (reported).",
+   "summary": "The Houthis have enforced a 'ban' on Saudi-linked shipping since 20 July, hitting ships (Tihamah 12 Aug, Bahri VLCC off Yanbu 24 Aug) and seizing Mocha and Red Sea islands on 10-11 Sep. Tanker transits fell sharply; overall transits were ~15% below pre-ban levels by late August. Saudi-backed Yemeni government forces launched a counteroffensive ('Operation Yemen Dawn') around 3-5 Oct, backed by a reported 100 Saudi-led coalition jets, and said they had taken full control of the strait plus Dhubab town, its airport and the road to Mokha; on 9 Oct the Saudi-led coalition said it struck 136 further 'high-value' Houthi targets and Yemeni officials additionally claimed Mayyun (Perim) Island, which the Houthis had seized in September, had been retaken. On 10 Oct Houthi media said they repelled the Yemeni-government push on Mayyun and still hold the island, directly contradicting the 9 Oct claim. A Houthi missile strike on Riyadh's main airport over the weekend of 10-11 Oct killed at least 13 people, the deadliest attack on Saudi Arabia in a decade, and the Saudi-led coalition responded on 13 Oct with strikes on Houthi-linked sites in Sanaa, Hodeidah and Dhamar, including a Yemen Petroleum Company fuel depot the company said held no stocks; Houthi spokesman Yahya Saree threatened retaliation against Aramco's Dhahran headquarters and a Saudi refinery. Both sides' claims about territorial and shipping-lane control remain unverified and independent confirmation is unavailable, so the status here is unchanged. JMIC recorded 58 transits through Bab el-Mandeb over 22-24 October, against a baseline near 61/day, continuing the sharp falloff from normal traffic. A JMIC advisory distributed by UKMTO (dated 5 Nov) showed transits recovering modestly even as the security picture stayed volatile: an industry tracker counted an average of about 34 commercial transits a day from 1-4 November (daily counts 38, 37, 35 and 26), up from about 28/day the prior week but still below pre-ban levels; JMIC logged one unconfirmed suspicious-activity report in the southern Red Sea (ref. MSCIO 168/26) and said the strait remains open to commercial shipping. Yemeni government-aligned Southern Armed Forces announced on 15 November they had withdrawn from Dhubab Airport and the Bab el-Mandeb area to reinforce Aden; other factions, including the Southern Giants Brigades, also pulled back to positions in Lahij governorate. ISW/CTP assessed the withdrawal was a likely response to a Houthi offensive in southeastern Lahij on 12 November that threatened the Mokha-Aden supply route. The pullback let the Houthis reoccupy the Ras Menhali peninsula and Perim (Mayyun) Island, which overlook the strait's southern approach, according to satellite-imagery analysis reported by The Maritime Executive — reversing the Yemeni government's early-October claim to have retaken the island during 'Operation Yemen Dawn.' Commercial shipping through the strait has continued without a reported rise in attacks since the handover. CTP-ISW assessed on 17 November that the Houthis' gains since 15 November could make it easier for the group to target international shipping, and that war-risk insurance rates are unlikely to return to pre-crisis levels for a long time after the crisis ends. UKMTO received a report on 28 November that armed individuals briefly boarded and took command of a cargo ship about 64 nautical miles southwest of Balhaf, Yemen, before leaving; the crew was reported safe and the ship continued its voyage. It was not immediately clear who was responsible (reported). The Saudi-led coalition said it intercepted a Houthi missile fired toward Riyadh on 3 December; Saudi Civil Defence said falling debris struck an office tower, injuring four people (confirmed, via Saudi Civil Defence and coalition statements). No energy facility was reported hit.",
    "since": "2026-07-20",
-   "updated": "2026-11-29",
+   "updated": "2026-12-03",
    "confidence": "confirmed",
    "sources": [
+    {
+     "name": "Al Jazeera — Iran war live: IRGC says tanker hit in Hormuz; 4 injured in Riyadh attack",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked",
+     "date": "2026-12-03"
+    },
+    {
+     "name": "Khaleej Times — US-Israel-Iran-Saudi Arabia-Yemen war live updates, December 3, 2026",
+     "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-3-2026",
+     "date": "2026-12-03"
+    },
     {
      "name": "Critical Threats Project / ISW — Iran Update, November 15, 2026",
      "url": "https://www.criticalthreats.org/analysis/iran-update-november-15-2026-6afa2b8bbe2ed",

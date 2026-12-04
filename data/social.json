@@ -2679,6 +2679,36 @@
     "DataViz"
    ],
    "reply_to": null
+  },
+  {
+   "id": "2026-12-04-digest",
+   "created": "2026-12-04",
+   "type": "digest",
+   "text": "Brent fell to $92.94 and WTI to $84.36 on Dec 3, snapping a two-day rally, on a fourth weekly US crude stock build. Hormuz attacks have hit their highest intensity since summer: 150 incidents, 26 seafarer deaths since Feb (IMO).",
+   "url": "https://strategicenergymap.org/",
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Hormuz",
+    "OilPrices"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-04-explainer-strait-of-hormuz",
+   "created": "2026-12-04",
+   "type": "explainer",
+   "text": "The Strait of Hormuz, 21 km wide at its narrowest, carries about a fifth of the world's oil, ~20 million b/d. Closed since Feb 28. Kpler: oil clearance is 9 million b/d, 53% of the prewar level.",
+   "url": "https://strategicenergymap.org/chokepoints/strait-of-hormuz/",
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "MaritimeSecurity",
+    "Shipping"
+   ],
+   "reply_to": null
   }
  ]
 }

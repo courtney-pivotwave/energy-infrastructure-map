@@ -1,8 +1,93 @@
 {
- "updated": "2026-12-03",
- "situation_headline": "Brent and WTI extended gains to $95.33 and $86.99 on Dec 2 after UKMTO and India confirmed two Liberia-flagged tankers were struck exiting the Strait of Hormuz; a Houthi missile's debris injured four in Riyadh on Dec 3.",
+ "updated": "2026-12-04",
+ "situation_headline": "Brent and WTI fell to $92.94 and $84.36 on Dec 3 as US crude stocks posted a fourth weekly build, snapping a two-day rally; IMO says Hormuz attacks hit their highest intensity since summer, with 150 incidents, 26 seafarer deaths since Feb.",
  "situation_summary": "US-Israeli strikes on Iran on 28 February 2026 set off a regional war. Iran closed the Strait of Hormuz, and it has not reopened to normal traffic, cutting off most Gulf oil and LNG exports; the IEA calls it the largest supply disruption in oil-market history. Retaliatory strikes damaged Gulf energy assets: Qatar lost ~17% of its LNG capacity for 3-5 years at Ras Laffan, Israel hit South Pars, and Saudi (Ras Tanura, SAMREF, Abqaiq, Jazan), Emirati (Fujairah, Shah, Habshan) and Kuwaiti (Mina al-Ahmadi) facilities were hit. An 8 April ceasefire and a 17 June US-Iran MoU briefly revived traffic and pushed oil back to pre-war levels, but the truce collapsed on 7-8 July. Since then the US has blockaded Iranian ports (from 14 July), Iran runs a permit-and-toll regime, and tanker attacks continue. The second front is the Red Sea: the Houthis declared a ban on Saudi shipping from 20 July, struck tankers and the Jazan refinery, and seized Mocha on 10 September. Drones from Iraq hit Abqaiq (27 July) and shut the East-West bypass pipeline (10-11 September); it restarted at reduced rates around 22 September and by 28 September flows had recovered to roughly 3.5 mb/d, about half its 7 mb/d capacity. Saudi Arabia has also offset the outage by selling roughly 60 million barrels for ship-to-ship transfer at Sohar, Oman, pushing STS capacity there and at Fujairah to its limit and tightening the VLCC market. In the Black Sea, Ukrainian strikes on Russian ports and refineries (Baltic ports in March, Novorossiysk/CPC, Tuapse, Moscow) and Turkey briefly halted Novorossiysk-bound transit permits in early August before resuming them two days later. Policy responses include a record 400 mb IEA stock release (US 172 mb), the UAE's exit from OPEC (1 May) and US consideration of diesel export curbs. US LNG exports are at records as new trains start up (Golden Pass, Corpus Christi Stage 3), and Panama Canal and Trans Mountain flows to Asia have risen. As of 1 October Brent was around $99-100 (pre-crisis ~$72.5) and TTF ~€73/MWh (pre-crisis ~€32). Iran offered at the UN to reopen the strait within a week if the US lifted its naval blockade; Trump rejected the offer on 26 September. By late September, JPMorgan and Goldman Sachs estimated regional oil flows had recovered close to pre-war volumes even as tanker attacks and reporting gaps persist, while Trump and Iran continued trading claims over sanctions relief and the sequencing of any reopening.",
  "events": [
+  {
+   "id": "2026-12-04-brent-wti-fall-inventory-build",
+   "date": "2026-12-03",
+   "title": "Brent, WTI settle lower, snapping two-day rally, as US crude stocks build for fourth week",
+   "summary": "Brent fell $2.39 (2.5%) to settle at $92.94/bbl and WTI fell $2.63 (3%) to $84.36/bbl on 3 December, ending a two-session rally, after the EIA reported US commercial crude inventories (excluding the SPR) rose 3.3 million barrels to 422.2 million for the week ended 27 November, the fourth straight weekly build, alongside record US crude output (confirmed settlement, Bloomberg via Rigzone; EIA data). The EIA separately reported the Strategic Petroleum Reserve at its lowest level in records dating to August 1982. Continuing Hormuz tanker attacks limited the decline.",
+   "category": "market",
+   "severity": "medium",
+   "coords": null,
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "Rigzone (Bloomberg) — Oil Falls as Traders Take Profits",
+     "url": "https://www.rigzone.com/news/wire/oil_falls_as_traders_take_profits-03-dec-2026-185235-article/",
+     "date": "2026-12-03"
+    },
+    {
+     "name": "The National — Oil prices edge lower as rising US supply offsets Strait of Hormuz disruption",
+     "url": "https://www.thenationalnews.com/business/energy/2026/12/04/oil-prices-edge-lower-as-rising-us-supply-offsets-hormuz-disruption/",
+     "date": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-04-imo-hormuz-attack-intensity-record",
+   "date": "2026-12-03",
+   "title": "NYT: Hormuz fighting at highest intensity since summer; IMO tally reaches 150 incidents, 26 seafarer deaths",
+   "summary": "The New York Times reported that US-Iran fighting over the Strait of Hormuz has reached its highest intensity since the summer: Iranian forces attacked at least 15 commercial vessels in the second half of November, and US forces have intercepted roughly a dozen Iranian drones over the strait per day on average (reported, NYT via CNBC). The International Maritime Organization has counted 150 incidents in and around the strait since the war began on 28 February, through 2 December, including 26 seafarer deaths — up from the 133 incidents and 25 deaths IMO-linked counts reported in early November. The NYT, citing US officials, said US forces have suffered more damage than the Pentagon has publicly disclosed; that claim is not independently verified.",
+   "category": "shipping",
+   "severity": "medium",
+   "coords": null,
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "CNBC — Iran threatens to retaliate regionwide if its energy sites are hit",
+     "url": "https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html",
+     "date": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-04-kpler-iran-export-evasion-blockade",
+   "date": "2026-12-02",
+   "title": "WSJ/Kpler: tankers moved over $1bn of Iranian exports despite US naval blockade",
+   "summary": "The Wall Street Journal reported that Kpler tracking identified more than 180 cargoes of Iranian exports — liquefied petroleum gas, refined products and petrochemicals — worth an estimated $1 billion moving despite the US naval blockade of Iranian ports (reported, WSJ/Kpler via CNBC). The blockade, aimed at cutting off Tehran's oil revenue, was imposed in April, lifted in June after a preliminary understanding with Iran, and reimposed weeks later after that agreement collapsed.",
+   "category": "market",
+   "severity": "medium",
+   "coords": null,
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "CNBC — Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
+     "url": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html",
+     "date": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-04-senate-dems-blockade-funding-amendment",
+   "date": "2026-12-02",
+   "title": "Senate Democrats propose amendment requiring Congress authorize enforcement of Iran naval blockade",
+   "summary": "Democratic Sens. Tammy Duckworth, Tim Kaine and Jeff Merkley drafted an amendment to a stopgap government-funding bill that would block Pentagon spending on any use of force against Iran, including enforcement of the US naval blockade of Iranian ports, without congressional authorization; it would still allow the US to defend its personnel and facilities abroad, with the Pentagon required to notify Congress within three days of such spending (reported). The amendment had not been attached to the bill or brought to a vote as of 2 December.",
+   "category": "policy",
+   "severity": "low",
+   "coords": null,
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "CNBC — Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
+     "url": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html",
+     "date": "2026-12-02"
+    }
+   ]
+  },
   {
    "id": "2026-12-03-houthi-missile-debris-riyadh-tower",
    "date": "2026-12-03",

@@ -1,6 +1,17 @@
 {
  "entries": [
   {
+   "date": "2026-12-04",
+   "kind": "data",
+   "headline": "Oil prices drop as US crude stocks build; IMO says Hormuz attacks at their worst since summer",
+   "changes": [
+    "Brent fell 2.5% to settle at $92.94/bbl and WTI fell 3% to $84.36/bbl on Dec 3, ending a two-day rally, as the EIA reported a fourth straight weekly US crude inventory build and the Strategic Petroleum Reserve at its lowest level on record.",
+    "The New York Times reported Hormuz fighting has reached its highest intensity since summer; the International Maritime Organization's count of incidents in and around the strait since the war began reached 150, including 26 seafarer deaths, through Dec 2.",
+    "Kpler data put total Hormuz oil clearance, excluding Iranian-origin cargoes, at 53% of the prewar level over the week to Dec 1.",
+    "The Wall Street Journal reported Kpler tracking found over $1 billion of Iranian exports moving despite the US naval blockade; Senate Democrats separately proposed an amendment requiring Congress to authorize the blockade's enforcement."
+   ]
+  },
+  {
    "date": "2026-12-03",
    "kind": "data",
    "headline": "Two tankers confirmed hit exiting Hormuz; Brent extends gains to $95.33; Houthi missile debris injures four in Riyadh",

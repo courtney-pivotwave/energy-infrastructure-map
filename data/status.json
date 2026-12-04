@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "assets": {
   "strait-of-hormuz": {
    "status": "closed",
-   "summary": "Effectively closed to normal commercial traffic since 28 Feb 2026: Iran's Strait Authority requires permits and fees, a US naval blockade of Iranian ports has been in force since 14 July, and both sides continue to report new incidents. UKMTO reported the Liberia-flagged crude tanker MT Leader was hit by a drone on 1 December and the Liberia-flagged LNG carrier MT Glasgow was struck by an unidentified projectile on 2 December while exiting the strait; India's shipping minister said all crew aboard both vessels were safe and no group claimed responsibility (confirmed, UKMTO and Indian government via Arab News and India Shipping News). Iran's navy separately claimed three tankers struck mines leaving the strait on 1 December, revised to two tankers on fire on 2 December, and a further tanker fire on 3 December after a mine strike on an \"unauthorised\" southern route — no vessel names, flags or independent confirmation found for any of these claims (Iranian state media/IRGC, unverified). Armed forces chief of staff Ali Abdollahi said Tehran would target regional energy infrastructure, including oil terminals, if Iran's own facilities were attacked (Iranian official statement, unverified), and Iran's Foreign Ministry said Iran \"reserves the right\" to counter the US blockade (unverified). Brent settled at $95.33/bbl and WTI at $86.99/bbl on 2 December, extending the prior session's jump, as the renewed attacks kept a geopolitical risk premium in the market; ING said oil continues to flow from the Persian Gulf, pointing to a growing 2027 supply surplus that should limit further gains (confirmed settlement and analyst view, CNBC). A JMIC advisory for 29 November recorded 109 Hormuz crossings in the preceding 72 hours, versus a roughly 138-a-day pre-war average — a partial recovery but still well below baseline (reported, per CNBC).",
+   "summary": "Effectively closed to normal commercial traffic since 28 Feb 2026: Iran's Strait Authority requires permits and fees, a US naval blockade of Iranian ports has been in force since 14 July, and both sides continue to report new incidents. UKMTO reported the Liberia-flagged crude tanker MT Leader was hit by a drone on 1 December and the Liberia-flagged LNG carrier MT Glasgow was struck by an unidentified projectile on 2 December while exiting the strait; India's shipping minister said all crew aboard both vessels were safe and no group claimed responsibility (confirmed, UKMTO and Indian government via Arab News and India Shipping News). Iran's navy separately claimed three tankers struck mines leaving the strait on 1 December, revised to two tankers on fire on 2 December, and a further tanker fire on 3 December after a mine strike on an \"unauthorised\" southern route — no vessel names, flags or independent confirmation found for any of these claims (Iranian state media/IRGC, unverified). Armed forces chief of staff Ali Abdollahi said Tehran would target regional energy infrastructure, including oil terminals, if Iran's own facilities were attacked (Iranian official statement, unverified), and Iran's Foreign Ministry said Iran \"reserves the right\" to counter the US blockade (unverified). Brent settled at $95.33/bbl and WTI at $86.99/bbl on 2 December, extending the prior session's jump, as the renewed attacks kept a geopolitical risk premium in the market; ING said oil continues to flow from the Persian Gulf, pointing to a growing 2027 supply surplus that should limit further gains (confirmed settlement and analyst view, CNBC). A JMIC advisory for 29 November recorded 109 Hormuz crossings in the preceding 72 hours, versus a roughly 138-a-day pre-war average — a partial recovery but still well below baseline (reported, per CNBC). Kpler tracking put total Hormuz oil clearance, excluding Iranian-origin cargoes, at an average 9 million b/d over the seven days to 1 December, 53% of the 17.1 million b/d prewar level (reported, per The National). The New York Times reported that fighting over the strait has reached its highest intensity since summer — Iranian forces attacked at least 15 commercial vessels in the second half of November, and US forces have intercepted roughly a dozen Iranian drones a day over the strait on average — and the IMO's tally of incidents in and around the strait since 28 February reached 150, including 26 seafarer deaths, through 2 December (reported, NYT/IMO via CNBC). Brent and WTI fell for the first time in three sessions on 3 December, settling at $92.94/bbl (-2.5%) and $84.36/bbl (-3%), as the EIA reported a fourth straight weekly US crude inventory build and the Strategic Petroleum Reserve at its lowest level since records began in August 1982; continuing tanker attacks limited the decline (confirmed settlement, Bloomberg via Rigzone; EIA data).",
    "since": "2026-02-28",
-   "updated": "2026-12-03",
+   "updated": "2026-12-04",
    "confidence": "confirmed",
    "sources": [
     {
@@ -42,6 +42,21 @@
      "name": "CNBC — Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says",
      "url": "https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html",
      "date": "2026-12-01"
+    },
+    {
+     "name": "The National — Oil prices edge lower as rising US supply offsets Strait of Hormuz disruption",
+     "url": "https://www.thenationalnews.com/business/energy/2026/12/04/oil-prices-edge-lower-as-rising-us-supply-offsets-hormuz-disruption/",
+     "date": "2026-12-04"
+    },
+    {
+     "name": "CNBC — Iran threatens to retaliate regionwide if its energy sites are hit",
+     "url": "https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html",
+     "date": "2026-12-03"
+    },
+    {
+     "name": "Rigzone (Bloomberg) — Oil Falls as Traders Take Profits",
+     "url": "https://www.rigzone.com/news/wire/oil_falls_as_traders_take_profits-03-dec-2026-185235-article/",
+     "date": "2026-12-03"
     }
    ]
   },

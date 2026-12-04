@@ -1,29 +1,29 @@
 {
- "as_of": "2026-12-02",
+ "as_of": "2026-12-03",
  "benchmarks": [
   {
    "id": "brent",
    "label": "Brent",
    "unit": "$/bbl",
-   "value": 95.33,
-   "week_ago": 95.44,
+   "value": 92.94,
+   "week_ago": 96.57,
    "pre_crisis": 72.48,
    "peak": {
     "value": 126,
     "date": "2026-04-30",
     "note": "Futures intraday wartime high (Wikipedia chronology). Physical Dated Brent (EIA spot via FRED) peaked at $138.21 on 2026-04-07 and was $114.89 on 2026-09-22."
    },
-   "note": "Brent rose 54 cents to settle at $95.33/bbl on 2 Dec (CNBC), extending the prior session's 4.8% jump, as UKMTO and India's shipping minister confirmed two Liberia-flagged tankers (MT Leader, MT Glasgow) were struck exiting the Strait of Hormuz and Iran's navy claimed further mine strikes. week_ago is the 27 Nov settlement, $95.44.",
+   "note": "Brent fell $2.39 (2.5%) to settle at $92.94/bbl on 3 Dec (Bloomberg via Rigzone), snapping a two-session rally, as the EIA reported a fourth straight weekly US crude inventory build and record US output; continuing Hormuz tanker attacks limited the decline. week_ago is the 26 Nov settlement, $96.57.",
    "source": {
-    "name": "CNBC — Oil rises as Mideast disruptions offset ample supply",
-    "url": "https://www.cnbc.com/2026/12/02/oil-price-shipping-hormuz-wti-brent.html",
-    "date": "2026-12-02"
+    "name": "Rigzone (Bloomberg) — Oil Falls as Traders Take Profits",
+    "url": "https://www.rigzone.com/news/wire/oil_falls_as_traders_take_profits-03-dec-2026-185235-article/",
+    "date": "2026-12-03"
    },
    "extra_sources": [
     {
-     "name": "CNBC — Oil rises as Mideast disruptions offset ample supply (1 Dec)",
-     "url": "https://www.cnbc.com/2026/12/01/oil-mideast-disruptions-supply-wti-brent-hormuz.html",
-     "date": "2026-12-01"
+     "name": "The National — Oil prices edge lower as rising US supply offsets Strait of Hormuz disruption",
+     "url": "https://www.thenationalnews.com/business/energy/2026/12/04/oil-prices-edge-lower-as-rising-us-supply-offsets-hormuz-disruption/",
+     "date": "2026-12-04"
     }
    ]
   },
@@ -31,25 +31,25 @@
    "id": "wti",
    "label": "WTI",
    "unit": "$/bbl",
-   "value": 86.99,
-   "week_ago": 83.08,
+   "value": 84.36,
+   "week_ago": 83.68,
    "pre_crisis": 67.02,
    "peak": {
     "value": 114.58,
     "date": "2026-04-07",
     "note": "EIA Cushing spot high via FRED."
    },
-   "note": "WTI rose 58 cents to settle at $86.99/bbl on 2 Dec (CNBC), extending the prior session's jump, as UKMTO and India's shipping minister confirmed two Liberia-flagged tankers (MT Leader, MT Glasgow) were struck exiting the Strait of Hormuz and Iran's navy claimed further mine strikes. week_ago is the 27 Nov settlement, $83.08.",
+   "note": "WTI fell $2.63 (3%) to settle at $84.36/bbl on 3 Dec (Bloomberg via Rigzone), snapping a two-session rally, on the same EIA inventory build and record output. week_ago is the 26 Nov print, $83.68 (WTI did not settle that day because of the US Thanksgiving holiday, so it was held at the 25 Nov settlement).",
    "source": {
-    "name": "CNBC — Oil rises as Mideast disruptions offset ample supply",
-    "url": "https://www.cnbc.com/2026/12/02/oil-price-shipping-hormuz-wti-brent.html",
-    "date": "2026-12-02"
+    "name": "Rigzone (Bloomberg) — Oil Falls as Traders Take Profits",
+    "url": "https://www.rigzone.com/news/wire/oil_falls_as_traders_take_profits-03-dec-2026-185235-article/",
+    "date": "2026-12-03"
    },
    "extra_sources": [
     {
-     "name": "CNBC — Oil rises as Mideast disruptions offset ample supply (1 Dec)",
-     "url": "https://www.cnbc.com/2026/12/01/oil-mideast-disruptions-supply-wti-brent-hormuz.html",
-     "date": "2026-12-01"
+     "name": "The National — Oil prices edge lower as rising US supply offsets Strait of Hormuz disruption",
+     "url": "https://www.thenationalnews.com/business/energy/2026/12/04/oil-prices-edge-lower-as-rising-us-supply-offsets-hormuz-disruption/",
+     "date": "2026-12-04"
     }
    ]
   },
@@ -57,7 +57,7 @@
    "id": "ttf",
    "label": "TTF gas",
    "unit": "€/MWh",
-   "value": 84.67,
+   "value": 78.57,
    "week_ago": 87.06,
    "pre_crisis": 32.0,
    "peak": {
@@ -65,11 +65,11 @@
     "date": "2026-10-30",
     "note": "New 2026 high, the first close above €100/MWh, surpassing the prior 97.93 set 28 Oct (Trading Economics)."
    },
-   "note": "Eased to about €84.67/MWh on 1 Dec (Trading Economics), down from about €85.83 on 30 Nov and €87.06 on 25 Nov; still below the €102.89 2026 high set 30 Oct.",
+   "note": "Eased further to about €78.57/MWh on 4 Dec (Trading Economics), down from €84.67 on 1 Dec; still below the €102.89 2026 high set 30 Oct.",
    "source": {
     "name": "Trading Economics — EU Natural Gas (TTF)",
     "url": "https://tradingeconomics.com/commodity/eu-natural-gas",
-    "date": "2026-12-01"
+    "date": "2026-12-04"
    },
    "extra_sources": [
     {
@@ -93,7 +93,7 @@
    "id": "jkm",
    "label": "JKM LNG",
    "unit": "$/MMBtu",
-   "value": 27.43,
+   "value": 26.98,
    "week_ago": 28.07,
    "pre_crisis": 10.75,
    "peak": {
@@ -101,11 +101,11 @@
     "date": "2026-10-30",
     "note": "New 2026 high, surpassing the prior 32.20 set 26 Oct (Trading Economics)."
    },
-   "note": "At $27.43/MMBtu on Trading Economics' 30 Nov print, down from $28.07 on 25 Nov, still well off the late-October highs.",
+   "note": "At $26.98/MMBtu on Trading Economics' 3 Dec print, down 1.7% on the day and down from $27.43 on 30 Nov, still well off the late-October highs.",
    "source": {
     "name": "Trading Economics — LNG Japan/Korea (JKM)",
     "url": "https://tradingeconomics.com/commodity/liquefied-natural-gas-japan-korea",
-    "date": "2026-11-30"
+    "date": "2026-12-03"
    },
    "extra_sources": [
     {
@@ -124,14 +124,14 @@
    "id": "henry-hub",
    "label": "Henry Hub",
    "unit": "$/MMBtu",
-   "value": 3.44,
+   "value": 3.65,
    "week_ago": 3.18,
    "pre_crisis": 2.99,
-   "note": "About $3.44/MMBtu on 1 Dec (Trading Economics), up from $3.18 on 23 Nov. Still largely insulated from the Hormuz and Red Sea turmoil.",
+   "note": "About $3.65/MMBtu on 4 Dec (Trading Economics), up from $3.44 on 1 Dec. Still largely insulated from the Hormuz and Red Sea turmoil.",
    "source": {
     "name": "Trading Economics — US Natural Gas (Henry Hub futures)",
     "url": "https://tradingeconomics.com/commodity/natural-gas",
-    "date": "2026-12-01"
+    "date": "2026-12-04"
    },
    "extra_sources": [
     {
@@ -147,8 +147,18 @@
    ]
   }
  ],
- "note": "Brent settled at $95.33/bbl and WTI at $86.99/bbl on 2 Dec, extending the prior session's roughly 4.8% jump (CNBC), after UKMTO and India's shipping minister confirmed two Liberia-flagged tankers (the crude tanker MT Leader, hit by a drone 1 Dec, and the LNG carrier MT Glasgow, struck by a projectile 2 Dec) while exiting the Strait of Hormuz, and Iran's navy claimed further mine strikes. ING said oil continues to flow from the Persian Gulf, pointing to a growing 2027 supply surplus that should limit further gains. OPEC+'s 29 Nov meeting ended without new 2027 quotas, deferring that decision to a 6 June 2027 meeting after a dispute with Iraq over capacity assessments; Reuters separately reported Iraq is weighing a pause or exit from OPEC over the same dispute, which Iraq's Oil Ministry denied (CNBC, citing Reuters).",
+ "note": "Brent fell $2.39 (2.5%) to settle at $92.94/bbl and WTI fell $2.63 (3%) to $84.36/bbl on 3 Dec, snapping a two-session rally (Bloomberg via Rigzone), as the EIA reported US commercial crude inventories (ex-SPR) rose 3.3 million barrels to 422.2 million for the week ended 27 Nov — the fourth straight weekly build — alongside record US crude output; the Strategic Petroleum Reserve fell to its lowest level in records dating to August 1982. Continuing Hormuz tanker attacks limited the decline: Kpler put total Hormuz oil clearance (excluding Iranian-origin cargoes) at an average 9 million b/d over the seven days to 1 Dec, 53% of the 17.1 million b/d prewar level (The National). The IEA separately said global oil supply outpaced demand for the first time since the conflict began, with crude inventories rising 1.7 million b/d in October.",
  "note_sources": [
+  {
+   "name": "Rigzone (Bloomberg) — Oil Falls as Traders Take Profits",
+   "url": "https://www.rigzone.com/news/wire/oil_falls_as_traders_take_profits-03-dec-2026-185235-article/",
+   "date": "2026-12-03"
+  },
+  {
+   "name": "The National — Oil prices edge lower as rising US supply offsets Strait of Hormuz disruption",
+   "url": "https://www.thenationalnews.com/business/energy/2026/12/04/oil-prices-edge-lower-as-rising-us-supply-offsets-hormuz-disruption/",
+   "date": "2026-12-04"
+  },
   {
    "name": "CNBC — Oil rises as Mideast disruptions offset ample supply",
    "url": "https://www.cnbc.com/2026/12/02/oil-price-shipping-hormuz-wti-brent.html",

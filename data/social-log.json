@@ -2765,6 +2765,18 @@
     "at": "2026-12-04T19:43:43.647Z",
     "media": "chart"
    }
+  },
+  "2026-12-04-digest": {
+   "x": {
+    "id": "2129167345989882339",
+    "at": "2026-12-05T10:53:48.191Z",
+    "media": "daily-board"
+   },
+   "bluesky": {
+    "attempts": 1,
+    "error": "Bluesky com.atproto.repo.createRecord 502: {\"error\":\"UpstreamFailure\",\"message\":\"UpstreamFailure\"}",
+    "last_try": "2026-12-05T10:53:49.503Z"
+   }
   }
  }
 }

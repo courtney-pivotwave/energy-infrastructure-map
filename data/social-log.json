@@ -2773,9 +2773,14 @@
     "media": "daily-board"
    },
    "bluesky": {
-    "attempts": 1,
-    "error": "Bluesky com.atproto.repo.createRecord 502: {\"error\":\"UpstreamFailure\",\"message\":\"UpstreamFailure\"}",
-    "last_try": "2026-12-05T10:53:49.503Z"
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n3wzchwuc72e",
+    "cid": "bafyreigplny7v7rhgsvenahzfalcqm6pw33t66nszxlopudu4avdo4qiau",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n3wzchwuc72e",
+     "cid": "bafyreigplny7v7rhgsvenahzfalcqm6pw33t66nszxlopudu4avdo4qiau"
+    },
+    "at": "2026-12-05T19:15:30.489Z",
+    "media": "daily-board"
    }
   }
  }

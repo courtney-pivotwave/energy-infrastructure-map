@@ -2219,8 +2219,21 @@
     47.6
    ],
    "size": 14,
-   "details": "Iraq. Supergiant field. ~1.5M bpd. Operated by BP/PetroChina JV. ~17 billion barrels remaining. Iraq's single largest producing field.",
-   "geo": "Iraq's post-2003 oil development has been dominated by Technical Service Contracts (TSCs) that give international oil companies fees rather than equity — a model designed to preserve Iraqi sovereignty over resources. The BP/PetroChina JV operating Rumaila is a notable example of UK-Chinese commercial cooperation in a US-liberated territory. Rumaila sits near the Kuwait border in the same geological formation as Burgan, and border disputes over the field were part of Iraq's 1990 justification for invading Kuwait."
+   "details": "Iraq. Supergiant field, the country's single largest producer: sustaining about 1.4 million bpd, below a 1.7 million bpd plateau target set in 2022 (cut from 2.1 million bpd). Operated by Basra Energy Company Ltd, a BP/PetroChina joint venture, alongside state-owned Basrah Oil Co. ~17 billion barrels remaining.",
+   "geo": "Iraq's post-2003 oil development has been dominated by Technical Service Contracts (TSCs) that give international oil companies fees rather than equity — a model designed to preserve Iraqi sovereignty over resources. The BP/PetroChina JV operating Rumaila is a notable example of UK-Chinese commercial cooperation in a US-liberated territory. Rumaila sits near the Kuwait border in the same geological formation as Burgan, and border disputes over the field were part of Iraq's 1990 justification for invading Kuwait.",
+   "capacity": {
+    "value": 1.4,
+    "unit": "mb/d",
+    "basis": "effective",
+    "source": {
+     "name": "Iraq Ministry of Oil review, via Iraq Business News",
+     "url": "https://www.iraq-businessnews.com/2026/02/05/oil-ministry-reviews-progress-at-rumaila-oil-field/",
+     "date": "2026-02-05"
+    },
+    "as_of": "2026-02-05",
+    "note": "Plateau target lowered to 1.7 mb/d in 2022 (from 2.1 mb/d); BP reports over 1.4 mb/d produced in 2024."
+   },
+   "verified": "2026-12-05"
   },
   {
    "id": "west-qurna-1-2-oil",

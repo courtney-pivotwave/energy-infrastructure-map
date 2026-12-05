@@ -1,6 +1,16 @@
 {
  "entries": [
   {
+   "date": "2026-12-05",
+   "kind": "data",
+   "headline": "Oil extends its fall as Reuters tallies a sharp rise in Hormuz tanker attacks since mid-October",
+   "changes": [
+    "Brent fell a second session, 1.4% to $91.63/bbl, and WTI fell 1.4% to $83.15/bbl on Dec 4, as thin holiday-season trading and a weak US jobs report outweighed renewed Hormuz attacks.",
+    "Reuters, cited by ISW/Critical Threats, reported Iran has attacked ships on Hormuz's US-protected southern shipping route 21 times since Oct 11, versus 16 times in the war's first seven-plus months, and that US forces have struck Iranian cruise-missile sites almost daily since Nov 22.",
+    "Iran's navy claimed another, unconfirmed tanker explosion east of the strait on Dec 4."
+   ]
+  },
+  {
    "date": "2026-12-04",
    "kind": "data",
    "headline": "Oil prices drop as US crude stocks build; IMO says Hormuz attacks at their worst since summer",

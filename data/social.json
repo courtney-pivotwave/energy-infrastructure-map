@@ -2709,6 +2709,21 @@
     "Shipping"
    ],
    "reply_to": null
+  },
+  {
+   "id": "2026-12-05-digest",
+   "created": "2026-12-05",
+   "type": "digest",
+   "text": "Brent and WTI fell for a second day to $91.63 and $83.15 on Dec 4, as thin trading outweighed Hormuz attacks. Reuters: Iran has hit ships on the strait's southern route 21 times since Oct 11, vs. 16 in the war's first 7 months. US diesel: $5.47/gal.",
+   "url": "https://strategicenergymap.org/",
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "OOTT",
+    "Iran"
+   ],
+   "reply_to": null
   }
  ]
 }

@@ -1,23 +1,23 @@
 {
- "as_of": "2026-12-03",
+ "as_of": "2026-12-04",
  "benchmarks": [
   {
    "id": "brent",
    "label": "Brent",
    "unit": "$/bbl",
-   "value": 92.94,
-   "week_ago": 96.57,
+   "value": 91.63,
+   "week_ago": 95.44,
    "pre_crisis": 72.48,
    "peak": {
     "value": 126,
     "date": "2026-04-30",
     "note": "Futures intraday wartime high (Wikipedia chronology). Physical Dated Brent (EIA spot via FRED) peaked at $138.21 on 2026-04-07 and was $114.89 on 2026-09-22."
    },
-   "note": "Brent fell $2.39 (2.5%) to settle at $92.94/bbl on 3 Dec (Bloomberg via Rigzone), snapping a two-session rally, as the EIA reported a fourth straight weekly US crude inventory build and record US output; continuing Hormuz tanker attacks limited the decline. week_ago is the 26 Nov settlement, $96.57.",
+   "note": "Brent fell $1.31 (1.4%) to settle at $91.63/bbl on 4 Dec (Bloomberg via Rigzone), a second straight decline, on thin holiday-season volume and a broader risk-off selloff. week_ago is the 27 Nov settlement, $95.44.",
    "source": {
-    "name": "Rigzone (Bloomberg) — Oil Falls as Traders Take Profits",
-    "url": "https://www.rigzone.com/news/wire/oil_falls_as_traders_take_profits-03-dec-2026-185235-article/",
-    "date": "2026-12-03"
+    "name": "Rigzone (Bloomberg) — Oil Ends Week Lower Amid Market Slump",
+    "url": "https://www.rigzone.com/news/oil_ends_week_lower_amid_market_slump-04-dec-2026-185247-article",
+    "date": "2026-12-04"
    },
    "extra_sources": [
     {
@@ -31,19 +31,19 @@
    "id": "wti",
    "label": "WTI",
    "unit": "$/bbl",
-   "value": 84.36,
-   "week_ago": 83.68,
+   "value": 83.15,
+   "week_ago": 83.08,
    "pre_crisis": 67.02,
    "peak": {
     "value": 114.58,
     "date": "2026-04-07",
     "note": "EIA Cushing spot high via FRED."
    },
-   "note": "WTI fell $2.63 (3%) to settle at $84.36/bbl on 3 Dec (Bloomberg via Rigzone), snapping a two-session rally, on the same EIA inventory build and record output. week_ago is the 26 Nov print, $83.68 (WTI did not settle that day because of the US Thanksgiving holiday, so it was held at the 25 Nov settlement).",
+   "note": "WTI fell $1.21 (1.4%) to settle at $83.15/bbl on 4 Dec (Bloomberg via Rigzone), a second straight decline, on the same thin-volume, risk-off session. week_ago is the 27 Nov settlement, $83.08.",
    "source": {
-    "name": "Rigzone (Bloomberg) — Oil Falls as Traders Take Profits",
-    "url": "https://www.rigzone.com/news/wire/oil_falls_as_traders_take_profits-03-dec-2026-185235-article/",
-    "date": "2026-12-03"
+    "name": "Rigzone (Bloomberg) — Oil Ends Week Lower Amid Market Slump",
+    "url": "https://www.rigzone.com/news/oil_ends_week_lower_amid_market_slump-04-dec-2026-185247-article",
+    "date": "2026-12-04"
    },
    "extra_sources": [
     {
@@ -147,8 +147,18 @@
    ]
   }
  ],
- "note": "Brent fell $2.39 (2.5%) to settle at $92.94/bbl and WTI fell $2.63 (3%) to $84.36/bbl on 3 Dec, snapping a two-session rally (Bloomberg via Rigzone), as the EIA reported US commercial crude inventories (ex-SPR) rose 3.3 million barrels to 422.2 million for the week ended 27 Nov — the fourth straight weekly build — alongside record US crude output; the Strategic Petroleum Reserve fell to its lowest level in records dating to August 1982. Continuing Hormuz tanker attacks limited the decline: Kpler put total Hormuz oil clearance (excluding Iranian-origin cargoes) at an average 9 million b/d over the seven days to 1 Dec, 53% of the 17.1 million b/d prewar level (The National). The IEA separately said global oil supply outpaced demand for the first time since the conflict began, with crude inventories rising 1.7 million b/d in October.",
+ "note": "Brent fell $1.31 (1.4%) to settle at $91.63/bbl and WTI fell $1.21 (1.4%) to $83.15/bbl on 4 Dec, a second straight decline (Bloomberg via Rigzone), on thin holiday-season volume, a broader risk-off selloff and a weak November US payrolls report; open interest in Brent fell to its lowest since September 2024. Macquarie forecast a roughly 3 million b/d 2027 supply surplus, echoing the IEA, Goldman Sachs and JPMorgan. Crude had rebounded midweek on Hormuz tanker and infrastructure attacks before giving back those gains; Reuters/ISW reported Iran has attacked vessels on Hormuz's US-protected southern route 21 times since 11 Oct, versus 16 times in the war's first seven-plus months, and that US forces have struck Iranian cruise-missile sites almost daily since 22 Nov.",
  "note_sources": [
+  {
+   "name": "Rigzone (Bloomberg) — Oil Ends Week Lower Amid Market Slump",
+   "url": "https://www.rigzone.com/news/oil_ends_week_lower_amid_market_slump-04-dec-2026-185247-article",
+   "date": "2026-12-04"
+  },
+  {
+   "name": "ISW/Critical Threats — Iran Update, December 4, 2026",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-december-4-2026",
+   "date": "2026-12-04"
+  },
   {
    "name": "Rigzone (Bloomberg) — Oil Falls as Traders Take Profits",
    "url": "https://www.rigzone.com/news/wire/oil_falls_as_traders_take_profits-03-dec-2026-185235-article/",

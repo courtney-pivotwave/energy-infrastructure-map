@@ -1,8 +1,68 @@
 {
- "updated": "2026-12-04",
- "situation_headline": "Brent and WTI fell to $92.94 and $84.36 on Dec 3 as US crude stocks posted a fourth weekly build, snapping a two-day rally; IMO says Hormuz attacks hit their highest intensity since summer, with 150 incidents, 26 seafarer deaths since Feb.",
+ "updated": "2026-12-05",
+ "situation_headline": "Brent and WTI fell for a second session to $91.63 and $83.15 on Dec 4 in thin, risk-off trading. Reuters/ISW: Iran has attacked ships on Hormuz's US-protected southern route 21 times since Oct 11, versus 16 in the war's first seven-plus months, with near-daily US strikes on Iranian missile sites since Nov 22.",
  "situation_summary": "US-Israeli strikes on Iran on 28 February 2026 set off a regional war. Iran closed the Strait of Hormuz, and it has not reopened to normal traffic, cutting off most Gulf oil and LNG exports; the IEA calls it the largest supply disruption in oil-market history. Retaliatory strikes damaged Gulf energy assets: Qatar lost ~17% of its LNG capacity for 3-5 years at Ras Laffan, Israel hit South Pars, and Saudi (Ras Tanura, SAMREF, Abqaiq, Jazan), Emirati (Fujairah, Shah, Habshan) and Kuwaiti (Mina al-Ahmadi) facilities were hit. An 8 April ceasefire and a 17 June US-Iran MoU briefly revived traffic and pushed oil back to pre-war levels, but the truce collapsed on 7-8 July. Since then the US has blockaded Iranian ports (from 14 July), Iran runs a permit-and-toll regime, and tanker attacks continue. The second front is the Red Sea: the Houthis declared a ban on Saudi shipping from 20 July, struck tankers and the Jazan refinery, and seized Mocha on 10 September. Drones from Iraq hit Abqaiq (27 July) and shut the East-West bypass pipeline (10-11 September); it restarted at reduced rates around 22 September and by 28 September flows had recovered to roughly 3.5 mb/d, about half its 7 mb/d capacity. Saudi Arabia has also offset the outage by selling roughly 60 million barrels for ship-to-ship transfer at Sohar, Oman, pushing STS capacity there and at Fujairah to its limit and tightening the VLCC market. In the Black Sea, Ukrainian strikes on Russian ports and refineries (Baltic ports in March, Novorossiysk/CPC, Tuapse, Moscow) and Turkey briefly halted Novorossiysk-bound transit permits in early August before resuming them two days later. Policy responses include a record 400 mb IEA stock release (US 172 mb), the UAE's exit from OPEC (1 May) and US consideration of diesel export curbs. US LNG exports are at records as new trains start up (Golden Pass, Corpus Christi Stage 3), and Panama Canal and Trans Mountain flows to Asia have risen. As of 1 October Brent was around $99-100 (pre-crisis ~$72.5) and TTF ~€73/MWh (pre-crisis ~€32). Iran offered at the UN to reopen the strait within a week if the US lifted its naval blockade; Trump rejected the offer on 26 September. By late September, JPMorgan and Goldman Sachs estimated regional oil flows had recovered close to pre-war volumes even as tanker attacks and reporting gaps persist, while Trump and Iran continued trading claims over sanctions relief and the sequencing of any reopening.",
  "events": [
+  {
+   "id": "2026-12-05-reuters-isw-hormuz-attack-tempo",
+   "date": "2026-12-04",
+   "title": "Reuters/ISW: Iran's attacks on Hormuz's southern shipping route up sharply since mid-October",
+   "summary": "Reuters, cited in ISW/Critical Threats' 4 December Iran Update, reported that Iran attacked vessels on the US-protected southern transit route off Oman's Musandam Peninsula 21 times between 11 October and 4 December — including eight times in six days in late November — versus 16 attacks in that same area from the war's 28 February start through 10 October; Iran has also targeted tugboats supporting US escort operations (reported, Reuters via ISW/CTP). Iran has used dhows since October to fire rocket-propelled grenades at ships or attach limpet mines to hulls, per the same report. US officials told Western media on 2 December that US forces have struck Iranian cruise-missile launch sites used against transiting vessels almost daily since 22 November, and CENTCOM has thwarted at least two Iranian attempts to re-mine the strait with unmanned surface vessels since 29 November, after the US said in August it had demined the strait (US officials, unverified operational claims; attack-count and method reporting independently sourced to Reuters).",
+   "category": "shipping",
+   "severity": "medium",
+   "coords": null,
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "ISW/Critical Threats — Iran Update, December 4, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-4-2026",
+     "date": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-05-irgc-tanker-explosion-claim-dec4",
+   "date": "2026-12-04",
+   "title": "Iran's navy claims another tanker exploded east of Hormuz; no independent confirmation",
+   "summary": "Iran's IRGC Navy said an oil tanker exploded east of the Strait of Hormuz on 4 December, continuing a string of daily tanker-mine and explosion claims since late November (Iranian state media/IRGC claim, unverified). As of 5 December no shipowner, flag state, UKMTO or other independent source had confirmed the incident, named the vessel, or given its flag.",
+   "category": "military",
+   "severity": "low",
+   "coords": null,
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "unverified",
+   "sources": [
+    {
+     "name": "ISW/Critical Threats — Iran Update, December 4, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-4-2026",
+     "date": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-05-brent-wti-fall-second-session",
+   "date": "2026-12-04",
+   "title": "Brent, WTI fall for a second session to $91.63, $83.15 on thin, risk-off trading",
+   "summary": "Brent settled $1.31 (1.4%) lower at $91.63/bbl and WTI settled $1.21 (1.4%) lower at $83.15/bbl on 4 December, a second straight decline, as light holiday-season volume, a broader risk-off selloff and a weak November US payrolls report weighed on sentiment; open interest in Brent fell to its lowest since September 2024 (confirmed settlement, Bloomberg via Rigzone). Macquarie forecast a roughly 3 million b/d supply surplus in 2027, echoing the IEA, Goldman Sachs and JPMorgan. Crude had rebounded midweek on tanker and infrastructure attacks before giving back those gains; Middle East exports have held up and Hormuz flows remain uncertain, per the same report.",
+   "category": "market",
+   "severity": "low",
+   "coords": null,
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "Rigzone (Bloomberg) — Oil Ends Week Lower Amid Market Slump",
+     "url": "https://www.rigzone.com/news/oil_ends_week_lower_amid_market_slump-04-dec-2026-185247-article",
+     "date": "2026-12-04"
+    }
+   ]
+  },
   {
    "id": "2026-12-04-brent-wti-fall-inventory-build",
    "date": "2026-12-03",

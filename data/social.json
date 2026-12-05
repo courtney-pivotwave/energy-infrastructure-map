@@ -2724,6 +2724,21 @@
     "Iran"
    ],
    "reply_to": null
+  },
+  {
+   "id": "2026-12-05-explainer-rumaila-oil",
+   "created": "2026-12-05",
+   "type": "explainer",
+   "text": "Iraq's Rumaila field, run by a BP/PetroChina JV, is Iraq's largest producer at ~1.4M b/d, below its 1.7M b/d plateau target. Hormuz disruptions cut wider Basra Oil Co. output to ~900,000 b/d in March, from ~3.3 million.",
+   "url": "https://strategicenergymap.org/facilities/rumaila-oil/",
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Iraq",
+    "OPEC"
+   ],
+   "reply_to": null
   }
  ]
 }

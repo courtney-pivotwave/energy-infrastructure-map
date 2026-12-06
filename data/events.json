@@ -347,17 +347,27 @@
    "id": "2026-11-30-houthi-gas-facility-drone-strike-claim",
    "date": "2026-11-30",
    "title": "Houthis claim drone strike on Saudi gas facility, small fire reported",
-   "summary": "Houthi military spokesman Yahya Saree said the group struck a civilian gas facility in southwestern Saudi Arabia with a drone on 30 November, calling it retaliation for \"Saudi aggression\" (Houthi claim, unverified). A small fire resulted, per CNBC; no casualties were reported, and neither the facility nor its operator was identified by name, so no asset tracked here can be tied to the claim and no independent confirmation was found this run.",
+   "summary": "Houthi military spokesman Yahya Saree said the group struck a civilian gas facility with a drone on 30 November, calling it retaliation for \"Saudi aggression\" against Yemeni gas stations and civilian facilities (Houthi claim, unverified). CNBC and ISW/Critical Threats Project subsequently identified the target as a gas facility in Khamis Mushait, Asir province; Saudi authorities said the resulting fire was limited and did not affect operations (reported). No casualties were reported and no operator has been named, so no asset tracked here can be tied to the claim.",
    "category": "military",
    "severity": "low",
    "coords": null,
    "assets": [],
-   "confidence": "unverified",
+   "confidence": "reported",
    "sources": [
     {
      "name": "CNBC — Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says",
      "url": "https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html",
      "date": "2026-11-30"
+    },
+    {
+     "name": "CNBC — Oil rises as Mideast disruptions offset ample supply",
+     "url": "https://www.cnbc.com/2026/12/01/oil-mideast-disruptions-supply-wti-brent-hormuz.html",
+     "date": "2026-12-01"
+    },
+    {
+     "name": "Critical Threats Project / ISW — Iran Update, December 1, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-1-2026",
+     "date": "2026-12-01"
     }
    ]
   },

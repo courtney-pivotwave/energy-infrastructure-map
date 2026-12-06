@@ -2061,14 +2061,14 @@
     "basis": "nameplate",
     "source": {
      "name": "Kuwait National Petroleum Co. (KNPC) — Mina Abdullah Refinery",
-     "url": "https://www.knpc.com/en/our-business/crude-oil-refining/mina-abdullah-refinery",
-     "date": "2026-11-12"
+     "url": "https://www.knpc.com/en/our-business/oil-refining/mina-abdullah-refinery",
+     "date": "2026-12-06"
     },
-    "as_of": "2026-11-12"
+    "as_of": "2026-12-06"
    },
    "details": "Kuwait. Kuwait National Petroleum Co. ~454,000 bpd. Refinery on the coast south of Kuwait City.",
    "geo": "One of Kuwait's three refineries, next to Mina al-Ahmadi, which was hit the same day. Their products are exported through the Strait of Hormuz, which KPC names as the limit on output.",
-   "verified": "2026-11-12"
+   "verified": "2026-12-06"
   },
   {
    "id": "riyadh-refinery",

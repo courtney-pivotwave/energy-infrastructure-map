@@ -1,6 +1,17 @@
 {
  "entries": [
   {
+   "date": "2026-12-06",
+   "kind": "data",
+   "headline": "Quiet weekend: no major change in Hormuz attacks or oil prices since Dec 4",
+   "changes": [
+    "No independently confirmed new developments in the Strait of Hormuz or Red Sea since Dec 4; unverified Iranian mine-strike claims continue.",
+    "Brent and WTI remain near $91.63/bbl and $83.15/bbl, their Dec 4 settlement levels.",
+    "Ukrainian drones attacked Nizhnekamsk, Tatarstan, overnight on Dec 3; the city's mayor confirmed damage in the industrial zone, which houses the Taneco refinery, one of Russia's largest. Under review.",
+    "Re-checked the Mina Abdullah refinery (Kuwait) entry against KNPC's current page; its 454,000 bpd capacity figure still holds."
+   ]
+  },
+  {
    "date": "2026-12-05",
    "kind": "data",
    "headline": "Oil extends its fall as Reuters tallies a sharp rise in Hormuz tanker attacks since mid-October",

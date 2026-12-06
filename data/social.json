@@ -2724,6 +2724,36 @@
     "Iran"
    ],
    "reply_to": null
+  },
+  {
+   "id": "2026-12-06-digest",
+   "created": "2026-12-06",
+   "type": "digest",
+   "text": "No major developments since Dec 4: Iran's attacks on tankers along Hormuz's southern shipping route continue at an elevated pace, per Reuters/ISW. Brent and WTI hold near $91.63 and $83.15/bbl. US diesel: $5.47/gal.",
+   "url": "https://strategicenergymap.org/",
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Hormuz",
+    "OilPrices"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-06-explainer-mina-abdullah-refinery",
+   "created": "2026-12-06",
+   "type": "explainer",
+   "text": "Kuwait's Mina Abdullah refinery can process up to 454,000 b/d, per KNPC. A March drone strike idled a unit; KPC says Kuwait's refineries are running again, bottlenecked by Hormuz transit capacity.",
+   "url": "https://strategicenergymap.org/facilities/mina-abdullah-refinery/",
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Kuwait",
+    "Refining"
+   ],
+   "reply_to": null
   }
  ]
 }

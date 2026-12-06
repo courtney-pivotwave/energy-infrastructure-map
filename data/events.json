@@ -149,6 +149,29 @@
    ]
   },
   {
+   "id": "2026-12-03-taneco-refinery-drone-strike",
+   "date": "2026-12-03",
+   "title": "Ukrainian drones hit Nizhnekamsk industrial zone; Taneco refinery said to be target",
+   "summary": "Ukrainian drones carried out a large-scale overnight attack on Nizhnekamsk, Tatarstan, on 3 December; the city's mayor, Radmir Belyaev, confirmed drone damage in the industrial zone and said there were no casualties (confirmed, via the Moscow Times). A Ukrainian monitoring channel said the Taneco refinery — one of Russia's largest, with a nameplate capacity of about 16.2 million tonnes (roughly 324,000 b/d) a year per Tatneft figures — was the target; the mayor's statement did not confirm which facility was hit, and no independent damage assessment of the refinery itself has been found (reported, Moscow Times). Reuters, cited by the same report, said Ukraine struck 16 major Russian refineries between 30 October and 25 November, cutting Russian refining by about 45% by mid-November.",
+   "category": "infrastructure",
+   "severity": "medium",
+   "coords": [
+    55.638,
+    51.82
+   ],
+   "assets": [
+    "taneco-refinery"
+   ],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "The Moscow Times — Ukraine attacked one of Russia's largest refineries in Tatarstan",
+     "url": "https://ru.themoscowtimes.com/2026/12/03/ukraina-atakovala-odin-iz-krupneyshih-rossiyskih-neftezavodov-v-tatarstane-a813494",
+     "date": "2026-12-03"
+    }
+   ]
+  },
+  {
    "id": "2026-12-03-houthi-missile-debris-riyadh-tower",
    "date": "2026-12-03",
    "title": "Houthi missile intercepted over Riyadh; debris hits office tower, injures four",

@@ -2023,6 +2023,31 @@
    "verified": "2026-11-24"
   },
   {
+   "id": "taneco-refinery",
+   "name": "Taneco refinery (Nizhnekamsk)",
+   "kind": "refinery",
+   "coords": [
+    55.638,
+    51.82
+   ],
+   "size": 5,
+   "capacity": {
+    "value": 16.2,
+    "unit": "mtpa",
+    "basis": "nameplate",
+    "source": {
+     "name": "The Moscow Times — Ukraine attacked one of Russia's largest refineries in Tatarstan",
+     "url": "https://ru.themoscowtimes.com/2026/12/03/ukraina-atakovala-odin-iz-krupneyshih-rossiyskih-neftezavodov-v-tatarstane-a813494",
+     "date": "2026-12-03"
+    },
+    "as_of": "2026-12-03",
+    "note": "About 324,000 b/d equivalent; Tatneft figure as reported, not checked against Global Energy Monitor"
+   },
+   "details": "Russia (Tatarstan). Operated by Tatneft. ~16.2 million tonnes a year (about 324,000 bpd), one of Russia's largest refineries. Repeatedly struck by Ukrainian long-range drones through 2026, most recently Dec 3.",
+   "geo": "Part of Nizhnekamsk's industrial zone, which also hosts the Nizhnekamskneftekhim petrochemical complex and the Taif-NK refinery, more than 1,000 km from the Ukrainian border. Reuters, cited by the Moscow Times, reported Ukraine struck 16 major Russian refineries between 30 Oct and 25 Nov 2026, cutting Russian refining by about 45% by mid-November.",
+   "verified": "2026-12-06"
+  },
+  {
    "id": "bazan-haifa-refinery",
    "name": "Bazan refinery (Haifa)",
    "kind": "refinery",

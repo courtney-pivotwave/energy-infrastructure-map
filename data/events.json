@@ -1,8 +1,80 @@
 {
- "updated": "2026-12-06",
- "situation_headline": "No major change since Dec 4: Iran's attacks on Hormuz's US-protected southern shipping route continue at an elevated pace (Reuters/ISW), and Brent and WTI remain near $91.63 and $83.15 after that session's second straight decline.",
+ "updated": "2026-12-07",
+ "situation_headline": "UKMTO confirmed a tanker attack off the UAE on Dec 6 — reportedly a US-sanctioned vessel tied to Iranian oil evasion — as Brent and WTI added back over $1/bbl in early Dec 7 trading from Dec 4's $91.63 and $83.15 lows (Reuters).",
  "situation_summary": "US-Israeli strikes on Iran on 28 February 2026 set off a regional war. Iran closed the Strait of Hormuz, and it has not reopened to normal traffic, cutting off most Gulf oil and LNG exports; the IEA calls it the largest supply disruption in oil-market history. Retaliatory strikes damaged Gulf energy assets: Qatar lost ~17% of its LNG capacity for 3-5 years at Ras Laffan, Israel hit South Pars, and Saudi (Ras Tanura, SAMREF, Abqaiq, Jazan), Emirati (Fujairah, Shah, Habshan) and Kuwaiti (Mina al-Ahmadi) facilities were hit. An 8 April ceasefire and a 17 June US-Iran MoU briefly revived traffic and pushed oil back to pre-war levels, but the truce collapsed on 7-8 July. Since then the US has blockaded Iranian ports (from 14 July), Iran runs a permit-and-toll regime, and tanker attacks continue. The second front is the Red Sea: the Houthis declared a ban on Saudi shipping from 20 July, struck tankers and the Jazan refinery, and seized Mocha on 10 September. Drones from Iraq hit Abqaiq (27 July) and shut the East-West bypass pipeline (10-11 September); it restarted at reduced rates around 22 September and by 28 September flows had recovered to roughly 3.5 mb/d, about half its 7 mb/d capacity. Saudi Arabia has also offset the outage by selling roughly 60 million barrels for ship-to-ship transfer at Sohar, Oman, pushing STS capacity there and at Fujairah to its limit and tightening the VLCC market. In the Black Sea, Ukrainian strikes on Russian ports and refineries (Baltic ports in March, Novorossiysk/CPC, Tuapse, Moscow) and Turkey briefly halted Novorossiysk-bound transit permits in early August before resuming them two days later. Policy responses include a record 400 mb IEA stock release (US 172 mb), the UAE's exit from OPEC (1 May) and US consideration of diesel export curbs. US LNG exports are at records as new trains start up (Golden Pass, Corpus Christi Stage 3), and Panama Canal and Trans Mountain flows to Asia have risen. As of 1 October Brent was around $99-100 (pre-crisis ~$72.5) and TTF ~€73/MWh (pre-crisis ~€32). Iran offered at the UN to reopen the strait within a week if the US lifted its naval blockade; Trump rejected the offer on 26 September. By late September, JPMorgan and Goldman Sachs estimated regional oil flows had recovered close to pre-war volumes even as tanker attacks and reporting gaps persist, while Trump and Iran continued trading claims over sanctions relief and the sequencing of any reopening.",
  "events": [
+  {
+   "id": "2026-12-07-ukmto-uae-tanker-sanctioned-vessel",
+   "date": "2026-12-06",
+   "title": "Tanker struck off UAE anchorage; reportedly a US-sanctioned vessel tied to Iranian oil evasion",
+   "summary": "UKMTO reported an attack on a vessel anchored off the United Arab Emirates on 6 December. ISW/Critical Threats said the vessel was reportedly the Alexandra, a tanker the US sanctioned in 2025 for facilitating Iranian oil-export evasion, and that it was the second US-sanctioned tanker struck off the UAE in two days, citing a 5 December report from maritime-risk firm Tilt.now that four tankers were hit, including a sanctioned vessel and an Indian-flagged VLCC (reported, ISW/Critical Threats citing UKMTO; vessel identities not independently confirmed beyond that account).",
+   "category": "shipping",
+   "severity": "medium",
+   "coords": null,
+   "assets": ["strait-of-hormuz"],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "Critical Threats (ISW) — Iran Update, December 6, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-6-2026",
+     "date": "2026-12-06"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-07-desh-viraat-fujairah-anchorage",
+   "date": "2026-12-05",
+   "title": "Indian-flagged tanker Desh Viraat hit by projectile at Fujairah anchorage",
+   "summary": "India's shipping minister Sarbananda Sonowal said the Indian-flagged tanker Desh Viraat was struck by an unknown projectile while at anchor off Fujairah, UAE, on 5 December; no casualties were reported (reported, Reuters). Maritime intelligence service Marisks separately reported six possible tanker attacks off the UAE's eastern coast within about 48 hours, a count not independently corroborated this run.",
+   "category": "shipping",
+   "severity": "medium",
+   "coords": null,
+   "assets": ["fujairah"],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "Reuters via AsiaOne — Oil rises over US$1 a barrel on supply concerns, tanker attacks",
+     "url": "https://www.asiaone.com/money/oil-rises-over-us1-barrel-supply-concerns-tanker-attacks",
+     "date": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-07-ratcliffe-iran-export-blockade-december",
+   "date": "2026-12-05",
+   "title": "CIA director says US blockade will end Iran's oil exports by close of December",
+   "summary": "CIA Director John Ratcliffe said on 5 December at the Reagan National Defense Forum that the US Navy's blockade of Iran's Persian Gulf access had cut off the regime's oil revenue, and predicted Iran's crude exports would ‘effectively end’ by the close of December — for the first time in 47 years (US official statement, unverified forecast). He said the administration would rely on continued economic pressure rather than further military strikes, calling the approach ‘strategic patience.’",
+   "category": "policy",
+   "severity": "low",
+   "coords": null,
+   "assets": [],
+   "confidence": "unverified",
+   "sources": [
+    {
+     "name": "All Israel News — US officials signal confidence Iran blockade will force concessions without new strikes",
+     "url": "https://allisraelnews.com/us-officials-signal-confidence-iran-blockade-will-force-concessions-without-new-strikes",
+     "date": "2026-12-06"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-07-houthi-east-west-pipeline-shuqaiq-claim",
+   "date": "2026-12-03",
+   "title": "Houthis claim new strikes on East-West pipeline pumping station, Shuqaiq power plant",
+   "summary": "The Houthis claimed strikes on an oil pumping station on Saudi Arabia's East-West Pipeline and a power plant in Shuqaiq, Jizan province, on 3 December (Houthi claim, unverified, per ISW/Critical Threats). Saudi Arabia did not confirm or comment on the claim. Saudi air defenses reportedly intercepted a cruise missile, two ballistic missiles and four drones over Riyadh and western Saudi Arabia the same day.",
+   "category": "military",
+   "severity": "low",
+   "coords": null,
+   "assets": ["east-west-pipeline"],
+   "confidence": "unverified",
+   "sources": [
+    {
+     "name": "Critical Threats (ISW) — Iran Update, December 3, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-03-2026",
+     "date": "2026-12-03"
+    }
+   ]
+  },
   {
    "id": "2026-12-05-reuters-isw-hormuz-attack-tempo",
    "date": "2026-12-04",

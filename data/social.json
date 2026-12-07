@@ -2754,6 +2754,36 @@
     "Refining"
    ],
    "reply_to": null
+  },
+  {
+   "id": "2026-12-07-digest",
+   "created": "2026-12-07",
+   "type": "digest",
+   "text": "UKMTO confirmed a tanker anchored off the UAE was hit Dec 6 — reportedly the Alexandra, sanctioned by the US in 2025 for Iran oil evasion (ISW). Brent and WTI, $91.63/$83.15 at Dec 4's close, added back over $1 in early Monday trading (Reuters).",
+   "url": "https://strategicenergymap.org/",
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "UAE",
+    "Tankers"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-07-explainer-east-west-pipeline",
+   "created": "2026-12-07",
+   "type": "explainer",
+   "text": "Saudi Arabia's East-West Pipeline moves up to 7 million bpd to Yanbu, bypassing Hormuz. It carried 5.8 million bpd as of Oct 6. Houthis claimed a fresh pumping-station strike Dec 3, unconfirmed by Riyadh.",
+   "url": "https://strategicenergymap.org/facilities/east-west-pipeline/",
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Pipelines",
+    "SaudiArabia"
+   ],
+   "reply_to": null
   }
  ]
 }

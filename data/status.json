@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "assets": {
   "strait-of-hormuz": {
    "status": "closed",
-   "summary": "Effectively closed to normal commercial traffic since 28 Feb 2026: Iran's Strait Authority requires permits and fees, and a US naval blockade of Iranian ports has been in force since 14 July. UKMTO confirmed drone/projectile hits on the tankers MT Leader (1 Dec) and MT Glasgow (2 Dec); Iran's navy separately claimed mine strikes and tanker fires on 1, 2, 3 and 4 December, including an unconfirmed tanker explosion east of the strait on 4 December — no vessel names, flags or independent confirmation found for any of these claims (Iranian state media/IRGC, unverified). Reuters, cited in ISW/CTP's 4 December Iran Update, reported Iran attacked vessels on the US-protected southern route off Musandam 21 times between 11 Oct and 4 Dec, versus 16 times from the war's start through 10 Oct, and that US forces have struck Iranian cruise-missile sites used against shipping almost daily since 22 Nov and thwarted at least two attempts since 29 Nov to re-mine the strait (reported). The IMO's tally of incidents in and around the strait since 28 Feb reached 150 through 2 Dec, including 26 seafarer deaths (reported, NYT/IMO via CNBC); Kpler put total Hormuz oil clearance, excluding Iranian-origin cargoes, at 53% of the 17.1 million b/d prewar level over the seven days to 1 Dec (reported, The National). Brent and WTI fell a second session on 4 Dec, to $91.63/bbl and $83.15/bbl, as rising US inventories and thin, risk-off trading outweighed the renewed attacks (confirmed settlement, Bloomberg via Rigzone). No new independently confirmed developments found through 6 Dec; continued unverified IRGC mine-strike claims noted but not independently corroborated.",
+   "summary": "Effectively closed to normal commercial traffic since 28 Feb 2026: Iran's Strait Authority requires permits and fees, and a US naval blockade of Iranian ports has been in force since 14 July. UKMTO confirmed drone/projectile hits on the tankers MT Leader (1 Dec) and MT Glasgow (2 Dec); Iran's navy separately claimed mine strikes and tanker fires on 1, 2, 3 and 4 December, including an unconfirmed tanker explosion east of the strait on 4 December — no vessel names, flags or independent confirmation found for any of these claims (Iranian state media/IRGC, unverified). Reuters, cited in ISW/CTP's 4 December Iran Update, reported Iran attacked vessels on the US-protected southern route off Musandam 21 times between 11 Oct and 4 Dec, versus 16 times from the war's start through 10 Oct, and that US forces have struck Iranian cruise-missile sites used against shipping almost daily since 22 Nov and thwarted at least two attempts since 29 Nov to re-mine the strait (reported). The IMO's tally of incidents in and around the strait since 28 Feb reached 150 through 2 Dec, including 26 seafarer deaths (reported, NYT/IMO via CNBC); Kpler put total Hormuz oil clearance, excluding Iranian-origin cargoes, at 53% of the 17.1 million b/d prewar level over the seven days to 1 Dec (reported, The National). Brent and WTI fell a second session on 4 Dec, to $91.63/bbl and $83.15/bbl, as rising US inventories and thin, risk-off trading outweighed the renewed attacks (confirmed settlement, Bloomberg via Rigzone). UKMTO reported a further attack on 6 Dec on a vessel anchored off the UAE that ISW/Critical Threats said was reportedly the Alexandra, a tanker the US sanctioned in 2025 for Iranian oil-export evasion — the second sanctioned vessel reportedly struck off the UAE in two days (reported, ISW/Critical Threats; vessel identity not independently confirmed beyond that account). India's shipping minister Sarbananda Sonowal said the Indian-flagged tanker Desh Viraat was hit by an unknown projectile at anchor off Fujairah, UAE, on 5 Dec, with no casualties (reported, Reuters). CIA Director John Ratcliffe said on 5 Dec that the US Navy blockade had cut off Iran's oil revenue and predicted Iranian crude exports would 'effectively end' by the close of December (US official statement, unverified forecast). Brent and WTI added back more than $1/bbl in early 7 Dec trading from the 4 Dec lows on renewed attack reports (Reuters); not yet a settlement figure.",
    "since": "2026-02-28",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "confidence": "confirmed",
    "sources": [
     {
@@ -37,6 +37,21 @@
      "name": "CNBC — Iran threatens to retaliate regionwide if its energy sites are hit",
      "url": "https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html",
      "date": "2026-12-03"
+    },
+    {
+     "name": "Critical Threats (ISW) — Iran Update, December 6, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-6-2026",
+     "date": "2026-12-06"
+    },
+    {
+     "name": "Reuters via AsiaOne — Oil rises over US$1 a barrel on supply concerns, tanker attacks",
+     "url": "https://www.asiaone.com/money/oil-rises-over-us1-barrel-supply-concerns-tanker-attacks",
+     "date": "2026-12-07"
+    },
+    {
+     "name": "All Israel News — US officials signal confidence Iran blockade will force concessions without new strikes",
+     "url": "https://allisraelnews.com/us-officials-signal-confidence-iran-blockade-will-force-concessions-without-new-strikes",
+     "date": "2026-12-06"
     }
    ]
   },
@@ -169,9 +184,9 @@
   },
   "east-west-pipeline": {
    "status": "reduced",
-   "summary": "Shut 11 Sep after drone strikes on pumping stations (launched from Iraq); restarted around 21-22 Sep. Saudi Energy Minister Prince Abdulaziz bin Salman said on 6 Oct that flow had reached 5.8 million bpd — about 83% of its 7 mb/d capacity — with roughly 4 mb/d of that rerouted to Yanbu on the Red Sea to bypass Hormuz, about 4% of global oil supply. Flows were as low as ~2 mb/d in August (Kpler) after Houthi attacks on the Red Sea route. Aramco is also in talks to formalize long-term shuttle contracts built on this bypass system. The Houthis said on 26 Oct they struck the pipeline's pumping stations again; Aramco and Saudi authorities have not confirmed any damage or flow impact (unverified: Houthi claim). Saudi Arabia's Energy Ministry said on 9 November the pipeline was hit in the Medina region, causing a brief fire that was extinguished with no injuries and no effect on operations, per the Saudi Press Agency; no party was identified. The Houthis said on 12 November they struck a pumping station on the pipeline and an oil facility at Yanbu, and made a similar claim on 15 November against two more pumping stations; Saudi Arabia did not respond to either claim, and Reuters and CTP-ISW both said they could not verify them (Houthi claims, unverified).",
+   "summary": "Shut 11 Sep after drone strikes on pumping stations (launched from Iraq); restarted around 21-22 Sep. Saudi Energy Minister Prince Abdulaziz bin Salman said on 6 Oct that flow had reached 5.8 million bpd — about 83% of its 7 mb/d capacity — with roughly 4 mb/d of that rerouted to Yanbu on the Red Sea to bypass Hormuz, about 4% of global oil supply. Flows were as low as ~2 mb/d in August (Kpler) after Houthi attacks on the Red Sea route. Aramco is also in talks to formalize long-term shuttle contracts built on this bypass system. The Houthis said on 26 Oct they struck the pipeline's pumping stations again; Aramco and Saudi authorities have not confirmed any damage or flow impact (unverified: Houthi claim). Saudi Arabia's Energy Ministry said on 9 November the pipeline was hit in the Medina region, causing a brief fire that was extinguished with no injuries and no effect on operations, per the Saudi Press Agency; no party was identified. The Houthis said on 12 November they struck a pumping station on the pipeline and an oil facility at Yanbu, and made a similar claim on 15 November against two more pumping stations; Saudi Arabia did not respond to either claim, and Reuters and CTP-ISW both said they could not verify them (Houthi claims, unverified). The Houthis made a further claim on 3 December of a strike on one of the pipeline's pumping stations, alongside a claimed strike on a power plant in Shuqaiq, Jizan province; Saudi Arabia again did not confirm or comment (Houthi claim, unverified, per ISW/Critical Threats). No change to flow is confirmed; the 5.8 million bpd figure from 6 October remains the latest official figure.",
    "since": "2026-09-10",
-   "updated": "2026-11-17",
+   "updated": "2026-12-07",
    "confidence": "confirmed",
    "sources": [
     {
@@ -208,6 +223,11 @@
      "name": "Breitbart (Reuters, Anadolu Agency) — Houthis Claim Attacks on Saudi Oil Pumps and Riyadh Airport",
      "url": "https://www.breitbart.com/national-security/2026/10/26/houthis-claim-attacks-on-saudi-oil-pumps-and-riyadh-airport/",
      "date": "2026-10-26"
+    },
+    {
+     "name": "Critical Threats (ISW) — Iran Update, December 3, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-03-2026",
+     "date": "2026-12-03"
     }
    ]
   },

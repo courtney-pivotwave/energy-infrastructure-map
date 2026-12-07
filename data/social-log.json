@@ -2816,6 +2816,23 @@
     "at": "2026-12-06T19:17:01.751Z",
     "media": "daily-board"
    }
+  },
+  "2026-12-06-explainer-mina-abdullah-refinery": {
+   "x": {
+    "id": "2129892457068253545",
+    "at": "2026-12-07T10:55:08.153Z",
+    "media": "asset-card"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n436bn6khh2e",
+    "cid": "bafyreigj3aghp2fmh36ujcsje5a73xxdczwhqa4bctlqwbspfad5eb5rmi",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n436bn6khh2e",
+     "cid": "bafyreigj3aghp2fmh36ujcsje5a73xxdczwhqa4bctlqwbspfad5eb5rmi"
+    },
+    "at": "2026-12-07T10:55:10.118Z",
+    "media": "asset-card"
+   }
   }
  }
 }

@@ -2784,6 +2784,36 @@
     "SaudiArabia"
    ],
    "reply_to": null
+  },
+  {
+   "id": "2026-12-08-digest",
+   "created": "2026-12-08",
+   "type": "digest",
+   "text": "Brent and WTI fell for a third session to $89.89 and $81.59 on Dec 7, as a 2027 supply surplus outweighed fresh Hormuz tanker-attack reports. Aramco cut January crude prices to Asia to the widest discount since 2003 (Reuters).",
+   "url": "https://strategicenergymap.org/",
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "OilPrices",
+    "SaudiArabia"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-08-explainer-riyadh-refinery",
+   "created": "2026-12-08",
+   "type": "explainer",
+   "text": "Aramco's Riyadh refinery, smallest of its domestic plants at about 126,000 b/d, is the only major refinery serving central Saudi Arabia. A fire hit the site Oct 3; Houthis claimed a strike, unconfirmed by Riyadh.",
+   "url": "https://strategicenergymap.org/facilities/riyadh-refinery/",
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Refining",
+    "MiddleEast"
+   ],
+   "reply_to": null
   }
  ]
 }

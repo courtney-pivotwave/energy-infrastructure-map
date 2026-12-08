@@ -1,29 +1,34 @@
 {
- "as_of": "2026-12-04",
+ "as_of": "2026-12-07",
  "benchmarks": [
   {
    "id": "brent",
    "label": "Brent",
    "unit": "$/bbl",
-   "value": 91.63,
-   "week_ago": 95.44,
+   "value": 89.89,
+   "week_ago": 90.44,
    "pre_crisis": 72.48,
    "peak": {
     "value": 126,
     "date": "2026-04-30",
     "note": "Futures intraday wartime high (Wikipedia chronology). Physical Dated Brent (EIA spot via FRED) peaked at $138.21 on 2026-04-07 and was $114.89 on 2026-09-22."
    },
-   "note": "Brent fell $1.31 (1.4%) to settle at $91.63/bbl on 4 Dec (Bloomberg via Rigzone), a second straight decline, on thin holiday-season volume and a broader risk-off selloff. week_ago is the 27 Nov settlement, $95.44.",
+   "note": "Brent fell $1.74 (1.9%) to settle at $89.89/bbl on 7 Dec (Reuters via Nation Thailand), a third straight decline, as a prospective 2027 supply surplus outweighed fresh UKMTO-reported tanker attacks near Hormuz. week_ago is the 30 Nov settlement, $90.44 (Feb contract).",
    "source": {
-    "name": "Rigzone (Bloomberg) — Oil Ends Week Lower Amid Market Slump",
-    "url": "https://www.rigzone.com/news/oil_ends_week_lower_amid_market_slump-04-dec-2026-185247-article",
-    "date": "2026-12-04"
+    "name": "Nation Thailand (Reuters) — Brent falls below US$90 a barrel on Dec 7 as surplus looms",
+    "url": "https://www.nationthailand.com/news/world/40074378",
+    "date": "2026-12-07"
    },
    "extra_sources": [
     {
-     "name": "The National — Oil prices edge lower as rising US supply offsets Strait of Hormuz disruption",
-     "url": "https://www.thenationalnews.com/business/energy/2026/12/04/oil-prices-edge-lower-as-rising-us-supply-offsets-hormuz-disruption/",
-     "date": "2026-12-04"
+     "name": "Reuters via Investing.com — Oil extends decline as surplus concern outweighs Hormuz shipping risk",
+     "url": "https://www.investing.com/news/commodities-news/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk-5072314",
+     "date": "2026-12-08"
+    },
+    {
+     "name": "Nation Thailand — Brent falls nearly 19% in November as Gulf oil exports rise",
+     "url": "https://www.nationthailand.com/news/world/40074120",
+     "date": "2026-12-01"
     }
    ]
   },
@@ -31,19 +36,19 @@
    "id": "wti",
    "label": "WTI",
    "unit": "$/bbl",
-   "value": 83.15,
-   "week_ago": 83.08,
+   "value": 81.59,
+   "week_ago": 82.40,
    "pre_crisis": 67.02,
    "peak": {
     "value": 114.58,
     "date": "2026-04-07",
     "note": "EIA Cushing spot high via FRED."
    },
-   "note": "WTI fell $1.21 (1.4%) to settle at $83.15/bbl on 4 Dec (Bloomberg via Rigzone), a second straight decline, on the same thin-volume, risk-off session. week_ago is the 27 Nov settlement, $83.08.",
+   "note": "WTI fell $1.56 (1.9%) to settle at $81.59/bbl on 7 Dec (Reuters via Nation Thailand), a third straight decline, on the same supply-surplus, risk-off dynamic. week_ago is the 30 Nov settlement, $82.40.",
    "source": {
-    "name": "Rigzone (Bloomberg) — Oil Ends Week Lower Amid Market Slump",
-    "url": "https://www.rigzone.com/news/oil_ends_week_lower_amid_market_slump-04-dec-2026-185247-article",
-    "date": "2026-12-04"
+    "name": "Nation Thailand (Reuters) — Brent falls below US$90 a barrel on Dec 7 as surplus looms",
+    "url": "https://www.nationthailand.com/news/world/40074378",
+    "date": "2026-12-07"
    },
    "extra_sources": [
     {
@@ -147,17 +152,22 @@
    ]
   }
  ],
- "note": "Brent fell $1.31 (1.4%) to settle at $91.63/bbl and WTI fell $1.21 (1.4%) to $83.15/bbl on 4 Dec, a second straight decline (Bloomberg via Rigzone), on thin holiday-season volume, a broader risk-off selloff and a weak November US payrolls report; open interest in Brent fell to its lowest since September 2024. Macquarie forecast a roughly 3 million b/d 2027 supply surplus, echoing the IEA, Goldman Sachs and JPMorgan. Crude had rebounded midweek on Hormuz tanker and infrastructure attacks before giving back those gains; Reuters/ISW reported Iran has attacked vessels on Hormuz's US-protected southern route 21 times since 11 Oct, versus 16 times in the war's first seven-plus months, and that US forces have struck Iranian cruise-missile sites almost daily since 22 Nov. In early 7 Dec trading (not yet a settlement), Brent and WTI added back more than $1/bbl from the 4 Dec close, to about $93.05 and $84.42, after further reported tanker attacks off the UAE, including the Indian-flagged Desh Viraat at the Fujairah anchorage on 5 Dec and a vessel reportedly the US-sanctioned tanker Alexandra on 6 Dec (Reuters via AsiaOne; ISW/Critical Threats).",
+ "note": "Brent and WTI settled lower for a third straight session on 7 Dec, at $89.89 and $81.59, as traders weighed a prospective 2027 supply surplus against a fresh wave of Hormuz-area tanker attacks reported by UKMTO and Marisks since 5 Dec (reported, not independently tallied). Saudi Aramco cut its January Arab Light price for Asia by $1/bbl to $8 below the Oman/Dubai benchmark — the widest discount in Reuters data since 2003 — underscoring the surplus narrative even as attack tempo on Hormuz's southern shipping lane stays elevated (Reuters/ISW: 21 attacks since 11 Oct vs. 16 in the war's first seven-plus months).",
  "note_sources": [
+  {
+   "name": "Nation Thailand (Reuters) — Brent falls below US$90 a barrel on Dec 7 as surplus looms",
+   "url": "https://www.nationthailand.com/news/world/40074378",
+   "date": "2026-12-07"
+  },
+  {
+   "name": "Reuters via Investing.com — Oil extends decline as surplus concern outweighs Hormuz shipping risk",
+   "url": "https://www.investing.com/news/commodities-news/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk-5072314",
+   "date": "2026-12-08"
+  },
   {
    "name": "Reuters via AsiaOne — Oil rises over US$1 a barrel on supply concerns, tanker attacks",
    "url": "https://www.asiaone.com/money/oil-rises-over-us1-barrel-supply-concerns-tanker-attacks",
    "date": "2026-12-07"
-  },
-  {
-   "name": "Rigzone (Bloomberg) — Oil Ends Week Lower Amid Market Slump",
-   "url": "https://www.rigzone.com/news/oil_ends_week_lower_amid_market_slump-04-dec-2026-185247-article",
-   "date": "2026-12-04"
   },
   {
    "name": "ISW/Critical Threats — Iran Update, December 4, 2026",
@@ -165,49 +175,14 @@
    "date": "2026-12-04"
   },
   {
-   "name": "Rigzone (Bloomberg) — Oil Falls as Traders Take Profits",
-   "url": "https://www.rigzone.com/news/wire/oil_falls_as_traders_take_profits-03-dec-2026-185235-article/",
-   "date": "2026-12-03"
-  },
-  {
-   "name": "The National — Oil prices edge lower as rising US supply offsets Strait of Hormuz disruption",
-   "url": "https://www.thenationalnews.com/business/energy/2026/12/04/oil-prices-edge-lower-as-rising-us-supply-offsets-hormuz-disruption/",
+   "name": "Rigzone (Bloomberg) — Oil Ends Week Lower Amid Market Slump",
+   "url": "https://www.rigzone.com/news/oil_ends_week_lower_amid_market_slump-04-dec-2026-185247-article",
    "date": "2026-12-04"
   },
   {
-   "name": "CNBC — Oil rises as Mideast disruptions offset ample supply",
-   "url": "https://www.cnbc.com/2026/12/02/oil-price-shipping-hormuz-wti-brent.html",
-   "date": "2026-12-02"
-  },
-  {
-   "name": "Arab News — LNG tanker struck in Hormuz Strait, maritime agency says",
-   "url": "https://www.arabnews.com/middle-east/lng-tanker-struck-in-hormuz-strait-maritime-agency-3014942",
-   "date": "2026-12-02"
-  },
-  {
-   "name": "India Shipping News — Another Liberia-flagged vessel carrying 2 Indian seafarers attacked in Hormuz, all crew safe: Shipping Minister",
-   "url": "https://indiashippingnews.com/maritime/another-liberia-flagged-vessel-carrying-2-indian-seafarers-attacked-in-hormuz-all-crew-safe-shipping-minister/",
-   "date": "2026-12-02"
-  },
-  {
-   "name": "CNBC — U.S. crude oil posts biggest monthly loss since March 2020",
-   "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
-   "date": "2026-11-30"
-  },
-  {
-   "name": "CNBC — Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
-   "url": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html",
-   "date": "2026-11-30"
-  },
-  {
-   "name": "Reuters via Investing.com — Oil heads for first monthly loss in five on Middle East exports",
-   "url": "https://www.investing.com/news/commodities-news/oil-heads-for-first-monthly-loss-in-five-on-middle-east-exports-5054808",
-   "date": "2026-11-28"
-  },
-  {
-   "name": "Upstox — OPEC+ fails to agree on 2027 output levels, defers decision to June",
-   "url": "https://upstox.com/news/business-news/latest-updates/opec-fails-to-agree-on-2027-output-levels-defers-decision-to-june/article-204138",
-   "date": "2026-11-29"
+   "name": "Nation Thailand — Brent falls nearly 19% in November as Gulf oil exports rise",
+   "url": "https://www.nationthailand.com/news/world/40074120",
+   "date": "2026-12-01"
   }
  ]
 }

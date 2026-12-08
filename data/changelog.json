@@ -1,6 +1,17 @@
 {
  "entries": [
   {
+   "date": "2026-12-08",
+   "kind": "data",
+   "headline": "Oil settles at 3-week lows as Aramco cuts Asia price to widest discount since 2003",
+   "changes": [
+    "Brent and WTI settled lower for a third straight session on Dec 7, to $89.89 and $81.59, as a looming 2027 supply surplus outweighed fresh Hormuz tanker-attack reports.",
+    "Saudi Aramco cut its January Arab Light price to Asia by $1/bbl, to $8 below the regional benchmark — the widest discount in Reuters data since 2003.",
+    "UKMTO reported a further unidentified-projectile strike on a tanker transiting the Strait of Hormuz around Dec 7; crew reported safe.",
+    "Re-checked the Ras Tanura terminal's ~6+ million bpd loading capacity against available reference figures; nothing to correct."
+   ]
+  },
+  {
    "date": "2026-12-07",
    "kind": "data",
    "headline": "Tanker struck off UAE, reportedly a US-sanctioned vessel, as Brent and WTI rebound",

@@ -2850,6 +2850,23 @@
     "at": "2026-12-08T11:00:35.673Z",
     "media": "daily-board"
    }
+  },
+  "2026-12-07-explainer-east-west-pipeline": {
+   "x": {
+    "id": "2130428502058934591",
+    "at": "2026-12-08T22:25:11.269Z",
+    "media": "asset-card"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n46vchg7fc2a",
+    "cid": "bafyreifnnjmecbc3tz4y7h3sapakhlbee6z3c6eibxonjpr7nwu36e3pmm",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n46vchg7fc2a",
+     "cid": "bafyreifnnjmecbc3tz4y7h3sapakhlbee6z3c6eibxonjpr7nwu36e3pmm"
+    },
+    "at": "2026-12-08T22:25:12.757Z",
+    "media": "asset-card"
+   }
   }
  }
 }

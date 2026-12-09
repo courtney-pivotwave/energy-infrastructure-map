@@ -2814,6 +2814,36 @@
     "MiddleEast"
    ],
    "reply_to": null
+  },
+  {
+   "id": "2026-12-09-digest",
+   "created": "2026-12-09",
+   "type": "digest",
+   "text": "JMIC raised the Gulf of Oman threat rating to 'substantial' Dec 7 after tanker attacks off the UAE. Qatar's LNG loadings hit a post-war high in November as war-risk insurance tops 5% of vessel value. Brent: $89.89/bbl (Dec 7).",
+   "url": "https://strategicenergymap.org/",
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "MaritimeSecurity",
+    "Hormuz"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-09-explainer-ras-laffan-lng",
+   "created": "2026-12-09",
+   "type": "explainer",
+   "text": "Qatar's Ras Laffan makes about 77 million tonnes of LNG a year, a fifth of global supply, all sailing through the Strait of Hormuz. Loadings hit a post-war high of 36 vessels in November, still about 40% of pre-war levels.",
+   "url": "https://strategicenergymap.org/facilities/ras-laffan-lng/",
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Qatar",
+    "LNG"
+   ],
+   "reply_to": null
   }
  ]
 }

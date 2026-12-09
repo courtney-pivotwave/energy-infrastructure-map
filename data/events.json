@@ -1,8 +1,98 @@
 {
- "updated": "2026-12-08",
- "situation_headline": "Brent and WTI settled lower for a third session to $89.89 and $81.59 on Dec 7, as a prospective 2027 supply surplus outweighed fresh UKMTO-reported Hormuz tanker attacks; Aramco cut its January Asia crude price to the widest discount since 2003 (Reuters).",
+ "updated": "2026-12-09",
+ "situation_headline": "JMIC raised its Gulf of Oman shipping-threat rating to “substantial” on Dec 7 after a run of UAE-anchorage tanker attacks; Qatar's November LNG loadings hit a post-war high even as Gulf war-risk insurance costs surged to as much as 5% of vessel value.",
  "situation_summary": "US-Israeli strikes on Iran on 28 February 2026 set off a regional war. Iran closed the Strait of Hormuz, and it has not reopened to normal traffic, cutting off most Gulf oil and LNG exports; the IEA calls it the largest supply disruption in oil-market history. Retaliatory strikes damaged Gulf energy assets: Qatar lost ~17% of its LNG capacity for 3-5 years at Ras Laffan, Israel hit South Pars, and Saudi (Ras Tanura, SAMREF, Abqaiq, Jazan), Emirati (Fujairah, Shah, Habshan) and Kuwaiti (Mina al-Ahmadi) facilities were hit. An 8 April ceasefire and a 17 June US-Iran MoU briefly revived traffic and pushed oil back to pre-war levels, but the truce collapsed on 7-8 July. Since then the US has blockaded Iranian ports (from 14 July), Iran runs a permit-and-toll regime, and tanker attacks continue. The second front is the Red Sea: the Houthis declared a ban on Saudi shipping from 20 July, struck tankers and the Jazan refinery, and seized Mocha on 10 September. Drones from Iraq hit Abqaiq (27 July) and shut the East-West bypass pipeline (10-11 September); it restarted at reduced rates around 22 September and by 28 September flows had recovered to roughly 3.5 mb/d, about half its 7 mb/d capacity. Saudi Arabia has also offset the outage by selling roughly 60 million barrels for ship-to-ship transfer at Sohar, Oman, pushing STS capacity there and at Fujairah to its limit and tightening the VLCC market. In the Black Sea, Ukrainian strikes on Russian ports and refineries (Baltic ports in March, Novorossiysk/CPC, Tuapse, Moscow) and Turkey briefly halted Novorossiysk-bound transit permits in early August before resuming them two days later. Policy responses include a record 400 mb IEA stock release (US 172 mb), the UAE's exit from OPEC (1 May) and US consideration of diesel export curbs. US LNG exports are at records as new trains start up (Golden Pass, Corpus Christi Stage 3), and Panama Canal and Trans Mountain flows to Asia have risen. As of 1 October Brent was around $99-100 (pre-crisis ~$72.5) and TTF ~€73/MWh (pre-crisis ~€32). Iran offered at the UN to reopen the strait within a week if the US lifted its naval blockade; Trump rejected the offer on 26 September. By late September, JPMorgan and Goldman Sachs estimated regional oil flows had recovered close to pre-war volumes even as tanker attacks and reporting gaps persist, while Trump and Iran continued trading claims over sanctions relief and the sequencing of any reopening.",
  "events": [
+  {
+   "id": "2026-12-09-tyumen-refinery-drone-strike",
+   "date": "2026-12-07",
+   "title": "Drone strike hits Russia's Tyumen oil refinery in the Urals",
+   "summary": "Drones struck Russia's Tyumen (former Antipino) refinery on 7 December, the largest in the Urals Federal District; one crashed into the site's fence and another was shot down nearby, and staff were evacuated. Regional governor Alexander Moor said air defenses and mobile fire units responded but did not name an attacker; the independent Telegram channel Astra cited witnesses describing the crash and evacuation. No casualties were reported. The plant was hit by a drone strike in July that reportedly halted operations for a period (reported).",
+   "category": "infrastructure",
+   "severity": "medium",
+   "coords": [
+    57.09,
+    65.68
+   ],
+   "assets": [],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "Meduza (citing Astra) — Ukrainian drones attack oil refinery in Russia's Tyumen",
+     "url": "https://meduza.io/en/news/2026/12/07/ukrainian-drones-attack-oil-refinery-in-russia-s-tyumen",
+     "date": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-09-jmic-gulf-of-oman-substantial",
+   "date": "2026-12-07",
+   "title": "JMIC raises Gulf of Oman shipping-threat level to “substantial”",
+   "summary": "The Joint Maritime Information Center (JMIC) raised its threat assessment for the Gulf of Oman to SUBSTANTIAL on 7 December, citing six Iranian attacks on shipping over the prior two weeks; it continues to rate the Strait of Hormuz itself as SEVERE. The upgrade followed a run of attacks on tankers anchored off the UAE (Fujairah, Dibba, Khor Fakkan) between 4 and 7 December, including the Indian-flagged crude tanker Desh Viraat (reported).",
+   "category": "shipping",
+   "severity": "medium",
+   "coords": [
+    25.3,
+    56.8
+   ],
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "gCaptain — Six Tankers Attacked in Four Days as U.S. Disables Blockade Runner and Loses F-16 Near Hormuz",
+     "url": "https://gcaptain.com/six-tankers-attacked-in-four-days-as-u-s-disables-blockade-runner-and-loses-f-16-near-hormuz/",
+     "date": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-09-centcom-disables-fogas-lpg-carrier",
+   "date": "2026-12-06",
+   "title": "US says it disabled an LPG carrier trying to breach Iran blockade",
+   "summary": "CENTCOM said on 6 December that US forces disabled the Angola-flagged LPG carrier Fogas in the Gulf of Oman after it repeatedly ignored instructions while trying to breach the US naval blockade of Iranian ports. No crew injuries were reported. The claim rests on CENTCOM's own account; no independent confirmation of the vessel's identity or the circumstances was found this run (US military claim, unverified).",
+   "category": "military",
+   "severity": "low",
+   "coords": [
+    25.0,
+    58.0
+   ],
+   "assets": [
+    "kharg-island"
+   ],
+   "confidence": "unverified",
+   "sources": [
+    {
+     "name": "gCaptain — Six Tankers Attacked in Four Days as U.S. Disables Blockade Runner and Loses F-16 Near Hormuz",
+     "url": "https://gcaptain.com/six-tankers-attacked-in-four-days-as-u-s-disables-blockade-runner-and-loses-f-16-near-hormuz/",
+     "date": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-09-irgc-five-tankers-fire-hormuz-claim",
+   "date": "2026-12-05",
+   "title": "Iran's IRGC navy says five tankers caught fire in Strait of Hormuz",
+   "summary": "Iran's IRGC navy said five oil tankers were hit by explosions and caught fire in the eastern Strait of Hormuz on 5 December, alleging the vessels were illicitly moving crude on unauthorized routes with tracking systems switched off. The report, carried by Iran's IRNA news agency, names no vessels and offers no independent confirmation (Iranian state media/IRGC claim, unverified). It is separate from four other tanker incidents UKMTO reported off the UAE the same weekend.",
+   "category": "military",
+   "severity": "low",
+   "coords": [
+    26.5,
+    56.4
+   ],
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "unverified",
+   "sources": [
+    {
+     "name": "Al Jazeera — Five oil tankers catch fire in Strait of Hormuz, IRGC navy says",
+     "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says",
+     "date": "2026-12-05"
+    }
+   ]
+  },
   {
    "id": "2026-12-08-ukmto-hormuz-projectile-strike",
    "date": "2026-12-07",
@@ -11,7 +101,9 @@
    "category": "shipping",
    "severity": "medium",
    "coords": null,
-   "assets": ["strait-of-hormuz"],
+   "assets": [
+    "strait-of-hormuz"
+   ],
    "confidence": "reported",
    "sources": [
     {
@@ -29,7 +121,9 @@
    "category": "market",
    "severity": "low",
    "coords": null,
-   "assets": ["strait-of-hormuz"],
+   "assets": [
+    "strait-of-hormuz"
+   ],
    "confidence": "confirmed",
    "sources": [
     {
@@ -65,7 +159,9 @@
    "category": "shipping",
    "severity": "medium",
    "coords": null,
-   "assets": ["strait-of-hormuz"],
+   "assets": [
+    "strait-of-hormuz"
+   ],
    "confidence": "reported",
    "sources": [
     {
@@ -83,7 +179,9 @@
    "category": "shipping",
    "severity": "medium",
    "coords": null,
-   "assets": ["fujairah"],
+   "assets": [
+    "fujairah"
+   ],
    "confidence": "reported",
    "sources": [
     {
@@ -119,7 +217,9 @@
    "category": "military",
    "severity": "low",
    "coords": null,
-   "assets": ["east-west-pipeline"],
+   "assets": [
+    "east-west-pipeline"
+   ],
    "confidence": "unverified",
    "sources": [
     {

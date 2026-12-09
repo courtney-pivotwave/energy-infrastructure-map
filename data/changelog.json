@@ -1,6 +1,18 @@
 {
  "entries": [
   {
+   "date": "2026-12-09",
+   "kind": "data",
+   "headline": "Gulf of Oman shipping risk raised to \"substantial\" as Qatar LNG exports hit a post-war high",
+   "changes": [
+    "The Joint Maritime Information Center raised its Gulf of Oman shipping-threat rating to SUBSTANTIAL on Dec 7, citing six Iranian attacks on shipping over the prior two weeks; it still rates the Strait of Hormuz itself SEVERE.",
+    "CENTCOM said it disabled an Angola-flagged LPG carrier, the Fogas, in the Gulf of Oman on Dec 6 for repeatedly ignoring orders while trying to breach the US blockade of Iranian ports (unverified).",
+    "Iran's navy said five tankers caught fire in the eastern Strait of Hormuz on Dec 5; no vessels were named and no independent confirmation was found (unverified).",
+    "A drone strike hit a major Russian oil refinery in Tyumen on Dec 7; no casualties were reported.",
+    "Reuters reported Qatar's Ras Laffan LNG terminal saw 36 vessel loadings in November, the most since the war began, even as Gulf war-risk insurance premiums rose to as much as 5% of vessel value."
+   ]
+  },
+  {
    "date": "2026-12-08",
    "kind": "data",
    "headline": "Oil settles at 3-week lows as Aramco cuts Asia price to widest discount since 2003",

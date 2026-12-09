@@ -2,13 +2,13 @@
  "as_of": "2026-12-07",
  "pre_crisis_date": "2026-02-23",
  "fx": {
-  "date": "2026-12-07",
-  "usd_per_eur": 1.0865,
-  "usd_per_gbp": 1.2985538424763954,
+  "date": "2026-12-08",
+  "usd_per_eur": 1.0846,
+  "usd_per_gbp": 1.2990777338603425,
   "source": {
    "name": "ECB euro reference rates",
    "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
-   "date": "2026-12-07"
+   "date": "2026-12-08"
   }
  },
  "note": "Retail pump prices including taxes. US$/litre conversions use ECB reference rates. Taxes differ widely between countries, so much of the gap between them comes from policy rather than crude costs.",
@@ -23,12 +23,12 @@
    ],
    "currency": "USD",
    "unit": "$/gal",
-   "date": "2026-11-30",
+   "date": "2026-12-07",
    "petrol": {
-    "now": 3.505,
-    "week_ago": 3.642,
+    "now": 3.464,
+    "week_ago": 3.505,
     "pre_crisis": 2.937,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -293,14 +293,18 @@
      [
       "2026-11-30",
       3.505
+     ],
+     [
+      "2026-12-07",
+      3.464
      ]
     ]
    },
    "diesel": {
-    "now": 5.474,
-    "week_ago": 5.695,
+    "now": 5.286,
+    "week_ago": 5.474,
     "pre_crisis": 3.809,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -565,17 +569,21 @@
      [
       "2026-11-30",
       5.474
+     ],
+     [
+      "2026-12-07",
+      5.286
      ]
     ]
    },
    "usd_per_litre": {
-    "petrol": 0.926,
-    "diesel": 1.446
+    "petrol": 0.915,
+    "diesel": 1.396
    },
    "source": {
     "name": "US EIA weekly retail gasoline and diesel prices",
     "url": "https://www.eia.gov/petroleum/gasdiesel/",
-    "date": "2026-11-30"
+    "date": "2026-12-07"
    },
    "feed": "eia"
   },
@@ -589,12 +597,12 @@
    ],
    "currency": "USD",
    "unit": "$/gal",
-   "date": "2026-11-30",
+   "date": "2026-12-07",
    "petrol": {
-    "now": 3.449,
-    "week_ago": 3.582,
+    "now": 3.425,
+    "week_ago": 3.449,
     "pre_crisis": 2.834,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -859,14 +867,18 @@
      [
       "2026-11-30",
       3.449
+     ],
+     [
+      "2026-12-07",
+      3.425
      ]
     ]
    },
    "diesel": {
-    "now": 5.449,
-    "week_ago": 5.619,
+    "now": 5.327,
+    "week_ago": 5.449,
     "pre_crisis": 3.843,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -1131,17 +1143,21 @@
      [
       "2026-11-30",
       5.449
+     ],
+     [
+      "2026-12-07",
+      5.327
      ]
     ]
    },
    "usd_per_litre": {
-    "petrol": 0.911,
-    "diesel": 1.439
+    "petrol": 0.905,
+    "diesel": 1.407
    },
    "source": {
     "name": "US EIA weekly retail gasoline and diesel prices",
     "url": "https://www.eia.gov/petroleum/gasdiesel/",
-    "date": "2026-11-30"
+    "date": "2026-12-07"
    },
    "feed": "eia"
   },
@@ -1155,12 +1171,12 @@
    ],
    "currency": "USD",
    "unit": "$/gal",
-   "date": "2026-11-30",
+   "date": "2026-12-07",
    "petrol": {
-    "now": 3.187,
-    "week_ago": 3.38,
+    "now": 3.166,
+    "week_ago": 3.187,
     "pre_crisis": 2.675,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -1425,14 +1441,18 @@
      [
       "2026-11-30",
       3.187
+     ],
+     [
+      "2026-12-07",
+      3.166
      ]
     ]
    },
    "diesel": {
-    "now": 5.388,
-    "week_ago": 5.671,
+    "now": 5.161,
+    "week_ago": 5.388,
     "pre_crisis": 3.798,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -1697,17 +1717,21 @@
      [
       "2026-11-30",
       5.388
+     ],
+     [
+      "2026-12-07",
+      5.161
      ]
     ]
    },
    "usd_per_litre": {
-    "petrol": 0.842,
-    "diesel": 1.423
+    "petrol": 0.836,
+    "diesel": 1.363
    },
    "source": {
     "name": "US EIA weekly retail gasoline and diesel prices",
     "url": "https://www.eia.gov/petroleum/gasdiesel/",
-    "date": "2026-11-30"
+    "date": "2026-12-07"
    },
    "feed": "eia"
   },
@@ -1721,12 +1745,12 @@
    ],
    "currency": "USD",
    "unit": "$/gal",
-   "date": "2026-11-30",
+   "date": "2026-12-07",
    "petrol": {
-    "now": 3.065,
-    "week_ago": 3.125,
+    "now": 3.003,
+    "week_ago": 3.065,
     "pre_crisis": 2.532,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -1991,14 +2015,18 @@
      [
       "2026-11-30",
       3.065
+     ],
+     [
+      "2026-12-07",
+      3.003
      ]
     ]
    },
    "diesel": {
-    "now": 5.104,
-    "week_ago": 5.294,
+    "now": 4.943,
+    "week_ago": 5.104,
     "pre_crisis": 3.489,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -2263,17 +2291,21 @@
      [
       "2026-11-30",
       5.104
+     ],
+     [
+      "2026-12-07",
+      4.943
      ]
     ]
    },
    "usd_per_litre": {
-    "petrol": 0.81,
-    "diesel": 1.348
+    "petrol": 0.793,
+    "diesel": 1.306
    },
    "source": {
     "name": "US EIA weekly retail gasoline and diesel prices",
     "url": "https://www.eia.gov/petroleum/gasdiesel/",
-    "date": "2026-11-30"
+    "date": "2026-12-07"
    },
    "feed": "eia"
   },
@@ -2287,12 +2319,12 @@
    ],
    "currency": "USD",
    "unit": "$/gal",
-   "date": "2026-11-30",
+   "date": "2026-12-07",
    "petrol": {
-    "now": 3.362,
-    "week_ago": 3.502,
+    "now": 3.26,
+    "week_ago": 3.362,
     "pre_crisis": 2.662,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -2557,14 +2589,18 @@
      [
       "2026-11-30",
       3.362
+     ],
+     [
+      "2026-12-07",
+      3.26
      ]
     ]
    },
    "diesel": {
-    "now": 5.528,
-    "week_ago": 5.772,
+    "now": 5.247,
+    "week_ago": 5.528,
     "pre_crisis": 3.683,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -2829,17 +2865,21 @@
      [
       "2026-11-30",
       5.528
+     ],
+     [
+      "2026-12-07",
+      5.247
      ]
     ]
    },
    "usd_per_litre": {
-    "petrol": 0.888,
-    "diesel": 1.46
+    "petrol": 0.861,
+    "diesel": 1.386
    },
    "source": {
     "name": "US EIA weekly retail gasoline and diesel prices",
     "url": "https://www.eia.gov/petroleum/gasdiesel/",
-    "date": "2026-11-30"
+    "date": "2026-12-07"
    },
    "feed": "eia"
   },
@@ -2853,12 +2893,12 @@
    ],
    "currency": "USD",
    "unit": "$/gal",
-   "date": "2026-11-30",
+   "date": "2026-12-07",
    "petrol": {
-    "now": 4.693,
-    "week_ago": 4.805,
+    "now": 4.614,
+    "week_ago": 4.693,
     "pre_crisis": 4.111,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -3123,14 +3163,18 @@
      [
       "2026-11-30",
       4.693
+     ],
+     [
+      "2026-12-07",
+      4.614
      ]
     ]
    },
    "diesel": {
-    "now": 6.501,
-    "week_ago": 6.709,
+    "now": 6.258,
+    "week_ago": 6.501,
     "pre_crisis": 4.465,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -3395,17 +3439,21 @@
      [
       "2026-11-30",
       6.501
+     ],
+     [
+      "2026-12-07",
+      6.258
      ]
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.24,
-    "diesel": 1.717
+    "petrol": 1.219,
+    "diesel": 1.653
    },
    "source": {
     "name": "US EIA weekly retail gasoline and diesel prices",
     "url": "https://www.eia.gov/petroleum/gasdiesel/",
-    "date": "2026-11-30"
+    "date": "2026-12-07"
    },
    "feed": "eia"
   },
@@ -3419,12 +3467,12 @@
    ],
    "currency": "USD",
    "unit": "$/gal",
-   "date": "2026-11-30",
+   "date": "2026-12-07",
    "petrol": {
-    "now": 5.187,
-    "week_ago": 5.274,
+    "now": 5.132,
+    "week_ago": 5.187,
     "pre_crisis": 4.441,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -3689,14 +3737,18 @@
      [
       "2026-11-30",
       5.187
+     ],
+     [
+      "2026-12-07",
+      5.132
      ]
     ]
    },
    "diesel": {
-    "now": 7.184,
-    "week_ago": 7.436,
+    "now": 6.942,
+    "week_ago": 7.184,
     "pre_crisis": 4.944,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -3961,17 +4013,21 @@
      [
       "2026-11-30",
       7.184
+     ],
+     [
+      "2026-12-07",
+      6.942
      ]
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.37,
-    "diesel": 1.898
+    "petrol": 1.356,
+    "diesel": 1.834
    },
    "source": {
     "name": "US EIA weekly retail gasoline and diesel prices",
     "url": "https://www.eia.gov/petroleum/gasdiesel/",
-    "date": "2026-11-30"
+    "date": "2026-12-07"
    },
    "feed": "eia"
   },
@@ -4531,8 +4587,8 @@
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.896,
-    "diesel": 2.124
+    "petrol": 1.893,
+    "diesel": 2.12
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
@@ -5097,8 +5153,8 @@
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.663,
-    "diesel": 2.065
+    "petrol": 1.661,
+    "diesel": 2.062
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
@@ -5663,8 +5719,8 @@
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.826,
-    "diesel": 2.334
+    "petrol": 1.823,
+    "diesel": 2.33
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
@@ -6229,8 +6285,8 @@
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.726,
-    "diesel": 1.972
+    "petrol": 1.723,
+    "diesel": 1.969
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
@@ -6795,8 +6851,8 @@
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.722,
-    "diesel": 2.081
+    "petrol": 1.719,
+    "diesel": 2.077
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
@@ -7361,8 +7417,8 @@
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.686,
-    "diesel": 2.108
+    "petrol": 1.683,
+    "diesel": 2.104
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
@@ -7927,8 +7983,8 @@
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.655,
-    "diesel": 1.858
+    "petrol": 1.652,
+    "diesel": 1.855
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
@@ -8493,8 +8549,8 @@
     ]
    },
    "usd_per_litre": {
-    "petrol": 2.525,
-    "diesel": 2.5
+    "petrol": 2.521,
+    "diesel": 2.496
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
@@ -9059,8 +9115,8 @@
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.787,
-    "diesel": 2.114
+    "petrol": 1.784,
+    "diesel": 2.111
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
@@ -9625,8 +9681,8 @@
     ]
    },
    "usd_per_litre": {
-    "petrol": 2.137,
-    "diesel": 2.554
+    "petrol": 2.133,
+    "diesel": 2.55
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
@@ -10191,8 +10247,8 @@
     ]
    },
    "usd_per_litre": {
-    "petrol": 2.128,
-    "diesel": 2.194
+    "petrol": 2.125,
+    "diesel": 2.19
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
@@ -10757,8 +10813,8 @@
     ]
    },
    "usd_per_litre": {
-    "petrol": 2.094,
-    "diesel": 2.287
+    "petrol": 2.09,
+    "diesel": 2.283
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
@@ -11323,8 +11379,8 @@
     ]
    },
    "usd_per_litre": {
-    "petrol": 2.048,
-    "diesel": 2.094
+    "petrol": 2.044,
+    "diesel": 2.09
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
@@ -11889,8 +11945,8 @@
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.678,
-    "diesel": 2.01
+    "petrol": 1.675,
+    "diesel": 2.007
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
@@ -12455,8 +12511,8 @@
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.985,
-    "diesel": 2.188
+    "petrol": 1.982,
+    "diesel": 2.184
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
@@ -13021,8 +13077,8 @@
     ]
    },
    "usd_per_litre": {
-    "petrol": 2.095,
-    "diesel": 2.379
+    "petrol": 2.091,
+    "diesel": 2.375
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
@@ -13587,8 +13643,8 @@
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.818,
-    "diesel": 2.057
+    "petrol": 1.815,
+    "diesel": 2.053
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
@@ -14153,8 +14209,8 @@
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.83,
-    "diesel": 2.315
+    "petrol": 1.826,
+    "diesel": 2.311
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
@@ -14719,8 +14775,8 @@
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.694,
-    "diesel": 2.033
+    "petrol": 1.691,
+    "diesel": 2.029
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
@@ -15285,8 +15341,8 @@
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.456,
-    "diesel": 1.315
+    "petrol": 1.453,
+    "diesel": 1.312
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
@@ -15851,8 +15907,8 @@
     ]
    },
    "usd_per_litre": {
-    "petrol": 2.286,
-    "diesel": 2.386
+    "petrol": 2.282,
+    "diesel": 2.382
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
@@ -16417,8 +16473,8 @@
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.386,
-    "diesel": 1.701
+    "petrol": 1.384,
+    "diesel": 1.698
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
@@ -16983,8 +17039,8 @@
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.981,
-    "diesel": 2.158
+    "petrol": 1.977,
+    "diesel": 2.154
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
@@ -17549,8 +17605,8 @@
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.819,
-    "diesel": 2.094
+    "petrol": 1.816,
+    "diesel": 2.09
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
@@ -18115,8 +18171,8 @@
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.668,
-    "diesel": 1.959
+    "petrol": 1.665,
+    "diesel": 1.956
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
@@ -18681,8 +18737,8 @@
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.559,
-    "diesel": 1.931
+    "petrol": 1.556,
+    "diesel": 1.927
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
@@ -19247,8 +19303,8 @@
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.626,
-    "diesel": 1.881
+    "petrol": 1.624,
+    "diesel": 1.877
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
@@ -19813,8 +19869,8 @@
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.439,
-    "diesel": 1.939
+    "petrol": 1.436,
+    "diesel": 1.936
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
@@ -20388,7 +20444,7 @@
    },
    "usd_per_litre": {
     "petrol": 1.995,
-    "diesel": 2.433
+    "diesel": 2.434
    },
    "source": {
     "name": "UK DESNZ weekly road fuel prices",

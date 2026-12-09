@@ -2867,6 +2867,23 @@
     "at": "2026-12-08T22:25:12.757Z",
     "media": "asset-card"
    }
+  },
+  "2026-12-08-digest": {
+   "x": {
+    "id": "2130616733387862244",
+    "at": "2026-12-09T10:53:09.163Z",
+    "media": "daily-board"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n4a73wn3h72e",
+    "cid": "bafyreiel7idcdb5tnlr6yrusjpvk2g7pnuqek5sbgjoe3gc4xo7abe22mi",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n4a73wn3h72e",
+     "cid": "bafyreiel7idcdb5tnlr6yrusjpvk2g7pnuqek5sbgjoe3gc4xo7abe22mi"
+    },
+    "at": "2026-12-09T10:53:10.906Z",
+    "media": "daily-board"
+   }
   }
  }
 }

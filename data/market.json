@@ -1,34 +1,34 @@
 {
- "as_of": "2026-12-07",
+ "as_of": "2026-12-09",
  "benchmarks": [
   {
    "id": "brent",
    "label": "Brent",
    "unit": "$/bbl",
-   "value": 89.89,
-   "week_ago": 90.44,
+   "value": 90.1,
+   "week_ago": 95.33,
    "pre_crisis": 72.48,
    "peak": {
     "value": 126,
     "date": "2026-04-30",
     "note": "Futures intraday wartime high (Wikipedia chronology). Physical Dated Brent (EIA spot via FRED) peaked at $138.21 on 2026-04-07 and was $114.89 on 2026-09-22."
    },
-   "note": "Brent fell $1.74 (1.9%) to settle at $89.89/bbl on 7 Dec (Reuters via Nation Thailand), a third straight decline, as a prospective 2027 supply surplus outweighed fresh UKMTO-reported tanker attacks near Hormuz. week_ago is the 30 Nov settlement, $90.44 (Feb contract).",
+   "note": "Brent settled down 0.7% at $90.10/bbl on 9 Dec (Reuters via Investing.com), after rising almost 1% on 8 Dec to end a three-session losing streak. week_ago is the 2 Dec settle, $95.33 (Feb contract), per Nation Thailand (Reuters).",
    "source": {
-    "name": "Nation Thailand (Reuters) — Brent falls below US$90 a barrel on Dec 7 as surplus looms",
-    "url": "https://www.nationthailand.com/news/world/40074378",
-    "date": "2026-12-07"
+    "name": "Investing.com (Reuters) — Oil steadies as traders weigh tanker attacks against supply glut concerns",
+    "url": "https://www.investing.com/news/commodities-news/oil-steadies-as-traders-weigh-tanker-attacks-against-supply-glut-concerns-5075212",
+    "date": "2026-12-09"
    },
    "extra_sources": [
     {
-     "name": "Reuters via Investing.com — Oil extends decline as surplus concern outweighs Hormuz shipping risk",
-     "url": "https://www.investing.com/news/commodities-news/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk-5072314",
-     "date": "2026-12-08"
+     "name": "Nation Thailand (Reuters) — Brent rises 0.6% on 2 Dec after Iran reports tanker fires",
+     "url": "https://www.nationthailand.com/news/world/40074201",
+     "date": "2026-12-02"
     },
     {
-     "name": "Nation Thailand — Brent falls nearly 19% in November as Gulf oil exports rise",
-     "url": "https://www.nationthailand.com/news/world/40074120",
-     "date": "2026-12-01"
+     "name": "Nation Thailand (Reuters) — Brent falls below US$90 a barrel on Dec 7 as surplus looms",
+     "url": "https://www.nationthailand.com/news/world/40074378",
+     "date": "2026-12-07"
     }
    ]
   },
@@ -36,25 +36,25 @@
    "id": "wti",
    "label": "WTI",
    "unit": "$/bbl",
-   "value": 81.59,
-   "week_ago": 82.40,
+   "value": 82.35,
+   "week_ago": 86.99,
    "pre_crisis": 67.02,
    "peak": {
     "value": 114.58,
     "date": "2026-04-07",
     "note": "EIA Cushing spot high via FRED."
    },
-   "note": "WTI fell $1.56 (1.9%) to settle at $81.59/bbl on 7 Dec (Reuters via Nation Thailand), a third straight decline, on the same supply-surplus, risk-off dynamic. week_ago is the 30 Nov settlement, $82.40.",
+   "note": "WTI settled up 0.1% at $82.35/bbl on 9 Dec (Reuters via Investing.com), after rising almost 1% on 8 Dec. week_ago is the 2 Dec settle, $86.99, per Nation Thailand (Reuters).",
    "source": {
-    "name": "Nation Thailand (Reuters) — Brent falls below US$90 a barrel on Dec 7 as surplus looms",
-    "url": "https://www.nationthailand.com/news/world/40074378",
-    "date": "2026-12-07"
+    "name": "Investing.com (Reuters) — Oil steadies as traders weigh tanker attacks against supply glut concerns",
+    "url": "https://www.investing.com/news/commodities-news/oil-steadies-as-traders-weigh-tanker-attacks-against-supply-glut-concerns-5075212",
+    "date": "2026-12-09"
    },
    "extra_sources": [
     {
-     "name": "The National — Oil prices edge lower as rising US supply offsets Strait of Hormuz disruption",
-     "url": "https://www.thenationalnews.com/business/energy/2026/12/04/oil-prices-edge-lower-as-rising-us-supply-offsets-hormuz-disruption/",
-     "date": "2026-12-04"
+     "name": "Nation Thailand (Reuters) — Brent rises 0.6% on 2 Dec after Iran reports tanker fires",
+     "url": "https://www.nationthailand.com/news/world/40074201",
+     "date": "2026-12-02"
     }
    ]
   },
@@ -62,7 +62,7 @@
    "id": "ttf",
    "label": "TTF gas",
    "unit": "€/MWh",
-   "value": 78.57,
+   "value": 76.0,
    "week_ago": 87.06,
    "pre_crisis": 32.0,
    "peak": {
@@ -70,11 +70,11 @@
     "date": "2026-10-30",
     "note": "New 2026 high, the first close above €100/MWh, surpassing the prior 97.93 set 28 Oct (Trading Economics)."
    },
-   "note": "Eased further to about €78.57/MWh on 4 Dec (Trading Economics), down from €84.67 on 1 Dec; still below the €102.89 2026 high set 30 Oct.",
+   "note": "Fell to about €76/MWh on 9 Dec (Trading Economics), reversing part of an LNG-tanker-attack-driven jump to €78 on 8 Dec; still below the €102.89 2026 high set 30 Oct. week_ago kept at the 4 Dec read pending a dated 2 Dec print.",
    "source": {
     "name": "Trading Economics — EU Natural Gas (TTF)",
     "url": "https://tradingeconomics.com/commodity/eu-natural-gas",
-    "date": "2026-12-04"
+    "date": "2026-12-09"
    },
    "extra_sources": [
     {
@@ -98,7 +98,7 @@
    "id": "jkm",
    "label": "JKM LNG",
    "unit": "$/MMBtu",
-   "value": 26.98,
+   "value": 26.54,
    "week_ago": 28.07,
    "pre_crisis": 10.75,
    "peak": {
@@ -106,11 +106,11 @@
     "date": "2026-10-30",
     "note": "New 2026 high, surpassing the prior 32.20 set 26 Oct (Trading Economics)."
    },
-   "note": "At $26.98/MMBtu on Trading Economics' 3 Dec print, down 1.7% on the day and down from $27.43 on 30 Nov, still well off the late-October highs.",
+   "note": "At $26.54/MMBtu on 9 Dec (Trading Economics), down 0.8% on the day and little changed from late November/early December levels.",
    "source": {
     "name": "Trading Economics — LNG Japan/Korea (JKM)",
     "url": "https://tradingeconomics.com/commodity/liquefied-natural-gas-japan-korea",
-    "date": "2026-12-03"
+    "date": "2026-12-09"
    },
    "extra_sources": [
     {
@@ -132,11 +132,11 @@
    "value": 3.65,
    "week_ago": 3.18,
    "pre_crisis": 2.99,
-   "note": "About $3.65/MMBtu on 4 Dec (Trading Economics), up from $3.44 on 1 Dec. Still largely insulated from the Hormuz and Red Sea turmoil.",
+   "note": "About $3.65/MMBtu on 9 Dec (Trading Economics), after touching $3.70 on 8 Dec; still largely insulated from the Hormuz and Red Sea turmoil.",
    "source": {
     "name": "Trading Economics — US Natural Gas (Henry Hub futures)",
     "url": "https://tradingeconomics.com/commodity/natural-gas",
-    "date": "2026-12-04"
+    "date": "2026-12-09"
    },
    "extra_sources": [
     {
@@ -152,37 +152,27 @@
    ]
   }
  ],
- "note": "Brent and WTI settled lower for a third straight session on 7 Dec, at $89.89 and $81.59, as traders weighed a prospective 2027 supply surplus against a fresh wave of Hormuz-area tanker attacks reported by UKMTO and Marisks since 5 Dec (reported, not independently tallied). Saudi Aramco cut its January Arab Light price for Asia by $1/bbl to $8 below the Oman/Dubai benchmark — the widest discount in Reuters data since 2003 — underscoring the surplus narrative even as attack tempo on Hormuz's southern shipping lane stays elevated (Reuters/ISW: 21 attacks since 11 Oct vs. 16 in the war's first seven-plus months).",
+ "note": "Brent and WTI steadied near $90.10 and $82.35 on 9 Dec, as a prospective 2027 supply surplus continued to offset Gulf tanker-attack risk after both benchmarks rose almost 1% on 8 Dec. Iran halted gas exports to Iraq without warning on 8 Dec; the same day a Houthi projectile hit Riyadh's Kingdom Tower and the Houthis claimed (unverified) further strikes on Jeddah port and Saudi power plants, following a confirmed 6 Dec Houthi hit on Saudi Arabia's Farasan Island power station. Attack tempo on Hormuz's southern shipping lane stays elevated (Reuters/ISW: 21 attacks since 11 Oct vs. 16 in the war's first seven-plus months).",
  "note_sources": [
   {
-   "name": "Nation Thailand (Reuters) — Brent falls below US$90 a barrel on Dec 7 as surplus looms",
-   "url": "https://www.nationthailand.com/news/world/40074378",
+   "name": "Investing.com (Reuters) — Oil steadies as traders weigh tanker attacks against supply glut concerns",
+   "url": "https://www.investing.com/news/commodities-news/oil-steadies-as-traders-weigh-tanker-attacks-against-supply-glut-concerns-5075212",
+   "date": "2026-12-09"
+  },
+  {
+   "name": "Critical Threats Project / ISW — Iran Update, December 9, 2026",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-december-9-2026",
+   "date": "2026-12-09"
+  },
+  {
+   "name": "Kuwait Times (KUNA) — Houthi attack hits power station on Saudi Arabia's Farasan Island, no injuries",
+   "url": "https://kuwaittimes.com/article/55111/world/houthi-attack-hits-power-station-on-saudi-arabias-farasan-island-no-injuries/amp",
    "date": "2026-12-07"
   },
   {
-   "name": "Reuters via Investing.com — Oil extends decline as surplus concern outweighs Hormuz shipping risk",
-   "url": "https://www.investing.com/news/commodities-news/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk-5072314",
-   "date": "2026-12-08"
-  },
-  {
-   "name": "Reuters via AsiaOne — Oil rises over US$1 a barrel on supply concerns, tanker attacks",
-   "url": "https://www.asiaone.com/money/oil-rises-over-us1-barrel-supply-concerns-tanker-attacks",
-   "date": "2026-12-07"
-  },
-  {
-   "name": "ISW/Critical Threats — Iran Update, December 4, 2026",
-   "url": "https://www.criticalthreats.org/analysis/iran-update-december-4-2026",
-   "date": "2026-12-04"
-  },
-  {
-   "name": "Rigzone (Bloomberg) — Oil Ends Week Lower Amid Market Slump",
-   "url": "https://www.rigzone.com/news/oil_ends_week_lower_amid_market_slump-04-dec-2026-185247-article",
-   "date": "2026-12-04"
-  },
-  {
-   "name": "Nation Thailand — Brent falls nearly 19% in November as Gulf oil exports rise",
-   "url": "https://www.nationthailand.com/news/world/40074120",
-   "date": "2026-12-01"
+   "name": "Nation Thailand (Reuters) — Brent rises 0.6% on 2 Dec after Iran reports tanker fires",
+   "url": "https://www.nationthailand.com/news/world/40074201",
+   "date": "2026-12-02"
   }
  ]
 }

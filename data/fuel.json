@@ -2,13 +2,13 @@
  "as_of": "2026-12-07",
  "pre_crisis_date": "2026-02-23",
  "fx": {
-  "date": "2026-12-08",
-  "usd_per_eur": 1.0846,
-  "usd_per_gbp": 1.2990777338603425,
+  "date": "2026-12-09",
+  "usd_per_eur": 1.088,
+  "usd_per_gbp": 1.3047127952991966,
   "source": {
    "name": "ECB euro reference rates",
    "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
-   "date": "2026-12-08"
+   "date": "2026-12-09"
   }
  },
  "note": "Retail pump prices including taxes. US$/litre conversions use ECB reference rates. Taxes differ widely between countries, so much of the gap between them comes from policy rather than crude costs.",
@@ -4041,12 +4041,12 @@
    ],
    "currency": "EUR",
    "unit": "€/l",
-   "date": "2026-11-30",
+   "date": "2026-12-07",
    "petrol": {
-    "now": 1.745,
-    "week_ago": 1.778,
+    "now": 1.754,
+    "week_ago": 1.745,
     "pre_crisis": 1.637,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -4311,14 +4311,18 @@
      [
       "2026-11-30",
       1.745
+     ],
+     [
+      "2026-12-07",
+      1.754
      ]
     ]
    },
    "diesel": {
-    "now": 1.955,
-    "week_ago": 2.0,
+    "now": 1.948,
+    "week_ago": 1.955,
     "pre_crisis": 1.594,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -4583,17 +4587,21 @@
      [
       "2026-11-30",
       1.955
+     ],
+     [
+      "2026-12-07",
+      1.948
      ]
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.893,
-    "diesel": 2.12
+    "petrol": 1.908,
+    "diesel": 2.119
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
     "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
-    "date": "2026-11-30"
+    "date": "2026-12-07"
    },
    "feed": "eu-oil-bulletin"
   },
@@ -4607,12 +4615,12 @@
    ],
    "currency": "EUR",
    "unit": "€/l",
-   "date": "2026-11-30",
+   "date": "2026-12-07",
    "petrol": {
-    "now": 1.531,
-    "week_ago": 1.57,
+    "now": 1.649,
+    "week_ago": 1.531,
     "pre_crisis": 1.509,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -4877,14 +4885,18 @@
      [
       "2026-11-30",
       1.531
+     ],
+     [
+      "2026-12-07",
+      1.649
      ]
     ]
    },
    "diesel": {
-    "now": 1.901,
-    "week_ago": 1.986,
+    "now": 1.991,
+    "week_ago": 1.901,
     "pre_crisis": 1.546,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -5149,17 +5161,21 @@
      [
       "2026-11-30",
       1.901
+     ],
+     [
+      "2026-12-07",
+      1.991
      ]
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.661,
-    "diesel": 2.062
+    "petrol": 1.794,
+    "diesel": 2.166
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
     "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
-    "date": "2026-11-30"
+    "date": "2026-12-07"
    },
    "feed": "eu-oil-bulletin"
   },
@@ -5173,12 +5189,12 @@
    ],
    "currency": "EUR",
    "unit": "€/l",
-   "date": "2026-11-30",
+   "date": "2026-12-07",
    "petrol": {
-    "now": 1.681,
-    "week_ago": 1.723,
+    "now": 1.699,
+    "week_ago": 1.681,
     "pre_crisis": 1.504,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -5443,14 +5459,18 @@
      [
       "2026-11-30",
       1.681
+     ],
+     [
+      "2026-12-07",
+      1.699
      ]
     ]
    },
    "diesel": {
-    "now": 2.148,
-    "week_ago": 2.207,
+    "now": 2.121,
+    "week_ago": 2.148,
     "pre_crisis": 1.627,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -5715,17 +5735,21 @@
      [
       "2026-11-30",
       2.148
+     ],
+     [
+      "2026-12-07",
+      2.121
      ]
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.823,
-    "diesel": 2.33
+    "petrol": 1.849,
+    "diesel": 2.308
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
     "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
-    "date": "2026-11-30"
+    "date": "2026-12-07"
    },
    "feed": "eu-oil-bulletin"
   },
@@ -5739,12 +5763,12 @@
    ],
    "currency": "EUR",
    "unit": "€/l",
-   "date": "2026-11-30",
+   "date": "2026-12-07",
    "petrol": {
-    "now": 1.589,
-    "week_ago": 1.484,
+    "now": 1.427,
+    "week_ago": 1.589,
     "pre_crisis": 1.218,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -6009,14 +6033,18 @@
      [
       "2026-11-30",
       1.589
+     ],
+     [
+      "2026-12-07",
+      1.427
      ]
     ]
    },
    "diesel": {
-    "now": 1.815,
-    "week_ago": 1.82,
+    "now": 1.758,
+    "week_ago": 1.815,
     "pre_crisis": 1.228,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -6281,17 +6309,21 @@
      [
       "2026-11-30",
       1.815
+     ],
+     [
+      "2026-12-07",
+      1.758
      ]
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.723,
-    "diesel": 1.969
+    "petrol": 1.553,
+    "diesel": 1.913
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
     "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
-    "date": "2026-11-30"
+    "date": "2026-12-07"
    },
    "feed": "eu-oil-bulletin"
   },
@@ -6305,12 +6337,12 @@
    ],
    "currency": "EUR",
    "unit": "€/l",
-   "date": "2026-11-30",
+   "date": "2026-12-07",
    "petrol": {
-    "now": 1.585,
-    "week_ago": 1.615,
+    "now": 1.573,
+    "week_ago": 1.585,
     "pre_crisis": 1.471,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -6575,14 +6607,18 @@
      [
       "2026-11-30",
       1.585
+     ],
+     [
+      "2026-12-07",
+      1.573
      ]
     ]
    },
    "diesel": {
-    "now": 1.915,
-    "week_ago": 1.945,
+    "now": 1.839,
+    "week_ago": 1.915,
     "pre_crisis": 1.494,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -6847,17 +6883,21 @@
      [
       "2026-11-30",
       1.915
+     ],
+     [
+      "2026-12-07",
+      1.839
      ]
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.719,
-    "diesel": 2.077
+    "petrol": 1.711,
+    "diesel": 2.001
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
     "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
-    "date": "2026-11-30"
+    "date": "2026-12-07"
    },
    "feed": "eu-oil-bulletin"
   },
@@ -6871,12 +6911,12 @@
    ],
    "currency": "EUR",
    "unit": "€/l",
-   "date": "2026-11-30",
+   "date": "2026-12-07",
    "petrol": {
-    "now": 1.552,
-    "week_ago": 1.594,
+    "now": 1.504,
+    "week_ago": 1.552,
     "pre_crisis": 1.312,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -7141,14 +7181,18 @@
      [
       "2026-11-30",
       1.552
+     ],
+     [
+      "2026-12-07",
+      1.504
      ]
     ]
    },
    "diesel": {
-    "now": 1.94,
-    "week_ago": 1.963,
+    "now": 1.91,
+    "week_ago": 1.94,
     "pre_crisis": 1.406,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -7413,17 +7457,21 @@
      [
       "2026-11-30",
       1.94
+     ],
+     [
+      "2026-12-07",
+      1.91
      ]
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.683,
-    "diesel": 2.104
+    "petrol": 1.636,
+    "diesel": 2.078
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
     "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
-    "date": "2026-11-30"
+    "date": "2026-12-07"
    },
    "feed": "eu-oil-bulletin"
   },
@@ -7437,12 +7485,12 @@
    ],
    "currency": "EUR",
    "unit": "€/l",
-   "date": "2026-11-30",
+   "date": "2026-12-07",
    "petrol": {
-    "now": 1.523,
-    "week_ago": 1.568,
+    "now": 1.542,
+    "week_ago": 1.523,
     "pre_crisis": 1.372,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -7707,14 +7755,18 @@
      [
       "2026-11-30",
       1.523
+     ],
+     [
+      "2026-12-07",
+      1.542
      ]
     ]
    },
    "diesel": {
-    "now": 1.71,
-    "week_ago": 1.775,
+    "now": 1.713,
+    "week_ago": 1.71,
     "pre_crisis": 1.363,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -7979,17 +8031,21 @@
      [
       "2026-11-30",
       1.71
+     ],
+     [
+      "2026-12-07",
+      1.713
      ]
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.652,
-    "diesel": 1.855
+    "petrol": 1.678,
+    "diesel": 1.864
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
     "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
-    "date": "2026-11-30"
+    "date": "2026-12-07"
    },
    "feed": "eu-oil-bulletin"
   },
@@ -8003,12 +8059,12 @@
    ],
    "currency": "EUR",
    "unit": "€/l",
-   "date": "2026-11-30",
+   "date": "2026-12-07",
    "petrol": {
-    "now": 2.324,
-    "week_ago": 2.364,
+    "now": 2.057,
+    "week_ago": 2.324,
     "pre_crisis": 1.938,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -8273,14 +8329,18 @@
      [
       "2026-11-30",
       2.324
+     ],
+     [
+      "2026-12-07",
+      2.057
      ]
     ]
    },
    "diesel": {
-    "now": 2.301,
-    "week_ago": 2.341,
+    "now": 1.967,
+    "week_ago": 2.301,
     "pre_crisis": 1.78,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -8545,17 +8605,21 @@
      [
       "2026-11-30",
       2.301
+     ],
+     [
+      "2026-12-07",
+      1.967
      ]
     ]
    },
    "usd_per_litre": {
-    "petrol": 2.521,
-    "diesel": 2.496
+    "petrol": 2.238,
+    "diesel": 2.14
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
     "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
-    "date": "2026-11-30"
+    "date": "2026-12-07"
    },
    "feed": "eu-oil-bulletin"
   },
@@ -8569,12 +8633,12 @@
    ],
    "currency": "EUR",
    "unit": "€/l",
-   "date": "2026-11-30",
+   "date": "2026-12-07",
    "petrol": {
-    "now": 1.645,
-    "week_ago": 1.709,
+    "now": 1.682,
+    "week_ago": 1.645,
     "pre_crisis": 1.453,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -8839,14 +8903,18 @@
      [
       "2026-11-30",
       1.645
+     ],
+     [
+      "2026-12-07",
+      1.682
      ]
     ]
    },
    "diesel": {
-    "now": 1.946,
-    "week_ago": 2.001,
+    "now": 1.955,
+    "week_ago": 1.946,
     "pre_crisis": 1.391,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -9111,17 +9179,21 @@
      [
       "2026-11-30",
       1.946
+     ],
+     [
+      "2026-12-07",
+      1.955
      ]
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.784,
-    "diesel": 2.111
+    "petrol": 1.83,
+    "diesel": 2.127
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
     "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
-    "date": "2026-11-30"
+    "date": "2026-12-07"
    },
    "feed": "eu-oil-bulletin"
   },
@@ -9135,12 +9207,12 @@
    ],
    "currency": "EUR",
    "unit": "€/l",
-   "date": "2026-11-30",
+   "date": "2026-12-07",
    "petrol": {
-    "now": 1.967,
-    "week_ago": 2.006,
+    "now": 2.061,
+    "week_ago": 1.967,
     "pre_crisis": 1.713,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -9405,14 +9477,18 @@
      [
       "2026-11-30",
       1.967
+     ],
+     [
+      "2026-12-07",
+      2.061
      ]
     ]
    },
    "diesel": {
-    "now": 2.351,
-    "week_ago": 2.393,
+    "now": 2.472,
+    "week_ago": 2.351,
     "pre_crisis": 1.738,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -9677,17 +9753,21 @@
      [
       "2026-11-30",
       2.351
+     ],
+     [
+      "2026-12-07",
+      2.472
      ]
     ]
    },
    "usd_per_litre": {
-    "petrol": 2.133,
-    "diesel": 2.55
+    "petrol": 2.242,
+    "diesel": 2.69
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
     "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
-    "date": "2026-11-30"
+    "date": "2026-12-07"
    },
    "feed": "eu-oil-bulletin"
   },
@@ -9701,12 +9781,12 @@
    ],
    "currency": "EUR",
    "unit": "€/l",
-   "date": "2026-11-30",
+   "date": "2026-12-07",
    "petrol": {
-    "now": 1.959,
-    "week_ago": 2.002,
+    "now": 1.96,
+    "week_ago": 1.959,
     "pre_crisis": 1.71,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -9971,14 +10051,18 @@
      [
       "2026-11-30",
       1.959
+     ],
+     [
+      "2026-12-07",
+      1.96
      ]
     ]
    },
    "diesel": {
-    "now": 2.019,
-    "week_ago": 2.098,
+    "now": 2.01,
+    "week_ago": 2.019,
     "pre_crisis": 1.65,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -10243,17 +10327,21 @@
      [
       "2026-11-30",
       2.019
+     ],
+     [
+      "2026-12-07",
+      2.01
      ]
     ]
    },
    "usd_per_litre": {
-    "petrol": 2.125,
-    "diesel": 2.19
+    "petrol": 2.132,
+    "diesel": 2.187
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
     "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
-    "date": "2026-11-30"
+    "date": "2026-12-07"
    },
    "feed": "eu-oil-bulletin"
   },
@@ -10267,12 +10355,12 @@
    ],
    "currency": "EUR",
    "unit": "€/l",
-   "date": "2026-11-30",
+   "date": "2026-12-07",
    "petrol": {
-    "now": 1.927,
-    "week_ago": 1.964,
+    "now": 1.933,
+    "week_ago": 1.927,
     "pre_crisis": 1.824,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -10537,14 +10625,18 @@
      [
       "2026-11-30",
       1.927
+     ],
+     [
+      "2026-12-07",
+      1.933
      ]
     ]
    },
    "diesel": {
-    "now": 2.105,
-    "week_ago": 2.125,
+    "now": 2.101,
+    "week_ago": 2.105,
     "pre_crisis": 1.733,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -10809,17 +10901,21 @@
      [
       "2026-11-30",
       2.105
+     ],
+     [
+      "2026-12-07",
+      2.101
      ]
     ]
    },
    "usd_per_litre": {
-    "petrol": 2.09,
-    "diesel": 2.283
+    "petrol": 2.103,
+    "diesel": 2.286
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
     "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
-    "date": "2026-11-30"
+    "date": "2026-12-07"
    },
    "feed": "eu-oil-bulletin"
   },
@@ -10833,12 +10929,12 @@
    ],
    "currency": "EUR",
    "unit": "€/l",
-   "date": "2026-11-30",
+   "date": "2026-12-07",
    "petrol": {
-    "now": 1.885,
-    "week_ago": 1.923,
+    "now": 1.881,
+    "week_ago": 1.885,
     "pre_crisis": 1.738,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -11103,14 +11199,18 @@
      [
       "2026-11-30",
       1.885
+     ],
+     [
+      "2026-12-07",
+      1.881
      ]
     ]
    },
    "diesel": {
-    "now": 1.927,
-    "week_ago": 1.995,
+    "now": 1.909,
+    "week_ago": 1.927,
     "pre_crisis": 1.548,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -11375,17 +11475,21 @@
      [
       "2026-11-30",
       1.927
+     ],
+     [
+      "2026-12-07",
+      1.909
      ]
     ]
    },
    "usd_per_litre": {
-    "petrol": 2.044,
-    "diesel": 2.09
+    "petrol": 2.047,
+    "diesel": 2.077
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
     "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
-    "date": "2026-11-30"
+    "date": "2026-12-07"
    },
    "feed": "eu-oil-bulletin"
   },
@@ -11399,12 +11503,12 @@
    ],
    "currency": "EUR",
    "unit": "€/l",
-   "date": "2026-11-30",
+   "date": "2026-12-07",
    "petrol": {
-    "now": 1.544,
-    "week_ago": 1.555,
+    "now": 1.567,
+    "week_ago": 1.544,
     "pre_crisis": 1.462,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -11669,14 +11773,18 @@
      [
       "2026-11-30",
       1.544
+     ],
+     [
+      "2026-12-07",
+      1.567
      ]
     ]
    },
    "diesel": {
-    "now": 1.85,
-    "week_ago": 1.86,
+    "now": 1.847,
+    "week_ago": 1.85,
     "pre_crisis": 1.521,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -11941,17 +12049,21 @@
      [
       "2026-11-30",
       1.85
+     ],
+     [
+      "2026-12-07",
+      1.847
      ]
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.675,
-    "diesel": 2.007
+    "petrol": 1.705,
+    "diesel": 2.01
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
     "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
-    "date": "2026-11-30"
+    "date": "2026-12-07"
    },
    "feed": "eu-oil-bulletin"
   },
@@ -11965,12 +12077,12 @@
    ],
    "currency": "EUR",
    "unit": "€/l",
-   "date": "2026-11-30",
+   "date": "2026-12-07",
    "petrol": {
-    "now": 1.827,
-    "week_ago": 1.947,
+    "now": 1.772,
+    "week_ago": 1.827,
     "pre_crisis": 1.739,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -12235,14 +12347,18 @@
      [
       "2026-11-30",
       1.827
+     ],
+     [
+      "2026-12-07",
+      1.772
      ]
     ]
    },
    "diesel": {
-    "now": 2.014,
-    "week_ago": 2.114,
+    "now": 1.961,
+    "week_ago": 2.014,
     "pre_crisis": 1.737,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -12507,17 +12623,21 @@
      [
       "2026-11-30",
       2.014
+     ],
+     [
+      "2026-12-07",
+      1.961
      ]
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.982,
-    "diesel": 2.184
+    "petrol": 1.928,
+    "diesel": 2.134
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
     "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
-    "date": "2026-11-30"
+    "date": "2026-12-07"
    },
    "feed": "eu-oil-bulletin"
   },
@@ -12531,12 +12651,12 @@
    ],
    "currency": "EUR",
    "unit": "€/l",
-   "date": "2026-11-30",
+   "date": "2026-12-07",
    "petrol": {
-    "now": 1.928,
-    "week_ago": 1.942,
+    "now": 1.895,
+    "week_ago": 1.928,
     "pre_crisis": 1.655,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -12801,14 +12921,18 @@
      [
       "2026-11-30",
       1.928
+     ],
+     [
+      "2026-12-07",
+      1.895
      ]
     ]
    },
    "diesel": {
-    "now": 2.19,
-    "week_ago": 2.195,
+    "now": 2.171,
+    "week_ago": 2.19,
     "pre_crisis": 1.702,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -13073,17 +13197,21 @@
      [
       "2026-11-30",
       2.19
+     ],
+     [
+      "2026-12-07",
+      2.171
      ]
     ]
    },
    "usd_per_litre": {
-    "petrol": 2.091,
-    "diesel": 2.375
+    "petrol": 2.062,
+    "diesel": 2.362
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
     "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
-    "date": "2026-11-30"
+    "date": "2026-12-07"
    },
    "feed": "eu-oil-bulletin"
   },
@@ -13097,12 +13225,12 @@
    ],
    "currency": "EUR",
    "unit": "€/l",
-   "date": "2026-11-30",
+   "date": "2026-12-07",
    "petrol": {
-    "now": 1.673,
-    "week_ago": 1.719,
+    "now": 1.685,
+    "week_ago": 1.673,
     "pre_crisis": 1.532,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -13367,14 +13495,18 @@
      [
       "2026-11-30",
       1.673
+     ],
+     [
+      "2026-12-07",
+      1.685
      ]
     ]
    },
    "diesel": {
-    "now": 1.893,
-    "week_ago": 1.967,
+    "now": 1.896,
+    "week_ago": 1.893,
     "pre_crisis": 1.528,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -13639,17 +13771,21 @@
      [
       "2026-11-30",
       1.893
+     ],
+     [
+      "2026-12-07",
+      1.896
      ]
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.815,
-    "diesel": 2.053
+    "petrol": 1.833,
+    "diesel": 2.063
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
     "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
-    "date": "2026-11-30"
+    "date": "2026-12-07"
    },
    "feed": "eu-oil-bulletin"
   },
@@ -13663,12 +13799,12 @@
    ],
    "currency": "EUR",
    "unit": "€/l",
-   "date": "2026-11-30",
+   "date": "2026-12-07",
    "petrol": {
-    "now": 1.684,
-    "week_ago": 1.717,
+    "now": 1.651,
+    "week_ago": 1.684,
     "pre_crisis": 1.458,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -13933,14 +14069,18 @@
      [
       "2026-11-30",
       1.684
+     ],
+     [
+      "2026-12-07",
+      1.651
      ]
     ]
    },
    "diesel": {
-    "now": 2.131,
-    "week_ago": 2.154,
+    "now": 2.098,
+    "week_ago": 2.131,
     "pre_crisis": 1.615,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -14205,17 +14345,21 @@
      [
       "2026-11-30",
       2.131
+     ],
+     [
+      "2026-12-07",
+      2.098
      ]
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.826,
-    "diesel": 2.311
+    "petrol": 1.796,
+    "diesel": 2.283
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
     "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
-    "date": "2026-11-30"
+    "date": "2026-12-07"
    },
    "feed": "eu-oil-bulletin"
   },
@@ -14229,12 +14373,12 @@
    ],
    "currency": "EUR",
    "unit": "€/l",
-   "date": "2026-11-30",
+   "date": "2026-12-07",
    "petrol": {
-    "now": 1.559,
+    "now": 1.604,
     "week_ago": 1.559,
     "pre_crisis": 1.457,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -14499,14 +14643,18 @@
      [
       "2026-11-30",
       1.559
+     ],
+     [
+      "2026-12-07",
+      1.604
      ]
     ]
    },
    "diesel": {
-    "now": 1.871,
-    "week_ago": 1.904,
+    "now": 1.831,
+    "week_ago": 1.871,
     "pre_crisis": 1.465,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -14771,17 +14919,21 @@
      [
       "2026-11-30",
       1.871
+     ],
+     [
+      "2026-12-07",
+      1.831
      ]
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.691,
-    "diesel": 2.029
+    "petrol": 1.745,
+    "diesel": 1.992
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
     "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
-    "date": "2026-11-30"
+    "date": "2026-12-07"
    },
    "feed": "eu-oil-bulletin"
   },
@@ -14795,12 +14947,12 @@
    ],
    "currency": "EUR",
    "unit": "€/l",
-   "date": "2026-11-30",
+   "date": "2026-12-07",
    "petrol": {
     "now": 1.34,
     "week_ago": 1.34,
     "pre_crisis": 1.34,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -15064,6 +15216,10 @@
      ],
      [
       "2026-11-30",
+      1.34
+     ],
+     [
+      "2026-12-07",
       1.34
      ]
     ]
@@ -15072,7 +15228,7 @@
     "now": 1.21,
     "week_ago": 1.21,
     "pre_crisis": 1.21,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -15337,17 +15493,21 @@
      [
       "2026-11-30",
       1.21
+     ],
+     [
+      "2026-12-07",
+      1.21
      ]
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.453,
-    "diesel": 1.312
+    "petrol": 1.458,
+    "diesel": 1.316
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
     "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
-    "date": "2026-11-30"
+    "date": "2026-12-07"
    },
    "feed": "eu-oil-bulletin"
   },
@@ -15361,12 +15521,12 @@
    ],
    "currency": "EUR",
    "unit": "€/l",
-   "date": "2026-11-30",
+   "date": "2026-12-07",
    "petrol": {
-    "now": 2.104,
+    "now": 2.138,
     "week_ago": 2.104,
     "pre_crisis": 2.062,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -15631,14 +15791,18 @@
      [
       "2026-11-30",
       2.104
+     ],
+     [
+      "2026-12-07",
+      2.138
      ]
     ]
    },
    "diesel": {
-    "now": 2.196,
-    "week_ago": 2.22,
+    "now": 2.15,
+    "week_ago": 2.196,
     "pre_crisis": 1.873,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -15903,17 +16067,21 @@
      [
       "2026-11-30",
       2.196
+     ],
+     [
+      "2026-12-07",
+      2.15
      ]
     ]
    },
    "usd_per_litre": {
-    "petrol": 2.282,
-    "diesel": 2.382
+    "petrol": 2.326,
+    "diesel": 2.339
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
     "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
-    "date": "2026-11-30"
+    "date": "2026-12-07"
    },
    "feed": "eu-oil-bulletin"
   },
@@ -15927,12 +16095,12 @@
    ],
    "currency": "EUR",
    "unit": "€/l",
-   "date": "2026-11-30",
+   "date": "2026-12-07",
    "petrol": {
-    "now": 1.276,
-    "week_ago": 1.308,
+    "now": 1.328,
+    "week_ago": 1.276,
     "pre_crisis": 1.377,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -16197,14 +16365,18 @@
      [
       "2026-11-30",
       1.276
+     ],
+     [
+      "2026-12-07",
+      1.328
      ]
     ]
    },
    "diesel": {
-    "now": 1.566,
-    "week_ago": 1.626,
+    "now": 1.594,
+    "week_ago": 1.566,
     "pre_crisis": 1.424,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -16469,17 +16641,21 @@
      [
       "2026-11-30",
       1.566
+     ],
+     [
+      "2026-12-07",
+      1.594
      ]
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.384,
-    "diesel": 1.698
+    "petrol": 1.445,
+    "diesel": 1.734
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
     "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
-    "date": "2026-11-30"
+    "date": "2026-12-07"
    },
    "feed": "eu-oil-bulletin"
   },
@@ -16493,12 +16669,12 @@
    ],
    "currency": "EUR",
    "unit": "€/l",
-   "date": "2026-11-30",
+   "date": "2026-12-07",
    "petrol": {
-    "now": 1.823,
-    "week_ago": 1.856,
+    "now": 1.843,
+    "week_ago": 1.823,
     "pre_crisis": 1.686,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -16763,14 +16939,18 @@
      [
       "2026-11-30",
       1.823
+     ],
+     [
+      "2026-12-07",
+      1.843
      ]
     ]
    },
    "diesel": {
-    "now": 1.986,
-    "week_ago": 2.04,
+    "now": 1.98,
+    "week_ago": 1.986,
     "pre_crisis": 1.6,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -17035,17 +17215,21 @@
      [
       "2026-11-30",
       1.986
+     ],
+     [
+      "2026-12-07",
+      1.98
      ]
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.977,
+    "petrol": 2.005,
     "diesel": 2.154
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
     "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
-    "date": "2026-11-30"
+    "date": "2026-12-07"
    },
    "feed": "eu-oil-bulletin"
   },
@@ -17059,12 +17243,12 @@
    ],
    "currency": "EUR",
    "unit": "€/l",
-   "date": "2026-11-30",
+   "date": "2026-12-07",
    "petrol": {
-    "now": 1.674,
-    "week_ago": 1.694,
+    "now": 1.672,
+    "week_ago": 1.674,
     "pre_crisis": 1.546,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -17329,14 +17513,18 @@
      [
       "2026-11-30",
       1.674
+     ],
+     [
+      "2026-12-07",
+      1.672
      ]
     ]
    },
    "diesel": {
-    "now": 1.927,
-    "week_ago": 1.964,
+    "now": 1.912,
+    "week_ago": 1.927,
     "pre_crisis": 1.607,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -17601,17 +17789,21 @@
      [
       "2026-11-30",
       1.927
+     ],
+     [
+      "2026-12-07",
+      1.912
      ]
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.816,
-    "diesel": 2.09
+    "petrol": 1.819,
+    "diesel": 2.08
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
     "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
-    "date": "2026-11-30"
+    "date": "2026-12-07"
    },
    "feed": "eu-oil-bulletin"
   },
@@ -17625,12 +17817,12 @@
    ],
    "currency": "EUR",
    "unit": "€/l",
-   "date": "2026-11-30",
+   "date": "2026-12-07",
    "petrol": {
-    "now": 1.535,
-    "week_ago": 1.571,
+    "now": 1.533,
+    "week_ago": 1.535,
     "pre_crisis": 1.474,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -17895,14 +18087,18 @@
      [
       "2026-11-30",
       1.535
+     ],
+     [
+      "2026-12-07",
+      1.533
      ]
     ]
    },
    "diesel": {
-    "now": 1.803,
-    "week_ago": 1.854,
+    "now": 1.802,
+    "week_ago": 1.803,
     "pre_crisis": 1.467,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -18167,17 +18363,21 @@
      [
       "2026-11-30",
       1.803
+     ],
+     [
+      "2026-12-07",
+      1.802
      ]
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.665,
-    "diesel": 1.956
+    "petrol": 1.668,
+    "diesel": 1.961
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
     "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
-    "date": "2026-11-30"
+    "date": "2026-12-07"
    },
    "feed": "eu-oil-bulletin"
   },
@@ -18191,12 +18391,12 @@
    ],
    "currency": "EUR",
    "unit": "€/l",
-   "date": "2026-11-30",
+   "date": "2026-12-07",
    "petrol": {
-    "now": 1.435,
-    "week_ago": 1.482,
+    "now": 1.409,
+    "week_ago": 1.435,
     "pre_crisis": 1.42,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -18461,14 +18661,18 @@
      [
       "2026-11-30",
       1.435
+     ],
+     [
+      "2026-12-07",
+      1.409
      ]
     ]
    },
    "diesel": {
-    "now": 1.777,
-    "week_ago": 1.833,
+    "now": 1.709,
+    "week_ago": 1.777,
     "pre_crisis": 1.46,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -18733,17 +18937,21 @@
      [
       "2026-11-30",
       1.777
+     ],
+     [
+      "2026-12-07",
+      1.709
      ]
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.556,
-    "diesel": 1.927
+    "petrol": 1.533,
+    "diesel": 1.859
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
     "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
-    "date": "2026-11-30"
+    "date": "2026-12-07"
    },
    "feed": "eu-oil-bulletin"
   },
@@ -18757,12 +18965,12 @@
    ],
    "currency": "EUR",
    "unit": "€/l",
-   "date": "2026-11-30",
+   "date": "2026-12-07",
    "petrol": {
-    "now": 1.497,
-    "week_ago": 1.56,
+    "now": 1.463,
+    "week_ago": 1.497,
     "pre_crisis": 1.471,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -19027,14 +19235,18 @@
      [
       "2026-11-30",
       1.497
+     ],
+     [
+      "2026-12-07",
+      1.463
      ]
     ]
    },
    "diesel": {
-    "now": 1.731,
-    "week_ago": 1.792,
+    "now": 1.695,
+    "week_ago": 1.731,
     "pre_crisis": 1.423,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -19299,17 +19511,21 @@
      [
       "2026-11-30",
       1.731
+     ],
+     [
+      "2026-12-07",
+      1.695
      ]
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.624,
-    "diesel": 1.877
+    "petrol": 1.592,
+    "diesel": 1.844
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
     "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
-    "date": "2026-11-30"
+    "date": "2026-12-07"
    },
    "feed": "eu-oil-bulletin"
   },
@@ -19323,12 +19539,12 @@
    ],
    "currency": "EUR",
    "unit": "€/l",
-   "date": "2026-11-30",
+   "date": "2026-12-07",
    "petrol": {
-    "now": 1.324,
-    "week_ago": 1.359,
+    "now": 1.624,
+    "week_ago": 1.324,
     "pre_crisis": 1.434,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -19593,14 +19809,18 @@
      [
       "2026-11-30",
       1.324
+     ],
+     [
+      "2026-12-07",
+      1.624
      ]
     ]
    },
    "diesel": {
-    "now": 1.785,
-    "week_ago": 1.814,
+    "now": 2.043,
+    "week_ago": 1.785,
     "pre_crisis": 1.571,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "history": [
      [
       "2025-09-01",
@@ -19865,17 +20085,21 @@
      [
       "2026-11-30",
       1.785
+     ],
+     [
+      "2026-12-07",
+      2.043
      ]
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.436,
-    "diesel": 1.936
+    "petrol": 1.767,
+    "diesel": 2.223
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
     "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
-    "date": "2026-11-30"
+    "date": "2026-12-07"
    },
    "feed": "eu-oil-bulletin"
   },
@@ -20443,8 +20667,8 @@
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.995,
-    "diesel": 2.434
+    "petrol": 2.004,
+    "diesel": 2.445
    },
    "source": {
     "name": "UK DESNZ weekly road fuel prices",

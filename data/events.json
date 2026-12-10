@@ -1,8 +1,92 @@
 {
- "updated": "2026-12-09",
- "situation_headline": "JMIC raised its Gulf of Oman shipping-threat rating to “substantial” on Dec 7 after a run of UAE-anchorage tanker attacks; Qatar's November LNG loadings hit a post-war high even as Gulf war-risk insurance costs surged to as much as 5% of vessel value.",
+ "updated": "2026-12-10",
+ "situation_headline": "Iran halted gas exports to Iraq without warning on Dec 8, risking Iraqi power cuts; the same day a Houthi strike hit Riyadh's Kingdom Tower, injuring 13, days after a confirmed Houthi hit on Saudi Arabia's Farasan Island power plant. Brent and WTI held near $90 and $82.",
  "situation_summary": "US-Israeli strikes on Iran on 28 February 2026 set off a regional war. Iran closed the Strait of Hormuz, and it has not reopened to normal traffic, cutting off most Gulf oil and LNG exports; the IEA calls it the largest supply disruption in oil-market history. Retaliatory strikes damaged Gulf energy assets: Qatar lost ~17% of its LNG capacity for 3-5 years at Ras Laffan, Israel hit South Pars, and Saudi (Ras Tanura, SAMREF, Abqaiq, Jazan), Emirati (Fujairah, Shah, Habshan) and Kuwaiti (Mina al-Ahmadi) facilities were hit. An 8 April ceasefire and a 17 June US-Iran MoU briefly revived traffic and pushed oil back to pre-war levels, but the truce collapsed on 7-8 July. Since then the US has blockaded Iranian ports (from 14 July), Iran runs a permit-and-toll regime, and tanker attacks continue. The second front is the Red Sea: the Houthis declared a ban on Saudi shipping from 20 July, struck tankers and the Jazan refinery, and seized Mocha on 10 September. Drones from Iraq hit Abqaiq (27 July) and shut the East-West bypass pipeline (10-11 September); it restarted at reduced rates around 22 September and by 28 September flows had recovered to roughly 3.5 mb/d, about half its 7 mb/d capacity. Saudi Arabia has also offset the outage by selling roughly 60 million barrels for ship-to-ship transfer at Sohar, Oman, pushing STS capacity there and at Fujairah to its limit and tightening the VLCC market. In the Black Sea, Ukrainian strikes on Russian ports and refineries (Baltic ports in March, Novorossiysk/CPC, Tuapse, Moscow) and Turkey briefly halted Novorossiysk-bound transit permits in early August before resuming them two days later. Policy responses include a record 400 mb IEA stock release (US 172 mb), the UAE's exit from OPEC (1 May) and US consideration of diesel export curbs. US LNG exports are at records as new trains start up (Golden Pass, Corpus Christi Stage 3), and Panama Canal and Trans Mountain flows to Asia have risen. As of 1 October Brent was around $99-100 (pre-crisis ~$72.5) and TTF ~€73/MWh (pre-crisis ~€32). Iran offered at the UN to reopen the strait within a week if the US lifted its naval blockade; Trump rejected the offer on 26 September. By late September, JPMorgan and Goldman Sachs estimated regional oil flows had recovered close to pre-war volumes even as tanker attacks and reporting gaps persist, while Trump and Iran continued trading claims over sanctions relief and the sequencing of any reopening.",
  "events": [
+  {
+   "id": "2026-12-10-brent-wti-steady-dec9",
+   "date": "2026-12-09",
+   "title": "Brent, WTI steady near $90, $82 as surplus outlook offsets Hormuz risk",
+   "summary": "Brent settled down 0.7% at $90.10/bbl and WTI rose 0.1% to $82.35/bbl on 9 December, after both benchmarks had risen almost 1% on 8 December to end a three-session losing streak; traders weighed a prospective 2027 supply surplus against continuing tanker attacks in the Strait of Hormuz and Gulf of Oman (confirmed settlement, Reuters via Investing.com).",
+   "category": "market",
+   "severity": "low",
+   "coords": null,
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "Investing.com (Reuters) — Oil steadies as traders weigh tanker attacks against supply glut concerns",
+     "url": "https://www.investing.com/news/commodities-news/oil-steadies-as-traders-weigh-tanker-attacks-against-supply-glut-concerns-5075212",
+     "date": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-iran-halts-gas-exports-iraq",
+   "date": "2026-12-08",
+   "title": "Iran halts gas exports to Iraq without warning",
+   "summary": "Iran stopped supplying natural gas to Iraq without warning on 8 December, per Arabic-language energy outlet Attaqa as cited by ISW/Critical Threats; Iraq normally relies on Iranian gas for roughly a third to 40% of its power generation. ISW/CTP noted Iran has halted flows before in winter but usually gave advance notice, and assessed the lack of warning may reflect pressure on Baghdad over US sanctions or conservation amid an Iranian gas shortage (reported). Iraq reopened the Mandali border crossing with Iran on 9 December during a visit by Iran's foreign minister.",
+   "category": "policy",
+   "severity": "medium",
+   "coords": null,
+   "assets": [
+    "north-field-south-pars-gas"
+   ],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "Critical Threats Project / ISW — Iran Update, December 9, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-9-2026",
+     "date": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-kingdom-tower-riyadh-hit",
+   "date": "2026-12-08",
+   "title": "Houthi projectile hits Kingdom Tower in central Riyadh, injures 13",
+   "summary": "A Houthi projectile struck the Kingdom Tower in central Riyadh on 8 December, injuring 13 civilians and damaging the building's lower floors; the Houthis had threatened the tower beforehand (reported, a Reuters witness account and Houthi Telegram channel, via ISW/CTP). No energy facility was reported hit. Saudi air defenses separately said they intercepted multiple Houthi drones, ballistic missiles and cruise missiles over western and southern Saudi Arabia the same day.",
+   "category": "military",
+   "severity": "medium",
+   "coords": null,
+   "assets": [],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "Critical Threats Project / ISW — Iran Update, December 9, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-9-2026",
+     "date": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-farasan-island-power-station-hit",
+   "date": "2026-12-06",
+   "title": "Houthi strike hits Farasan Island power station off Saudi Arabia",
+   "summary": "The Saudi-led coalition said Houthi forces struck a power generation plant on Saudi Arabia's Farasan Island, off the Jazan coast, on 6 December; no injuries were reported (reported, coalition statement via KUNA). The Houthis separately claimed, on 9 December, further strikes on Jeddah port, a power plant in Jizan and the Farasan Island plant again; these later claims are unverified and were not confirmed by Saudi authorities.",
+   "category": "infrastructure",
+   "severity": "medium",
+   "coords": [
+    16.7,
+    41.9
+   ],
+   "assets": [],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "Kuwait Times (KUNA) — Houthi attack hits power station on Saudi Arabia's Farasan Island, no injuries",
+     "url": "https://kuwaittimes.com/article/55111/world/houthi-attack-hits-power-station-on-saudi-arabias-farasan-island-no-injuries/amp",
+     "date": "2026-12-07"
+    },
+    {
+     "name": "Critical Threats Project / ISW — Iran Update, December 9, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-9-2026",
+     "date": "2026-12-09"
+    }
+   ]
+  },
   {
    "id": "2026-12-09-tyumen-refinery-drone-strike",
    "date": "2026-12-07",

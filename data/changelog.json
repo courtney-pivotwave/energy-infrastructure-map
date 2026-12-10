@@ -1,6 +1,17 @@
 {
  "entries": [
   {
+   "date": "2026-12-10",
+   "kind": "data",
+   "headline": "Iran halts gas exports to Iraq as Houthi strikes hit Riyadh tower and a Saudi power plant",
+   "changes": [
+    "Iran stopped supplying natural gas to Iraq without warning on Dec 8; Iraq normally draws a third to 40% of its power generation from Iranian gas (reported).",
+    "A Houthi projectile hit Riyadh's Kingdom Tower on Dec 8, injuring 13; no energy facility was hit.",
+    "The Saudi-led coalition confirmed a Houthi strike hit a power station on Saudi Arabia's Farasan Island on Dec 6; the Houthis separately claimed further, unverified strikes on Jeddah port and Saudi power plants on Dec 9.",
+    "Brent and WTI steadied near $90.10 and $82.35 on Dec 9 after both rose almost 1% on Dec 8, ending a three-session slide."
+   ]
+  },
+  {
    "date": "2026-12-09",
    "kind": "data",
    "headline": "Gulf of Oman shipping risk raised to \"substantial\" as Qatar LNG exports hit a post-war high",

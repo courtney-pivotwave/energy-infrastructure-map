@@ -1,6 +1,18 @@
 {
  "entries": [
   {
+   "date": "2026-12-11",
+   "kind": "data",
+   "headline": "Netanyahu ousted as Israel's PM; US House votes again to curb Iran war powers; oil plunges",
+   "changes": [
+    "Israel's Knesset voted 58-50 on Dec 10 to replace Benjamin Netanyahu with former military chief Gadi Eisenkot as prime minister; Eisenkot said he sees no imminent need to resume strikes on Iran.",
+    "The US House passed a fourth, non-binding resolution on Dec 10 (213-208) directing the president to withdraw forces from hostilities with Iran absent congressional authorization; it now goes to the Senate, which rejected an earlier version in November.",
+    "Brent and WTI tumbled roughly 5% in early Dec 11 trading to their lowest since August, on hopes the two developments ease the risk of renewed fighting, before paring some losses.",
+    "Iran closed schools and government offices nationwide for a day on Dec 9, citing energy shortages.",
+    "A new wave of tanker attacks off the UAE coast since Dec 4 has thinned out the Fujairah anchorage, a key bypass hub for Gulf crude; Qatar's LNG shipments have nonetheless climbed to about two-thirds of pre-war levels in December."
+   ]
+  },
+  {
    "date": "2026-12-10",
    "kind": "data",
    "headline": "Iran halts gas exports to Iraq as Houthi strikes hit Riyadh tower and a Saudi power plant",

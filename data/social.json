@@ -2875,6 +2875,36 @@
     "DataViz"
    ],
    "reply_to": null
+  },
+  {
+   "id": "2026-12-11-digest",
+   "created": "2026-12-11",
+   "type": "digest",
+   "text": "Israel's Knesset replaced Netanyahu with Gadi Eisenkot as PM Dec 10; the US House passed a fourth, non-binding vote to curb Iran war powers. Brent, WTI fell about 5% in early Dec 11 trade to the lowest since August, before paring losses.",
+   "url": "https://strategicenergymap.org/",
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "OOTT",
+    "OilPrices"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-11-explainer-habshan-fujairah-pipeline",
+   "created": "2026-12-11",
+   "type": "explainer",
+   "text": "ADNOC's Habshan-Fujairah pipeline moves UAE crude 370 km to the Gulf of Oman, bypassing Hormuz at ~1.7-1.8 million b/d. Tankers there have thinned since Dec 4, anchored vessels down 40+ to about 120 (Bloomberg).",
+   "url": "https://strategicenergymap.org/facilities/habshan-fujairah-pipeline/",
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "UAE",
+    "Tankers"
+   ],
+   "reply_to": null
   }
  ]
 }

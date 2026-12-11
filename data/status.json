@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "assets": {
   "strait-of-hormuz": {
    "status": "closed",
@@ -287,11 +287,16 @@
   },
   "ras-laffan-lng": {
    "status": "damaged",
-   "summary": "Two of 14 LNG trains and a GTL plant were destroyed on 19 Mar (12.8 mtpa, ~17% of capacity, 3-5 years to repair); the remaining trains provide about 83% of operational capacity, with 3-4 kept running at low rates for a faster restart. Exports depend on Hormuz: QatarEnergy restarted shipments in September using older 'mother' tankers that sail loaded, often dark, and transfer cargo to 'daughter' vessels waiting in the Gulf of Oman, with Qatar recalling leased-out ships, chartering outside tonnage at roughly 10x normal freight and recruiting Indonesian crews at double-to-triple pay. Deliveries reached about a third of prewar levels by late September — April-September exports were down almost 90% year on year — at an estimated cost to Qatar of roughly $1bn a week (Bloomberg); the IMF estimates Qatar's economy could contract 15.6% this year. On 19 October a Qatari LNG cargo loaded in August sailed through the Red Sea, with ship-tracking data suggesting it was headed to Poland (Bloomberg) — a route most vessels have avoided since 2023 — while UKMTO reported a skiff fired on an LNG tanker in the Gulf of Aden near Al Mukalla the same day; the vessel's security team returned fire and it continued its voyage. Bloomberg reported Nov 10, citing Kpler and Copernicus ship-tracking data, that loadings have since risen to a 10-day moving average of 13-15 cargoes so far in November — roughly half the pre-war pace, up from about 11 in October — with 11 laden tankers exiting the Strait of Hormuz in the 10 days through Nov 8. Poland's Orlen said Nov 11 it had terminated one of its long-term LNG contracts with QatarEnergy (running to 2034, worth about €570m this year) over the delivery disruption, the first such cancellation by a QatarEnergy customer; Orlen keeps a second supply contract with Qatar. Reuters reported on 25 November, citing Kpler ship-tracking, that Ras Laffan saw 36 LNG vessel berthings so far that month — the highest since the war began at the end of February, up from 35 in October and 21 in September — though exports remained around 40% of pre-war levels; 29 of November's berthings involved vessels not transmitting AIS signals, versus 27 in October. Wood Mackenzie data cited in the same report put Gulf war-risk insurance premiums at up to 5% of vessel value, versus about 0.25% before the war, adding an estimated $2.5m-$12.5m per voyage for a modern LNG tanker (reported).",
+   "summary": "Two of 14 LNG trains and a GTL plant were destroyed on 19 Mar (12.8 mtpa, ~17% of capacity, 3-5 years to repair); the remaining trains provide about 83% of operational capacity, with 3-4 kept running at low rates for a faster restart. Exports depend on Hormuz: QatarEnergy restarted shipments in September using older 'mother' tankers that sail loaded, often dark, and transfer cargo to 'daughter' vessels waiting in the Gulf of Oman, with Qatar recalling leased-out ships, chartering outside tonnage at roughly 10x normal freight and recruiting Indonesian crews at double-to-triple pay. Deliveries reached about a third of prewar levels by late September — April-September exports were down almost 90% year on year — at an estimated cost to Qatar of roughly $1bn a week (Bloomberg); the IMF estimates Qatar's economy could contract 15.6% this year. On 19 October a Qatari LNG cargo loaded in August sailed through the Red Sea, with ship-tracking data suggesting it was headed to Poland (Bloomberg) — a route most vessels have avoided since 2023 — while UKMTO reported a skiff fired on an LNG tanker in the Gulf of Aden near Al Mukalla the same day; the vessel's security team returned fire and it continued its voyage. Bloomberg reported Nov 10, citing Kpler and Copernicus ship-tracking data, that loadings have since risen to a 10-day moving average of 13-15 cargoes so far in November — roughly half the pre-war pace, up from about 11 in October — with 11 laden tankers exiting the Strait of Hormuz in the 10 days through Nov 8. Poland's Orlen said Nov 11 it had terminated one of its long-term LNG contracts with QatarEnergy (running to 2034, worth about €570m this year) over the delivery disruption, the first such cancellation by a QatarEnergy customer; Orlen keeps a second supply contract with Qatar. Reuters reported on 25 November, citing Kpler ship-tracking, that Ras Laffan saw 36 LNG vessel berthings so far that month — the highest since the war began at the end of February, up from 35 in October and 21 in September — though exports remained around 40% of pre-war levels; 29 of November's berthings involved vessels not transmitting AIS signals, versus 27 in October. Wood Mackenzie data cited in the same report put Gulf war-risk insurance premiums at up to 5% of vessel value, versus about 0.25% before the war, adding an estimated $2.5m-$12.5m per voyage for a modern LNG tanker (reported). Kpler data cited by Insurance Journal (9 Dec) put Qatar's LNG shipments so far in December at about two-thirds of pre-war levels, a further pickup from November; Bloomberg's ship-tracking and satellite analysis in the same report counted about 50 vessels carrying LNG through the Strait of Hormuz.",
    "since": "2026-03-19",
-   "updated": "2026-12-09",
+   "updated": "2026-12-11",
    "confidence": "confirmed",
    "sources": [
+    {
+     "name": "Insurance Journal (Bloomberg) — Rising Attacks Outside Strait of Hormuz Pressure Gulf Oil and Gas",
+     "url": "https://insurancejournal.com/news/international/2026/12/09/895103.htm",
+     "date": "2026-12-09"
+    },
     {
      "name": "Bloomberg via gCaptain — Qatar LNG Cargo Makes Rare Red Sea Journey to Get Gas to Europe",
      "url": "https://gcaptain.com/qatar-lng-cargo-makes-rare-red-sea-journey-to-get-gas-to-europe/",
@@ -477,11 +482,21 @@
   },
   "fujairah": {
    "status": "disrupted",
-   "summary": "The UAE's main outlet outside Hormuz, fed by the Habshan-Fujairah pipeline (~1.5 mb/d), has been attacked repeatedly (14 and 16 Mar, 4 May). Kpler data showed exports rising to 1.62 mb/d in March from 1.17 mb/d in February as volumes were rerouted there. Fujairah also underpins the shuttle-tanker system that lets Gulf crude bypass the Strait of Hormuz, with VLCCs waiting offshore there while shuttle tankers make the riskier transit to load and transfer cargo. Tanker-tracking data compiled by Bloomberg showed at least 10 VLCCs and several Suezmax tankers approaching Fujairah had stopped or reversed course in the days before 13 Oct amid near-daily attacks around the strait, raising the risk of slower bypass flows at a time of an already acute global tanker shortage.",
+   "summary": "The UAE's main outlet outside Hormuz, fed by the Habshan-Fujairah pipeline (~1.5 mb/d), has been attacked repeatedly (14 and 16 Mar, 4 May) and remains the focus of a new wave of attacks that began 4 Dec: UKMTO reports and gCaptain counted six tankers struck off the UAE's eastern coast (Fujairah, Dibba, Khor Fakkan) between 4 and 7 Dec, including the Indian-flagged Desh Viraat (5 Dec) and a second US-sanctioned tanker; JMIC raised its Gulf of Oman threat level to SUBSTANTIAL on 7 Dec. Bloomberg tanker-tracking cited by Insurance Journal (9 Dec) showed vessels anchored off Fujairah fell by more than 40 between 3 and 6 Dec to about 120, with at least two tankers, the Takaoka and the Gassan, reversing course toward India; Control Risks said further attacks on the Fujairah and Sohar ship-to-ship anchorages are likely. Fujairah underpins the shuttle-tanker system that lets Gulf crude bypass the Strait of Hormuz, with VLCCs waiting offshore while shuttle tankers make the riskier transit to load and transfer cargo; Bloomberg data in October already showed at least 10 VLCCs and several Suezmax tankers approaching Fujairah stopping or reversing course amid near-daily attacks around the strait.",
    "since": "2026-03-14",
-   "updated": "2026-10-14",
+   "updated": "2026-12-11",
    "confidence": "reported",
    "sources": [
+    {
+     "name": "Insurance Journal (Bloomberg) — Rising Attacks Outside Strait of Hormuz Pressure Gulf Oil and Gas",
+     "url": "https://insurancejournal.com/news/international/2026/12/09/895103.htm",
+     "date": "2026-12-09"
+    },
+    {
+     "name": "gCaptain — Six Tankers Attacked in Four Days as U.S. Disables Blockade Runner and Loses F-16 Near Hormuz",
+     "url": "https://gcaptain.com/six-tankers-attacked-in-four-days-as-u-s-disables-blockade-runner-and-loses-f-16-near-hormuz/",
+     "date": "2026-12-07"
+    },
     {
      "name": "gCaptain (Bloomberg) — Supertankers Turn From Gulf Oil Transfer Hub Amid Iran's Attacks",
      "url": "https://gcaptain.com/supertankers-turn-from-gulf-oil-transfer-hub-amid-irans-attacks/",

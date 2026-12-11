@@ -1,8 +1,102 @@
 {
- "updated": "2026-12-10",
- "situation_headline": "Iran halted gas exports to Iraq without warning on Dec 8, risking Iraqi power cuts; the same day a Houthi strike hit Riyadh's Kingdom Tower, injuring 13, days after a confirmed Houthi hit on Saudi Arabia's Farasan Island power plant. Brent and WTI held near $90 and $82.",
- "situation_summary": "US-Israeli strikes on Iran on 28 February 2026 set off a regional war. Iran closed the Strait of Hormuz, and it has not reopened to normal traffic, cutting off most Gulf oil and LNG exports; the IEA calls it the largest supply disruption in oil-market history. Retaliatory strikes damaged Gulf energy assets: Qatar lost ~17% of its LNG capacity for 3-5 years at Ras Laffan, Israel hit South Pars, and Saudi (Ras Tanura, SAMREF, Abqaiq, Jazan), Emirati (Fujairah, Shah, Habshan) and Kuwaiti (Mina al-Ahmadi) facilities were hit. An 8 April ceasefire and a 17 June US-Iran MoU briefly revived traffic and pushed oil back to pre-war levels, but the truce collapsed on 7-8 July. Since then the US has blockaded Iranian ports (from 14 July), Iran runs a permit-and-toll regime, and tanker attacks continue. The second front is the Red Sea: the Houthis declared a ban on Saudi shipping from 20 July, struck tankers and the Jazan refinery, and seized Mocha on 10 September. Drones from Iraq hit Abqaiq (27 July) and shut the East-West bypass pipeline (10-11 September); it restarted at reduced rates around 22 September and by 28 September flows had recovered to roughly 3.5 mb/d, about half its 7 mb/d capacity. Saudi Arabia has also offset the outage by selling roughly 60 million barrels for ship-to-ship transfer at Sohar, Oman, pushing STS capacity there and at Fujairah to its limit and tightening the VLCC market. In the Black Sea, Ukrainian strikes on Russian ports and refineries (Baltic ports in March, Novorossiysk/CPC, Tuapse, Moscow) and Turkey briefly halted Novorossiysk-bound transit permits in early August before resuming them two days later. Policy responses include a record 400 mb IEA stock release (US 172 mb), the UAE's exit from OPEC (1 May) and US consideration of diesel export curbs. US LNG exports are at records as new trains start up (Golden Pass, Corpus Christi Stage 3), and Panama Canal and Trans Mountain flows to Asia have risen. As of 1 October Brent was around $99-100 (pre-crisis ~$72.5) and TTF ~€73/MWh (pre-crisis ~€32). Iran offered at the UN to reopen the strait within a week if the US lifted its naval blockade; Trump rejected the offer on 26 September. By late September, JPMorgan and Goldman Sachs estimated regional oil flows had recovered close to pre-war volumes even as tanker attacks and reporting gaps persist, while Trump and Iran continued trading claims over sanctions relief and the sequencing of any reopening.",
+ "updated": "2026-12-11",
+ "situation_headline": "Israel's Knesset ousted Netanyahu and swore in Gadi Eisenkot as PM on Dec 10, and the US House passed a fourth (non-binding) resolution to curb Trump's Iran war powers the same day; Brent and WTI tumbled roughly 5% in Dec 11 trading on hopes of de-escalation, before paring some losses, to the lowest since August.",
+ "situation_summary": "US-Israeli strikes on Iran on 28 February 2026 set off a regional war. Iran closed the Strait of Hormuz, and it has not reopened to normal traffic, cutting off most Gulf oil and LNG exports; the IEA calls it the largest supply disruption in oil-market history. Retaliatory strikes damaged Gulf energy assets: Qatar lost ~17% of its LNG capacity for 3-5 years at Ras Laffan, Israel hit South Pars, and Saudi (Ras Tanura, SAMREF, Abqaiq, Jazan), Emirati (Fujairah, Shah, Habshan) and Kuwaiti (Mina al-Ahmadi) facilities were hit. An 8 April ceasefire and a 17 June US-Iran MoU briefly revived traffic and pushed oil back to pre-war levels, but the truce collapsed on 7-8 July. Since then the US has blockaded Iranian ports (from 14 July), Iran runs a permit-and-toll regime, and tanker attacks continue and have intensified since October, now concentrated on the Gulf of Oman and anchorages off the UAE (Fujairah, Khor Fakkan) rather than the strait itself. The second front is the Red Sea: the Houthis declared a ban on Saudi shipping from 20 July, struck tankers and the Jazan refinery, seized Mocha on 10 September, and in December escalated to strikes on Riyadh towers and a Saudi power station on Farasan Island. Drones from Iraq hit Abqaiq (27 July) and shut the East-West bypass pipeline (10-11 September); it restarted at reduced rates and by early December flows were back to roughly 3.5 mb/d, about half its 7 mb/d capacity. In the Black Sea, Ukrainian strikes on Russian ports and refineries (Baltic ports in March, Novorossiysk/CPC, Tuapse, Moscow) continue intermittently. Policy responses include a record 400 mb IEA stock release (US 172 mb) and the UAE's exit from OPEC (1 May). US LNG exports are at records as new trains start up, and Panama Canal and Trans Mountain flows to Asia have risen. On 10 December Israel's Knesset voted 58-50 to replace Benjamin Netanyahu with former military chief Gadi Eisenkot as prime minister; Eisenkot has said he sees no imminent need to resume strikes on Iran, a shift from Netanyahu's stance, though he has not declared a ceasefire and other fronts remain active. The same day the US House passed, 213-208, a fourth (non-binding) resolution directing the president to withdraw forces from hostilities with Iran absent congressional authorization; it needs Senate passage, which failed in November, and the White House opposes it. Both developments, combined with a forecast 2027 supply surplus, pushed Brent toward $85-86/bbl and WTI toward $77-78/bbl by 11 December, down from roughly $99-100 on 1 October (pre-crisis ~$72.5); TTF fell to around €75/MWh (pre-crisis ~€32).",
  "events": [
+  {
+   "id": "2026-12-11-brent-wti-plunge-eisenkot-house-vote",
+   "date": "2026-12-11",
+   "title": "Brent, WTI tumble ~5% to lowest since August on Eisenkot's rise, House Iran vote",
+   "summary": "Brent fell about 4.6% to roughly $85.75/bbl and WTI about 4.8% to roughly $78/bbl in early 11 December trading (5:33am ET), the lowest levels since late August, before paring some losses later in the session. Analysts attributed the drop to Thursday's change of Israeli leadership and the US House's war-powers vote (both confirmed, see related events), plus a fading geopolitical risk premium amid a forecast 2027 supply surplus, a stronger dollar and a hawkish Federal Reserve outlook. Phillip Nova's Priyanka Sachdeva cautioned that \"markets are pricing in the possibility of peace, not peace itself,\" noting neither development guarantees normal flows through the Strait of Hormuz (confirmed, CNBC).",
+   "category": "market",
+   "severity": "high",
+   "coords": null,
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "CNBC — Oil falls after U.S. House vote to curb Iran war, Netanyahu ouster",
+     "url": "https://www.cnbc.com/2026/12/11/oil-wti-brent-hormuz-iran-israel.html",
+     "date": "2026-12-10"
+    },
+    {
+     "name": "CNBC — Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+     "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+     "date": "2026-12-10"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-11-eisenkot-ousts-netanyahu-pm",
+   "date": "2026-12-10",
+   "title": "Gadi Eisenkot ousts Netanyahu as Israel's PM in 58-50 Knesset vote",
+   "summary": "Israel's Knesset voted 58-50, with 11 abstentions, to confirm a new government led by Gadi Eisenkot, a former military chief, ending Benjamin Netanyahu's tenure as prime minister on 10 December; Eisenkot and his cabinet were sworn in immediately after. Eisenkot said \"the war fronts are still open\" and pledged to stop Iran from gaining nuclear weapons, but said he sees no imminent need to resume US-Israeli strikes on Iran — a shift from Netanyahu, who had lobbied for renewed attacks. He has not declared a ceasefire, and fighting continues on other fronts (confirmed, Al Jazeera, Haaretz, UPI).",
+   "category": "diplomatic",
+   "severity": "high",
+   "coords": null,
+   "assets": [],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "Al Jazeera — Gadi Eisenkot becomes Israel's new prime minister, replacing Netanyahu",
+     "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
+     "date": "2026-12-10"
+    },
+    {
+     "name": "CNBC — Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+     "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+     "date": "2026-12-10"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-11-house-fourth-iran-war-powers-vote",
+   "date": "2026-12-10",
+   "title": "US House passes fourth resolution to curb Trump's Iran war powers, 213-208",
+   "summary": "The US House of Representatives voted 213-208 on 10 December to direct the president to withdraw US forces from hostilities with Iran unless Congress explicitly authorizes continued operations — the fourth such House vote since the war began, sponsored by Rep. Thomas Massie with several Republicans joining Democrats. CNBC reported the measure is a concurrent resolution that \"is not binding and does not have the force of law\" on its own; it now goes to the Senate, which rejected an earlier version on 19 November, and the White House opposes it. The House's own defense-authorization bill imposes no binding limit, only a requirement that the Pentagon report the war's costs to Congress (confirmed, CNBC, India Shipping News).",
+   "category": "policy",
+   "severity": "medium",
+   "coords": null,
+   "assets": [],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "CNBC — Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+     "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+     "date": "2026-12-10"
+    },
+    {
+     "name": "India Shipping News — US House passes 4th Iran war powers resolution in 213-208 vote",
+     "url": "https://indiashippingnews.com/trade/us-house-passes-4th-iran-war-powers-resolution-in-213-208-vote/",
+     "date": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-11-iran-closes-schools-offices-energy-shortage",
+   "date": "2026-12-09",
+   "title": "Iran closes schools, government offices nationwide citing energy shortages",
+   "summary": "Iran closed government offices and moved schools and universities to online classes nationwide for one day on 9 December, citing ongoing energy shortages; essential services, banks, and military and police establishments stayed open. A deputy Tavanir (state utility) official said a day earlier that Iran needed to cut gas use by 10% because of lower output. The Critical Threats Project's 10 December Iran Update said closures affected at least 25 of Iran's 31 provinces, a scale broadly consistent with prior winters (confirmed, RFE/RL; Critical Threats/ISW).",
+   "category": "policy",
+   "severity": "medium",
+   "coords": null,
+   "assets": [],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "RFE/RL — Iran Closes Government Offices, Schools As It Grapples With Energy Shortages",
+     "url": "https://www.rferl.org/a/iran-government-closure-energy-shortages/33916368.html",
+     "date": "2026-12-09"
+    },
+    {
+     "name": "Critical Threats Project / ISW — Iran Update, December 10, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-10-2026-6b1b51ec97cf7",
+     "date": "2026-12-10"
+    }
+   ]
+  },
   {
    "id": "2026-12-10-brent-wti-steady-dec9",
    "date": "2026-12-09",

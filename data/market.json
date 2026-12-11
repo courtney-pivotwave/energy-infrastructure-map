@@ -1,34 +1,34 @@
 {
- "as_of": "2026-12-09",
+ "as_of": "2026-12-10",
  "benchmarks": [
   {
    "id": "brent",
    "label": "Brent",
    "unit": "$/bbl",
-   "value": 90.1,
-   "week_ago": 95.33,
+   "value": 90.18,
+   "week_ago": 92.94,
    "pre_crisis": 72.48,
    "peak": {
     "value": 126,
     "date": "2026-04-30",
     "note": "Futures intraday wartime high (Wikipedia chronology). Physical Dated Brent (EIA spot via FRED) peaked at $138.21 on 2026-04-07 and was $114.89 on 2026-09-22."
    },
-   "note": "Brent settled down 0.7% at $90.10/bbl on 9 Dec (Reuters via Investing.com), after rising almost 1% on 8 Dec to end a three-session losing streak. week_ago is the 2 Dec settle, $95.33 (Feb contract), per Nation Thailand (Reuters).",
+   "note": "Brent settled up 0.5% at $90.18/bbl on 10 Dec (Nation Thailand via Reuters), as tanker-attack risk outweighed a prospective supply surplus. week_ago is the 3 Dec settle, $92.94. In early 11 Dec trading Brent fell sharply — to roughly $85.75/bbl by 5:33am ET (-4.6%, CNBC) — on Israel's change of prime minister and a US House vote to curb Trump's Iran war powers (see events); this intraday move is not yet a settlement.",
    "source": {
-    "name": "Investing.com (Reuters) — Oil steadies as traders weigh tanker attacks against supply glut concerns",
-    "url": "https://www.investing.com/news/commodities-news/oil-steadies-as-traders-weigh-tanker-attacks-against-supply-glut-concerns-5075212",
-    "date": "2026-12-09"
+    "name": "Nation Thailand (Reuters) — Brent crude rises 0.5% on December 10 after tanker attacks",
+    "url": "https://www.nationthailand.com/news/world/40074501",
+    "date": "2026-12-10"
    },
    "extra_sources": [
     {
-     "name": "Nation Thailand (Reuters) — Brent rises 0.6% on 2 Dec after Iran reports tanker fires",
-     "url": "https://www.nationthailand.com/news/world/40074201",
-     "date": "2026-12-02"
+     "name": "CNBC — Oil falls after U.S. House vote to curb Iran war, Netanyahu ouster",
+     "url": "https://www.cnbc.com/2026/12/11/oil-wti-brent-hormuz-iran-israel.html",
+     "date": "2026-12-10"
     },
     {
-     "name": "Nation Thailand (Reuters) — Brent falls below US$90 a barrel on Dec 7 as surplus looms",
-     "url": "https://www.nationthailand.com/news/world/40074378",
-     "date": "2026-12-07"
+     "name": "The Star (Malaysia) / Xinhua — Crude futures settle lower (9 Dec session)",
+     "url": "https://www.thestar.com.my/news/world/2026/12/10/crude-futures-settle-lower",
+     "date": "2026-12-10"
     }
    ]
   },
@@ -36,25 +36,25 @@
    "id": "wti",
    "label": "WTI",
    "unit": "$/bbl",
-   "value": 82.35,
-   "week_ago": 86.99,
+   "value": 81.91,
+   "week_ago": 84.36,
    "pre_crisis": 67.02,
    "peak": {
     "value": 114.58,
     "date": "2026-04-07",
     "note": "EIA Cushing spot high via FRED."
    },
-   "note": "WTI settled up 0.1% at $82.35/bbl on 9 Dec (Reuters via Investing.com), after rising almost 1% on 8 Dec. week_ago is the 2 Dec settle, $86.99, per Nation Thailand (Reuters).",
+   "note": "WTI settled down 0.12% at $81.91/bbl on 10 Dec (Nation Thailand via Reuters), a second straight decline. week_ago is the 3 Dec settle, $84.36. In early 11 Dec trading WTI fell to roughly $78/bbl by 5:33am ET (-4.8%, CNBC) on the same Israeli leadership change and US House vote; this intraday move is not yet a settlement.",
    "source": {
-    "name": "Investing.com (Reuters) — Oil steadies as traders weigh tanker attacks against supply glut concerns",
-    "url": "https://www.investing.com/news/commodities-news/oil-steadies-as-traders-weigh-tanker-attacks-against-supply-glut-concerns-5075212",
-    "date": "2026-12-09"
+    "name": "Nation Thailand (Reuters) — Brent crude rises 0.5% on December 10 after tanker attacks",
+    "url": "https://www.nationthailand.com/news/world/40074501",
+    "date": "2026-12-10"
    },
    "extra_sources": [
     {
-     "name": "Nation Thailand (Reuters) — Brent rises 0.6% on 2 Dec after Iran reports tanker fires",
-     "url": "https://www.nationthailand.com/news/world/40074201",
-     "date": "2026-12-02"
+     "name": "CNBC — Oil falls after U.S. House vote to curb Iran war, Netanyahu ouster",
+     "url": "https://www.cnbc.com/2026/12/11/oil-wti-brent-hormuz-iran-israel.html",
+     "date": "2026-12-10"
     }
    ]
   },
@@ -62,7 +62,7 @@
    "id": "ttf",
    "label": "TTF gas",
    "unit": "€/MWh",
-   "value": 76.0,
+   "value": 75.2,
    "week_ago": 87.06,
    "pre_crisis": 32.0,
    "peak": {
@@ -70,11 +70,11 @@
     "date": "2026-10-30",
     "note": "New 2026 high, the first close above €100/MWh, surpassing the prior 97.93 set 28 Oct (Trading Economics)."
    },
-   "note": "Fell to about €76/MWh on 9 Dec (Trading Economics), reversing part of an LNG-tanker-attack-driven jump to €78 on 8 Dec; still below the €102.89 2026 high set 30 Oct. week_ago kept at the 4 Dec read pending a dated 2 Dec print.",
+   "note": "At about €75.20/MWh on 11 Dec (Trading Economics), down 3.8% on the day and continuing to retreat from the €78 LNG-tanker-attack-driven jump of 8 Dec; still below the €102.89 2026 high set 30 Oct. week_ago is the 4 Dec read, €87.06.",
    "source": {
     "name": "Trading Economics — EU Natural Gas (TTF)",
     "url": "https://tradingeconomics.com/commodity/eu-natural-gas",
-    "date": "2026-12-09"
+    "date": "2026-12-11"
    },
    "extra_sources": [
     {
@@ -98,21 +98,26 @@
    "id": "jkm",
    "label": "JKM LNG",
    "unit": "$/MMBtu",
-   "value": 26.54,
-   "week_ago": 28.07,
+   "value": 26.62,
+   "week_ago": 24.2,
    "pre_crisis": 10.75,
    "peak": {
     "value": 32.84,
     "date": "2026-10-30",
     "note": "New 2026 high, surpassing the prior 32.20 set 26 Oct (Trading Economics)."
    },
-   "note": "At $26.54/MMBtu on 9 Dec (Trading Economics), down 0.8% on the day and little changed from late November/early December levels.",
+   "note": "At $26.62/MMBtu on 10 Dec (Trading Economics), up 0.3% on the day. week_ago is the low-$24s read for 4 Dec (Global LNG Hub weekly update).",
    "source": {
     "name": "Trading Economics — LNG Japan/Korea (JKM)",
     "url": "https://tradingeconomics.com/commodity/liquefied-natural-gas-japan-korea",
-    "date": "2026-12-09"
+    "date": "2026-12-10"
    },
    "extra_sources": [
+    {
+     "name": "Global LNG Hub — Natural gas prices weekly update (7 December 2026)",
+     "url": "https://globallnghub.com/natural-gas-prices-weekly-update-jkm-ttf-and-henry-hub-7-december-2026/",
+     "date": "2026-12-07"
+    },
     {
      "name": "Global LNG Hub — Natural gas prices weekly update (24 September 2026)",
      "url": "https://globallnghub.com/natural-gas-prices-weekly-update-jkm-ttf-and-henry-hub-24-september-2026/",
@@ -129,14 +134,14 @@
    "id": "henry-hub",
    "label": "Henry Hub",
    "unit": "$/MMBtu",
-   "value": 3.65,
-   "week_ago": 3.18,
+   "value": 4.04,
+   "week_ago": 3.6,
    "pre_crisis": 2.99,
-   "note": "About $3.65/MMBtu on 9 Dec (Trading Economics), after touching $3.70 on 8 Dec; still largely insulated from the Hormuz and Red Sea turmoil.",
+   "note": "At $4.04/MMBtu on 11 Dec (Trading Economics), up 1.6% on the day and up from about $3.60 a week earlier (4 Dec, Global LNG Hub); still largely insulated from the Hormuz and Red Sea turmoil, which doesn't affect US domestic gas supply.",
    "source": {
     "name": "Trading Economics — US Natural Gas (Henry Hub futures)",
     "url": "https://tradingeconomics.com/commodity/natural-gas",
-    "date": "2026-12-09"
+    "date": "2026-12-11"
    },
    "extra_sources": [
     {
@@ -152,11 +157,26 @@
    ]
   }
  ],
- "note": "Brent and WTI steadied near $90.10 and $82.35 on 9 Dec, as a prospective 2027 supply surplus continued to offset Gulf tanker-attack risk after both benchmarks rose almost 1% on 8 Dec. Iran halted gas exports to Iraq without warning on 8 Dec; the same day a Houthi projectile hit Riyadh's Kingdom Tower and the Houthis claimed (unverified) further strikes on Jeddah port and Saudi power plants, following a confirmed 6 Dec Houthi hit on Saudi Arabia's Farasan Island power station. Attack tempo on Hormuz's southern shipping lane stays elevated (Reuters/ISW: 21 attacks since 11 Oct vs. 16 in the war's first seven-plus months).",
+ "note": "Brent and WTI settled up modestly on 10 Dec ($90.18, $81.91) as tanker-attack risk outweighed a prospective 2027 supply surplus, but both tumbled roughly 5% in early 11 Dec trading — to the lowest since late August — after Israel's Knesset ousted Benjamin Netanyahu for Gadi Eisenkot, seen as less likely to push renewed strikes on Iran, and the US House passed a fourth, non-binding resolution to curb Trump's war powers on Iran. Analysts cautioned the moves price in a chance of de-escalation, not an actual ceasefire. Separately, Iran closed schools and offices nationwide on 9 Dec citing energy shortages, and attack tempo in the Gulf of Oman and off the UAE coast stays elevated (Reuters/ISW: 21 attacks since 11 Oct vs. 16 in the war's first seven-plus months).",
  "note_sources": [
   {
-   "name": "Investing.com (Reuters) — Oil steadies as traders weigh tanker attacks against supply glut concerns",
-   "url": "https://www.investing.com/news/commodities-news/oil-steadies-as-traders-weigh-tanker-attacks-against-supply-glut-concerns-5075212",
+   "name": "CNBC — Oil falls after U.S. House vote to curb Iran war, Netanyahu ouster",
+   "url": "https://www.cnbc.com/2026/12/11/oil-wti-brent-hormuz-iran-israel.html",
+   "date": "2026-12-10"
+  },
+  {
+   "name": "CNBC — Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+   "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+   "date": "2026-12-10"
+  },
+  {
+   "name": "Al Jazeera — Gadi Eisenkot becomes Israel's new prime minister, replacing Netanyahu",
+   "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
+   "date": "2026-12-10"
+  },
+  {
+   "name": "RFE/RL — Iran Closes Government Offices, Schools As It Grapples With Energy Shortages",
+   "url": "https://www.rferl.org/a/iran-government-closure-energy-shortages/33916368.html",
    "date": "2026-12-09"
   },
   {
@@ -165,14 +185,9 @@
    "date": "2026-12-09"
   },
   {
-   "name": "Kuwait Times (KUNA) — Houthi attack hits power station on Saudi Arabia's Farasan Island, no injuries",
-   "url": "https://kuwaittimes.com/article/55111/world/houthi-attack-hits-power-station-on-saudi-arabias-farasan-island-no-injuries/amp",
-   "date": "2026-12-07"
-  },
-  {
-   "name": "Nation Thailand (Reuters) — Brent rises 0.6% on 2 Dec after Iran reports tanker fires",
-   "url": "https://www.nationthailand.com/news/world/40074201",
-   "date": "2026-12-02"
+   "name": "Nation Thailand (Reuters) — Brent crude rises 0.5% on December 10 after tanker attacks",
+   "url": "https://www.nationthailand.com/news/world/40074501",
+   "date": "2026-12-10"
   }
  ]
 }

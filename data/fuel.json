@@ -2,13 +2,13 @@
  "as_of": "2026-12-07",
  "pre_crisis_date": "2026-02-23",
  "fx": {
-  "date": "2026-12-09",
-  "usd_per_eur": 1.088,
-  "usd_per_gbp": 1.3047127952991966,
+  "date": "2026-12-10",
+  "usd_per_eur": 1.0855,
+  "usd_per_gbp": 1.3012779016519216,
   "source": {
    "name": "ECB euro reference rates",
    "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
-   "date": "2026-12-09"
+   "date": "2026-12-10"
   }
  },
  "note": "Retail pump prices including taxes. US$/litre conversions use ECB reference rates. Taxes differ widely between countries, so much of the gap between them comes from policy rather than crude costs.",
@@ -4595,8 +4595,8 @@
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.908,
-    "diesel": 2.119
+    "petrol": 1.904,
+    "diesel": 2.115
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
@@ -5169,8 +5169,8 @@
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.794,
-    "diesel": 2.166
+    "petrol": 1.79,
+    "diesel": 2.161
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
@@ -5743,8 +5743,8 @@
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.849,
-    "diesel": 2.308
+    "petrol": 1.844,
+    "diesel": 2.302
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
@@ -6317,8 +6317,8 @@
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.553,
-    "diesel": 1.913
+    "petrol": 1.549,
+    "diesel": 1.908
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
@@ -6891,8 +6891,8 @@
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.711,
-    "diesel": 2.001
+    "petrol": 1.707,
+    "diesel": 1.996
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
@@ -7465,8 +7465,8 @@
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.636,
-    "diesel": 2.078
+    "petrol": 1.633,
+    "diesel": 2.073
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
@@ -8039,8 +8039,8 @@
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.678,
-    "diesel": 1.864
+    "petrol": 1.674,
+    "diesel": 1.859
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
@@ -8613,8 +8613,8 @@
     ]
    },
    "usd_per_litre": {
-    "petrol": 2.238,
-    "diesel": 2.14
+    "petrol": 2.233,
+    "diesel": 2.135
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
@@ -9187,8 +9187,8 @@
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.83,
-    "diesel": 2.127
+    "petrol": 1.826,
+    "diesel": 2.122
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
@@ -9761,8 +9761,8 @@
     ]
    },
    "usd_per_litre": {
-    "petrol": 2.242,
-    "diesel": 2.69
+    "petrol": 2.237,
+    "diesel": 2.683
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
@@ -10335,8 +10335,8 @@
     ]
    },
    "usd_per_litre": {
-    "petrol": 2.132,
-    "diesel": 2.187
+    "petrol": 2.128,
+    "diesel": 2.182
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
@@ -10909,8 +10909,8 @@
     ]
    },
    "usd_per_litre": {
-    "petrol": 2.103,
-    "diesel": 2.286
+    "petrol": 2.098,
+    "diesel": 2.281
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
@@ -11483,8 +11483,8 @@
     ]
    },
    "usd_per_litre": {
-    "petrol": 2.047,
-    "diesel": 2.077
+    "petrol": 2.042,
+    "diesel": 2.072
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
@@ -12057,8 +12057,8 @@
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.705,
-    "diesel": 2.01
+    "petrol": 1.701,
+    "diesel": 2.005
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
@@ -12631,8 +12631,8 @@
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.928,
-    "diesel": 2.134
+    "petrol": 1.924,
+    "diesel": 2.129
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
@@ -13205,8 +13205,8 @@
     ]
    },
    "usd_per_litre": {
-    "petrol": 2.062,
-    "diesel": 2.362
+    "petrol": 2.057,
+    "diesel": 2.357
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
@@ -13779,8 +13779,8 @@
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.833,
-    "diesel": 2.063
+    "petrol": 1.829,
+    "diesel": 2.058
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
@@ -14353,8 +14353,8 @@
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.796,
-    "diesel": 2.283
+    "petrol": 1.792,
+    "diesel": 2.277
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
@@ -14927,8 +14927,8 @@
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.745,
-    "diesel": 1.992
+    "petrol": 1.741,
+    "diesel": 1.988
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
@@ -15501,8 +15501,8 @@
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.458,
-    "diesel": 1.316
+    "petrol": 1.455,
+    "diesel": 1.313
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
@@ -16075,8 +16075,8 @@
     ]
    },
    "usd_per_litre": {
-    "petrol": 2.326,
-    "diesel": 2.339
+    "petrol": 2.321,
+    "diesel": 2.334
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
@@ -16649,8 +16649,8 @@
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.445,
-    "diesel": 1.734
+    "petrol": 1.442,
+    "diesel": 1.73
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
@@ -17223,8 +17223,8 @@
     ]
    },
    "usd_per_litre": {
-    "petrol": 2.005,
-    "diesel": 2.154
+    "petrol": 2.001,
+    "diesel": 2.149
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
@@ -17797,8 +17797,8 @@
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.819,
-    "diesel": 2.08
+    "petrol": 1.815,
+    "diesel": 2.075
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
@@ -18371,8 +18371,8 @@
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.668,
-    "diesel": 1.961
+    "petrol": 1.664,
+    "diesel": 1.956
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
@@ -18945,8 +18945,8 @@
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.533,
-    "diesel": 1.859
+    "petrol": 1.529,
+    "diesel": 1.855
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
@@ -19519,8 +19519,8 @@
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.592,
-    "diesel": 1.844
+    "petrol": 1.588,
+    "diesel": 1.84
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
@@ -20093,8 +20093,8 @@
     ]
    },
    "usd_per_litre": {
-    "petrol": 1.767,
-    "diesel": 2.223
+    "petrol": 1.763,
+    "diesel": 2.218
    },
    "source": {
     "name": "European Commission Weekly Oil Bulletin (prices with taxes)",
@@ -20667,8 +20667,8 @@
     ]
    },
    "usd_per_litre": {
-    "petrol": 2.004,
-    "diesel": 2.445
+    "petrol": 1.999,
+    "diesel": 2.439
    },
    "source": {
     "name": "UK DESNZ weekly road fuel prices",

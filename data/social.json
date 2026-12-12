@@ -2905,6 +2905,36 @@
     "Tankers"
    ],
    "reply_to": null
+  },
+  {
+   "id": "2026-12-12-digest",
+   "created": "2026-12-12",
+   "type": "digest",
+   "text": "Brent and WTI settled Friday at $84.77 and $77.20, their lowest since August, extending the slide since Israel's leadership change and the US House's Iran vote. ISW/CTP reported no new strikes on energy infrastructure Dec 10-11.",
+   "url": "https://strategicenergymap.org/",
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Brent",
+    "EnergySecurity"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-12-explainer-jazan-refinery",
+   "created": "2026-12-12",
+   "type": "explainer",
+   "text": "Saudi Aramco's Jazan refinery, 400,000 b/d on Saudi Arabia's Red Sea coast, has been shut since Houthi strikes in July and a Nov 26 strike that killed a worker; Aramco has not reported a restart.",
+   "url": "https://strategicenergymap.org/facilities/jazan-refinery/",
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "SaudiArabia",
+    "Refining"
+   ],
+   "reply_to": null
   }
  ]
 }

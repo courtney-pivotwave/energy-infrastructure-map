@@ -1,23 +1,23 @@
 {
- "as_of": "2026-12-10",
+ "as_of": "2026-12-11",
  "benchmarks": [
   {
    "id": "brent",
    "label": "Brent",
    "unit": "$/bbl",
-   "value": 90.18,
-   "week_ago": 92.94,
+   "value": 84.77,
+   "week_ago": 91.63,
    "pre_crisis": 72.48,
    "peak": {
     "value": 126,
     "date": "2026-04-30",
     "note": "Futures intraday wartime high (Wikipedia chronology). Physical Dated Brent (EIA spot via FRED) peaked at $138.21 on 2026-04-07 and was $114.89 on 2026-09-22."
    },
-   "note": "Brent settled up 0.5% at $90.18/bbl on 10 Dec (Nation Thailand via Reuters), as tanker-attack risk outweighed a prospective supply surplus. week_ago is the 3 Dec settle, $92.94. In early 11 Dec trading Brent fell sharply — to roughly $85.75/bbl by 5:33am ET (-4.6%, CNBC) — on Israel's change of prime minister and a US House vote to curb Trump's Iran war powers (see events); this intraday move is not yet a settlement.",
+   "note": "Brent settled at $84.77/bbl on 11 Dec (Investing.com historical settlement data; FinScans/Reuters put the day's move at about -6%), its lowest close since late August, as the market priced in a chance of de-escalation after Israel's change of prime minister and the US House's Iran war-powers vote (see events), against a forecast 2027 supply surplus. week_ago is the 4 Dec settle, $91.63.",
    "source": {
-    "name": "Nation Thailand (Reuters) — Brent crude rises 0.5% on December 10 after tanker attacks",
-    "url": "https://www.nationthailand.com/news/world/40074501",
-    "date": "2026-12-10"
+    "name": "Investing.com — Brent Oil Futures historical data",
+    "url": "https://www.investing.com/commodities/brent-oil-historical-data",
+    "date": "2026-12-11"
    },
    "extra_sources": [
     {
@@ -26,9 +26,9 @@
      "date": "2026-12-10"
     },
     {
-     "name": "The Star (Malaysia) / Xinhua — Crude futures settle lower (9 Dec session)",
-     "url": "https://www.thestar.com.my/news/world/2026/12/10/crude-futures-settle-lower",
-     "date": "2026-12-10"
+     "name": "FinScans — WTI and Brent crude prices crash over 5% amid Middle East supply recovery bets",
+     "url": "https://finscans.com/news/2026/12/11/wti-and-brent-crude-prices-crash-over-5-amid-middle-east",
+     "date": "2026-12-11"
     }
    ]
   },
@@ -36,25 +36,25 @@
    "id": "wti",
    "label": "WTI",
    "unit": "$/bbl",
-   "value": 81.91,
-   "week_ago": 84.36,
+   "value": 77.2,
+   "week_ago": 83.15,
    "pre_crisis": 67.02,
    "peak": {
     "value": 114.58,
     "date": "2026-04-07",
     "note": "EIA Cushing spot high via FRED."
    },
-   "note": "WTI settled down 0.12% at $81.91/bbl on 10 Dec (Nation Thailand via Reuters), a second straight decline. week_ago is the 3 Dec settle, $84.36. In early 11 Dec trading WTI fell to roughly $78/bbl by 5:33am ET (-4.8%, CNBC) on the same Israeli leadership change and US House vote; this intraday move is not yet a settlement.",
+   "note": "WTI settled at $77.20/bbl on 11 Dec (Investing.com historical settlement data), its lowest close since late August, on the same Israeli leadership change and US House vote as Brent. week_ago is the 4 Dec settle, $83.15.",
    "source": {
-    "name": "Nation Thailand (Reuters) — Brent crude rises 0.5% on December 10 after tanker attacks",
-    "url": "https://www.nationthailand.com/news/world/40074501",
-    "date": "2026-12-10"
+    "name": "Investing.com — Crude Oil WTI Futures historical data",
+    "url": "https://www.investing.com/commodities/crude-oil-historical-data",
+    "date": "2026-12-11"
    },
    "extra_sources": [
     {
-     "name": "CNBC — Oil falls after U.S. House vote to curb Iran war, Netanyahu ouster",
-     "url": "https://www.cnbc.com/2026/12/11/oil-wti-brent-hormuz-iran-israel.html",
-     "date": "2026-12-10"
+     "name": "FinScans — WTI and Brent crude prices crash over 5% amid Middle East supply recovery bets",
+     "url": "https://finscans.com/news/2026/12/11/wti-and-brent-crude-prices-crash-over-5-amid-middle-east",
+     "date": "2026-12-11"
     }
    ]
   },
@@ -157,7 +157,7 @@
    ]
   }
  ],
- "note": "Brent and WTI settled up modestly on 10 Dec ($90.18, $81.91) as tanker-attack risk outweighed a prospective 2027 supply surplus, but both tumbled roughly 5% in early 11 Dec trading — to the lowest since late August — after Israel's Knesset ousted Benjamin Netanyahu for Gadi Eisenkot, seen as less likely to push renewed strikes on Iran, and the US House passed a fourth, non-binding resolution to curb Trump's war powers on Iran. Analysts cautioned the moves price in a chance of de-escalation, not an actual ceasefire. Separately, Iran closed schools and offices nationwide on 9 Dec citing energy shortages, and attack tempo in the Gulf of Oman and off the UAE coast stays elevated (Reuters/ISW: 21 attacks since 11 Oct vs. 16 in the war's first seven-plus months).",
+ "note": "Brent and WTI extended their slide into Friday's close, settling at $84.77 and $77.20 — down about 6% on the day and their lowest since late August — as the market continued to price in a chance of de-escalation after Thursday's change of Israeli leadership and the US House's war-powers vote, against a forecast 2027 supply surplus. No new strikes on energy infrastructure were reported Dec 10–11 (ISW/CTP).",
  "note_sources": [
   {
    "name": "CNBC — Oil falls after U.S. House vote to curb Iran war, Netanyahu ouster",

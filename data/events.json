@@ -1,8 +1,46 @@
 {
- "updated": "2026-12-11",
- "situation_headline": "Israel's Knesset ousted Netanyahu and swore in Gadi Eisenkot as PM on Dec 10, and the US House passed a fourth (non-binding) resolution to curb Trump's Iran war powers the same day; Brent and WTI tumbled roughly 5% in Dec 11 trading on hopes of de-escalation, before paring some losses, to the lowest since August.",
+ "updated": "2026-12-12",
+ "situation_headline": "Brent and WTI settled Dec 11 at $84.77 and $77.20, the lowest since August, extending the slide since Eisenkot's rise and the US House's Iran vote; ISW/CTP reported no new energy-infrastructure strikes Dec 10–11. Iran reaffirmed a 24-month Hormuz ban on Israel-linked port callers; Houthis threatened Jeddah port.",
  "situation_summary": "US-Israeli strikes on Iran on 28 February 2026 set off a regional war. Iran closed the Strait of Hormuz, and it has not reopened to normal traffic, cutting off most Gulf oil and LNG exports; the IEA calls it the largest supply disruption in oil-market history. Retaliatory strikes damaged Gulf energy assets: Qatar lost ~17% of its LNG capacity for 3-5 years at Ras Laffan, Israel hit South Pars, and Saudi (Ras Tanura, SAMREF, Abqaiq, Jazan), Emirati (Fujairah, Shah, Habshan) and Kuwaiti (Mina al-Ahmadi) facilities were hit. An 8 April ceasefire and a 17 June US-Iran MoU briefly revived traffic and pushed oil back to pre-war levels, but the truce collapsed on 7-8 July. Since then the US has blockaded Iranian ports (from 14 July), Iran runs a permit-and-toll regime, and tanker attacks continue and have intensified since October, now concentrated on the Gulf of Oman and anchorages off the UAE (Fujairah, Khor Fakkan) rather than the strait itself. The second front is the Red Sea: the Houthis declared a ban on Saudi shipping from 20 July, struck tankers and the Jazan refinery, seized Mocha on 10 September, and in December escalated to strikes on Riyadh towers and a Saudi power station on Farasan Island. Drones from Iraq hit Abqaiq (27 July) and shut the East-West bypass pipeline (10-11 September); it restarted at reduced rates and by early December flows were back to roughly 3.5 mb/d, about half its 7 mb/d capacity. In the Black Sea, Ukrainian strikes on Russian ports and refineries (Baltic ports in March, Novorossiysk/CPC, Tuapse, Moscow) continue intermittently. Policy responses include a record 400 mb IEA stock release (US 172 mb) and the UAE's exit from OPEC (1 May). US LNG exports are at records as new trains start up, and Panama Canal and Trans Mountain flows to Asia have risen. On 10 December Israel's Knesset voted 58-50 to replace Benjamin Netanyahu with former military chief Gadi Eisenkot as prime minister; Eisenkot has said he sees no imminent need to resume strikes on Iran, a shift from Netanyahu's stance, though he has not declared a ceasefire and other fronts remain active. The same day the US House passed, 213-208, a fourth (non-binding) resolution directing the president to withdraw forces from hostilities with Iran absent congressional authorization; it needs Senate passage, which failed in November, and the White House opposes it. Both developments, combined with a forecast 2027 supply surplus, pushed Brent toward $85-86/bbl and WTI toward $77-78/bbl by 11 December, down from roughly $99-100 on 1 October (pre-crisis ~$72.5); TTF fell to around €75/MWh (pre-crisis ~€32).",
  "events": [
+  {
+   "id": "2026-12-12-houthis-threaten-jeddah-riyadh-tower",
+   "date": "2026-12-11",
+   "title": "Houthis threaten Jeddah port, Riyadh financial-district tower after Saudi strikes on Hudaydah",
+   "summary": "Houthi military spokesperson Yahya Sarea issued evacuation orders for a tower in Riyadh's King Abdullah Financial District and for Jeddah Port, citing Saudi-led coalition strikes on Hudaydah Port (Houthi claim, unverified). No strike has been reported to have followed. The Joint Maritime Information Center was separately rating the Gulf of Oman threat SUBSTANTIAL and the Strait of Hormuz SEVERE as of Dec 7.",
+   "category": "military",
+   "severity": "medium",
+   "coords": null,
+   "assets": [],
+   "confidence": "unverified",
+   "sources": [
+    {
+     "name": "Critical Threats (ISW) — Iran Update, December 11, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-11-2026",
+     "date": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-12-iran-reaffirms-hormuz-ban-israeli-port-callers",
+   "date": "2026-12-10",
+   "title": "Iran reaffirms 24-month Hormuz ban on vessels that called at Israeli ports from 2027",
+   "summary": "Iran's Persian Gulf Strait Authority announced that vessels calling at Israeli ports on or after Jan 1, 2027 will be barred from transiting the Strait of Hormuz for 24 months. ISW/CTP assessed the move reaffirms an existing ban on vessels linked to Israel by origin, destination, ownership or charter, rather than expanding restrictions on commercial traffic generally, and is intended to reinforce Iran's claimed control of the strait.",
+   "category": "policy",
+   "severity": "low",
+   "coords": null,
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "Critical Threats (ISW) — Iran Update, December 11, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-11-2026",
+     "date": "2026-12-11"
+    }
+   ]
+  },
   {
    "id": "2026-12-11-brent-wti-plunge-eisenkot-house-vote",
    "date": "2026-12-11",

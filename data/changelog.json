@@ -1,6 +1,17 @@
 {
  "entries": [
   {
+   "date": "2026-12-12",
+   "kind": "data",
+   "headline": "Oil settles at a 4-month low; Iran reaffirms Hormuz ban on Israel-linked ships; Houthis threaten Jeddah, Riyadh",
+   "changes": [
+    "Brent and WTI settled Friday (Dec 11) at $84.77 and $77.20, their lowest close since late August, extending the slide since Israel's leadership change and the US House's Iran vote.",
+    "ISW/CTP reported no new strikes on energy infrastructure for Dec 10–11.",
+    "Iran's Persian Gulf Strait Authority reaffirmed a 24-month Hormuz ban on vessels that call at Israeli ports from Jan 1, 2027 — which ISW/CTP assessed does not expand existing restrictions on commercial traffic.",
+    "The Houthis threatened a Riyadh financial-district tower and Jeddah Port after Saudi-led coalition strikes on Hudaydah Port; no strike has followed."
+   ]
+  },
+  {
    "date": "2026-12-11",
    "kind": "data",
    "headline": "Netanyahu ousted as Israel's PM; US House votes again to curb Iran war powers; oil plunges",

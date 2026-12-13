@@ -1,8 +1,54 @@
 {
- "updated": "2026-12-12",
- "situation_headline": "Brent and WTI settled Dec 11 at $84.77 and $77.20, the lowest since August, extending the slide since Eisenkot's rise and the US House's Iran vote; ISW/CTP reported no new energy-infrastructure strikes Dec 10–11. Iran reaffirmed a 24-month Hormuz ban on Israel-linked port callers; Houthis threatened Jeddah port.",
+ "updated": "2026-12-13",
+ "situation_headline": "No new strikes on energy infrastructure reported Dec 11-12 (ISW/CTP). US officials pressed shipowners to send more tankers through Hormuz without new military backing, and Goldman Sachs forecasts Gulf exports climbing further in December; Brent held near $84.77/bbl, its lowest close since August.",
  "situation_summary": "US-Israeli strikes on Iran on 28 February 2026 set off a regional war. Iran closed the Strait of Hormuz, and it has not reopened to normal traffic, cutting off most Gulf oil and LNG exports; the IEA calls it the largest supply disruption in oil-market history. Retaliatory strikes damaged Gulf energy assets: Qatar lost ~17% of its LNG capacity for 3-5 years at Ras Laffan, Israel hit South Pars, and Saudi (Ras Tanura, SAMREF, Abqaiq, Jazan), Emirati (Fujairah, Shah, Habshan) and Kuwaiti (Mina al-Ahmadi) facilities were hit. An 8 April ceasefire and a 17 June US-Iran MoU briefly revived traffic and pushed oil back to pre-war levels, but the truce collapsed on 7-8 July. Since then the US has blockaded Iranian ports (from 14 July), Iran runs a permit-and-toll regime, and tanker attacks continue and have intensified since October, now concentrated on the Gulf of Oman and anchorages off the UAE (Fujairah, Khor Fakkan) rather than the strait itself. The second front is the Red Sea: the Houthis declared a ban on Saudi shipping from 20 July, struck tankers and the Jazan refinery, seized Mocha on 10 September, and in December escalated to strikes on Riyadh towers and a Saudi power station on Farasan Island. Drones from Iraq hit Abqaiq (27 July) and shut the East-West bypass pipeline (10-11 September); it restarted at reduced rates and by early December flows were back to roughly 3.5 mb/d, about half its 7 mb/d capacity. In the Black Sea, Ukrainian strikes on Russian ports and refineries (Baltic ports in March, Novorossiysk/CPC, Tuapse, Moscow) continue intermittently. Policy responses include a record 400 mb IEA stock release (US 172 mb) and the UAE's exit from OPEC (1 May). US LNG exports are at records as new trains start up, and Panama Canal and Trans Mountain flows to Asia have risen. On 10 December Israel's Knesset voted 58-50 to replace Benjamin Netanyahu with former military chief Gadi Eisenkot as prime minister; Eisenkot has said he sees no imminent need to resume strikes on Iran, a shift from Netanyahu's stance, though he has not declared a ceasefire and other fronts remain active. The same day the US House passed, 213-208, a fourth (non-binding) resolution directing the president to withdraw forces from hostilities with Iran absent congressional authorization; it needs Senate passage, which failed in November, and the White House opposes it. Both developments, combined with a forecast 2027 supply surplus, pushed Brent toward $85-86/bbl and WTI toward $77-78/bbl by 11 December, down from roughly $99-100 on 1 October (pre-crisis ~$72.5); TTF fell to around €75/MWh (pre-crisis ~€32).",
  "events": [
+  {
+   "id": "2026-12-13-us-presses-more-hormuz-transits",
+   "date": "2026-12-10",
+   "title": "US presses shipowners for more Hormuz tankers, offers no new military support",
+   "summary": "US Central Command and Treasury officials held a two-day forum in London this week, drawing more than 100 US and international industry and government representatives, to press shipping companies and oil traders to route more tankers through the Strait of Hormuz; four sources told Reuters the US offered no additional military support despite continued attacks on shipping. CENTCOM said about 4,500 commercial vessels carrying more than 2 billion barrels of crude have transited the strait under US military protection in recent months. Energy Secretary Chris Wright said separately on Dec 11 that countering Iran's attacks \"takes more ships\" and that fuel prices had room to fall further.",
+   "category": "policy",
+   "severity": "medium",
+   "coords": null,
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "Reuters via gCaptain — U.S. Presses for More Hormuz Transits But Offers No Additional Military Support, Sources Say",
+     "url": "https://gcaptain.com/u-s-presses-for-more-hormuz-transits-but-offers-no-additional-military-support-sources-say/",
+     "date": "2026-12-10"
+    },
+    {
+     "name": "Transport Topics (Bloomberg) — U.S. asked shipowners to send more tankers through Hormuz",
+     "url": "https://www.ttnews.com/articles/us-shipowners-more-tankers",
+     "date": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-13-goldman-gulf-exports-december",
+   "date": "2026-12-11",
+   "title": "Goldman Sachs: Gulf oil, LNG and product exports set to rise further in December",
+   "summary": "A Goldman Sachs note from analysts Mary Quiroga and Samantha Dart, reported by Bloomberg, forecasts Persian Gulf crude exports reaching 98% of the 2025 average in December, up from 93% in November; refined-product exports rising to 62% of the 2025 average from 54%; and LNG to 57% from 47%. Goldman said shipowners have adapted to near-daily attacks near Fujairah, but warned that \"further escalation, particularly strikes on export facilities, might reduce exports.\"",
+   "category": "market",
+   "severity": "low",
+   "coords": null,
+   "assets": [
+    "strait-of-hormuz",
+    "ras-laffan-lng"
+   ],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "gCaptain (Bloomberg) — Gulf Oil Exports to Rise Despite Tanker Attacks, Goldman Says",
+     "url": "https://gcaptain.com/gulf-oil-exports-to-rise-despite-tanker-attacks-goldman-says/",
+     "date": "2026-12-11"
+    }
+   ]
+  },
   {
    "id": "2026-12-12-houthis-threaten-jeddah-riyadh-tower",
    "date": "2026-12-11",

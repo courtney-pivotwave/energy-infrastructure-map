@@ -2935,6 +2935,36 @@
     "Refining"
    ],
    "reply_to": null
+  },
+  {
+   "id": "2026-12-13-digest",
+   "created": "2026-12-13",
+   "type": "digest",
+   "text": "No new strikes on energy infrastructure reported since Dec 11 (ISW/CTP). US officials pressed shipowners to send more Hormuz tankers without new military backing; Brent held near $84.77/bbl, its lowest close since August.",
+   "url": "https://strategicenergymap.org/",
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Hormuz",
+    "EnergySecurity"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-13-chart-fuel-weekly",
+   "created": "2026-12-13",
+   "type": "chart",
+   "text": "Diesel prices since the Strait of Hormuz closed: US +39%, EU average +22%, UK +32% (week of Dec 7 vs week of Feb 23).",
+   "url": "https://strategicenergymap.org/fuel-prices/",
+   "image": "fuel-weekly",
+   "alt": "Bar chart of the change in diesel prices since the week of Feb 23, 2026 for the US, UK, EU average, Germany, France, Italy, Spain, the Netherlands and Poland.",
+   "video": null,
+   "tags": [
+    "Diesel",
+    "FuelPrices"
+   ],
+   "reply_to": null
   }
  ]
 }

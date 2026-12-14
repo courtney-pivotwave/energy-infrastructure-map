@@ -2965,6 +2965,38 @@
     "FuelPrices"
    ],
    "reply_to": null
+  },
+  {
+   "id": "2026-12-14-digest",
+   "created": "2026-12-14",
+   "type": "digest",
+   "text": "Houthis claimed Dec 12 strikes on Saudi Arabia's East-West pipeline and Jeddah port; Saudi Arabia hasn't confirmed either (unverified). Brent held near $84.77/bbl Monday, its lowest close since August.",
+   "url": "https://strategicenergymap.org/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Pipelines",
+    "SaudiArabia"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-14-explainer-ghawar-oil",
+   "created": "2026-12-14",
+   "type": "explainer",
+   "text": "Ghawar, discovered in 1948, is still the world's largest oil field and the base of Saudi Arabia's OPEC+ swing power: Aramco's 2019 prospectus put its max output at 3.8 million b/d, over 280 km in the Eastern Province.",
+   "url": "https://strategicenergymap.org/facilities/ghawar-oil/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Oil",
+    "OPEC"
+   ],
+   "reply_to": null
   }
  ]
 }

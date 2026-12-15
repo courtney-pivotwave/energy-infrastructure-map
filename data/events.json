@@ -1,8 +1,78 @@
 {
- "updated": "2026-12-14",
- "situation_headline": "Houthis claimed Dec 12 strikes on a Saudi East-West pipeline pumping station and Jeddah port, days after threatening both; Saudi Arabia has not confirmed either (unverified). Brent held near $84.77/bbl, its lowest close since August.",
+ "updated": "2026-12-15",
+ "situation_headline": "Brent, WTI ticked up Dec 14 off 4-month lows; Houthi claims against Saudi Arabia's East-West pipeline and Jeddah port remain unconfirmed. Iran's gas company said Dec 12 it has restored half the capacity lost in the war (unverified).",
  "situation_summary": "US-Israeli strikes on Iran on 28 February 2026 set off a regional war. Iran closed the Strait of Hormuz, and it has not reopened to normal traffic, cutting off most Gulf oil and LNG exports; the IEA calls it the largest supply disruption in oil-market history. Retaliatory strikes damaged Gulf energy assets: Qatar lost ~17% of its LNG capacity for 3-5 years at Ras Laffan, Israel hit South Pars, and Saudi (Ras Tanura, SAMREF, Abqaiq, Jazan), Emirati (Fujairah, Shah, Habshan) and Kuwaiti (Mina al-Ahmadi) facilities were hit. An 8 April ceasefire and a 17 June US-Iran MoU briefly revived traffic and pushed oil back to pre-war levels, but the truce collapsed on 7-8 July. Since then the US has blockaded Iranian ports (from 14 July), Iran runs a permit-and-toll regime, and tanker attacks continue and have intensified since October, now concentrated on the Gulf of Oman and anchorages off the UAE (Fujairah, Khor Fakkan) rather than the strait itself. The second front is the Red Sea: the Houthis declared a ban on Saudi shipping from 20 July, struck tankers and the Jazan refinery, seized Mocha on 10 September, and in December escalated to strikes on Riyadh towers and a Saudi power station on Farasan Island. Drones from Iraq hit Abqaiq (27 July) and shut the East-West bypass pipeline (10-11 September); it restarted at reduced rates and by early December flows were back to roughly 3.5 mb/d, about half its 7 mb/d capacity. In the Black Sea, Ukrainian strikes on Russian ports and refineries (Baltic ports in March, Novorossiysk/CPC, Tuapse, Moscow) continue intermittently. Policy responses include a record 400 mb IEA stock release (US 172 mb) and the UAE's exit from OPEC (1 May). US LNG exports are at records as new trains start up, and Panama Canal and Trans Mountain flows to Asia have risen. On 10 December Israel's Knesset voted 58-50 to replace Benjamin Netanyahu with former military chief Gadi Eisenkot as prime minister; Eisenkot has said he sees no imminent need to resume strikes on Iran, a shift from Netanyahu's stance, though he has not declared a ceasefire and other fronts remain active. The same day the US House passed, 213-208, a fourth (non-binding) resolution directing the president to withdraw forces from hostilities with Iran absent congressional authorization; it needs Senate passage, which failed in November, and the White House opposes it. Both developments, combined with a forecast 2027 supply surplus, pushed Brent toward $85-86/bbl and WTI toward $77-78/bbl by 11 December, down from roughly $99-100 on 1 October (pre-crisis ~$72.5); TTF fell to around €75/MWh (pre-crisis ~€32).",
  "events": [
+  {
+   "id": "2026-12-15-brent-wti-edge-up-four-month-lows",
+   "date": "2026-12-14",
+   "title": "Brent, WTI edge up off four-month lows after a 7% weekly drop",
+   "summary": "Brent settled at $84.78/bbl (up 1 cent) and WTI at $77.52/bbl (up 32 cents) on Dec 14, near the four-month lows both hit the prior Friday, as investors weighed renewed Houthi claims against Saudi Arabia and continued tanker attacks near the Strait of Hormuz against a forecast 2027 supply surplus (confirmed settlement, Reuters via CNBC).",
+   "category": "market",
+   "severity": "low",
+   "coords": null,
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "CNBC — Oil edges higher from 4-month lows on worries about Middle East supply",
+     "url": "https://www.cnbc.com/2026/12/14/oil-price-today-wti-brent-hormuz.html",
+     "date": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-15-iran-gas-production-half-restored",
+   "date": "2026-12-12",
+   "title": "Iran's gas company says it has restored half the production capacity lost in the war",
+   "summary": "National Iranian Gas Company CEO Saeed Tavakoli said Iran had restored more than 115 million cubic meters a day of gas production, about half of the roughly 230 million cubic meters a day of capacity the company says the war knocked offline, with full restoration requiring extensive further engineering and construction work. Iran's pre-war output was on the order of 650 million cubic meters a day. No independent production data confirms the figure (Iranian official claim, unverified).",
+   "category": "infrastructure",
+   "severity": "low",
+   "coords": null,
+   "assets": [
+    "north-field-south-pars-gas"
+   ],
+   "confidence": "unverified",
+   "sources": [
+    {
+     "name": "Critical Threats (ISW) — Iran Update, December 14, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-14-2026",
+     "date": "2026-12-14"
+    },
+    {
+     "name": "PressTV (Fars News) — Iran restores half of gas production facilities damaged during US-Israeli war",
+     "url": "https://www.presstv.co.uk/Detail/2026/12/12/782950/iran-restores-half-of-gas-production-facilities-damaged-during-us-israeli-war",
+     "date": "2026-12-12"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-15-gulf-of-aden-tanker-attacked-small-boat",
+   "date": "2026-12-11",
+   "title": "Armed men in small boat fire on tanker in Gulf of Aden",
+   "summary": "UKMTO reported a small boat carrying five armed people opened fire on a tanker about 60 nautical miles southwest of Aden, near the eastern approaches to Bab el-Mandeb; armed guards aboard the tanker returned fire and the attackers left. The vessel and crew were unharmed. UKMTO linked the incident to a wider resurgence of piracy off Yemen and Somalia (48 incidents logged so far this year) rather than to the Houthis or another party to the conflict.",
+   "category": "shipping",
+   "severity": "low",
+   "coords": [12.2, 44.8],
+   "assets": [
+    "bab-el-mandeb"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "anews — Tanker targeted by small boat in Gulf of Aden, UK maritime agency says",
+     "url": "https://www.anews.com.tr/middle-east/2026/12/11/tanker-targeted-by-small-boat-in-gulf-of-aden-uk-maritime-agency",
+     "date": "2026-12-11"
+    },
+    {
+     "name": "The Maritime Executive — Skiff Approaches and Opens Fire on a Tanker in Renewed Surge in Piracy",
+     "url": "https://maritime-executive.com/article/skiff-approaches-and-opens-fire-on-a-tanker-in-renewed-surge-in-piracy",
+     "date": "2026-12-11"
+    }
+   ]
+  },
   {
    "id": "2026-12-14-houthis-claim-east-west-pipeline-jeddah-strikes",
    "date": "2026-12-12",

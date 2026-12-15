@@ -1,6 +1,18 @@
 {
  "entries": [
   {
+   "date": "2026-12-15",
+   "kind": "data",
+   "headline": "Brent, WTI edge off four-month lows; Iran claims gas output half-restored; UKMTO logs new Gulf of Aden tanker attack",
+   "changes": [
+    "Brent and WTI ticked up to $84.78 and $77.52 on Dec 14, just off the four-month lows hit the prior Friday.",
+    "Iran's state gas company said Dec 12 it has restored about half the gas-production capacity the war knocked offline — an Iranian official claim, not independently verified.",
+    "UKMTO reported a small boat fired on a tanker in the Gulf of Aden on Dec 11; UKMTO linked it to a wider resurgence of piracy, not the Houthis or another party to the conflict.",
+    "UKMTO's weekly count put Strait of Hormuz traffic at 161 transits over Dec 3–9, about 80% below pre-war levels; CENTCOM said it found no evidence for Iran's latest mine-strike claims.",
+    "The Houthis still haven't followed through on their Dec 11 threat to strike Jeddah Port and a Riyadh tower."
+   ]
+  },
+  {
    "date": "2026-12-14",
    "kind": "data",
    "headline": "Houthis claim strikes on Saudi East-West pipeline, Jeddah port; Saudi Arabia hasn't confirmed",

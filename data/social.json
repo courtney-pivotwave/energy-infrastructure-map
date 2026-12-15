@@ -2997,6 +2997,38 @@
     "OPEC"
    ],
    "reply_to": null
+  },
+  {
+   "id": "2026-12-15-digest",
+   "created": "2026-12-15",
+   "type": "digest",
+   "text": "Brent and WTI ticked up to $84.78 and $77.52 Monday, just off four-month lows. UKMTO says Hormuz traffic is down about 80% from pre-war levels; the Houthis still haven't struck Jeddah Port or a Riyadh tower despite last week's evacuation threat.",
+   "url": "https://strategicenergymap.org/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Hormuz",
+    "Geopolitics"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-15-chart-hormuz-bypass",
+   "created": "2026-12-15",
+   "type": "chart",
+   "text": "Hormuz traffic is down about 80% from pre-war levels, UKMTO says. It carried 19.9 million b/d of oil before the war; pipelines around it have only ~3.5 million b/d of spare capacity (IEA, low estimate).",
+   "url": "https://strategicenergymap.org/charts/hormuz-bypass/",
+   "event_id": null,
+   "image": "hormuz-bypass",
+   "alt": "Bar chart, million barrels a day: oil through the Strait of Hormuz before the war 19.9; spare pipeline capacity around it 3.5; no alternative route 16.4.",
+   "video": null,
+   "tags": [
+    "Pipelines",
+    "DataViz"
+   ],
+   "reply_to": null
   }
  ]
 }

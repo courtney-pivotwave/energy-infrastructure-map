@@ -1,6 +1,17 @@
 {
  "entries": [
   {
+   "date": "2026-12-16",
+   "kind": "data",
+   "headline": "Brent, WTI fall to lowest since August; Houthis claim new Riyadh, Jeddah and Jubail strikes",
+   "changes": [
+    "Brent and WTI crude settled at their lowest since early August on Dec 15, $83.17 and $76.08, down about 1.9% each, as demand concerns and a forecast 2027 supply surplus outweighed renewed Middle East strike claims.",
+    "Logged the Houthis' Dec 15 claims of strikes on Riyadh's al-Faisaliah Tower, a power station and an oil refinery, Jeddah Port, and the Jubail industrial complex — all unverified Houthi claims per ISW/Critical Threats, with no independent confirmation of damage.",
+    "Updated the Riyadh Refinery status entry with the new claim; the refinery remains disrupted, a status unchanged since the confirmed Oct 3 fire.",
+    "Refreshed pump prices from official US/EU/UK feeds."
+   ]
+  },
+  {
    "date": "2026-12-15",
    "kind": "data",
    "headline": "Brent, WTI edge off four-month lows; Iran claims gas output half-restored; UKMTO logs new Gulf of Aden tanker attack",

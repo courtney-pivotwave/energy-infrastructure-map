@@ -3029,6 +3029,38 @@
     "DataViz"
    ],
    "reply_to": null
+  },
+  {
+   "id": "2026-12-16-digest",
+   "created": "2026-12-16",
+   "type": "digest",
+   "text": "Brent and WTI fell to their lowest since early August on Dec 15: $83.17 and $76.08, down about 1.9% each. Demand concerns outweighed new, unverified Houthi claims of strikes on Riyadh and Jeddah port. Hormuz stays closed to normal traffic.",
+   "url": "https://strategicenergymap.org/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Brent",
+    "OOTT"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-16-explainer-riyadh-refinery",
+   "created": "2026-12-16",
+   "type": "explainer",
+   "text": "Riyadh Refinery, fed by the East-West Pipeline rather than a coastal terminal, is Aramco's smallest domestic refinery at 126,000 b/d. Disrupted since an Oct 3 fire; Houthis claimed a new strike Dec 15 (unverified).",
+   "url": "https://strategicenergymap.org/facilities/riyadh-refinery/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Refining",
+    "SaudiArabia"
+   ],
+   "reply_to": null
   }
  ]
 }

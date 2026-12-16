@@ -1,34 +1,29 @@
 {
- "as_of": "2026-12-14",
+ "as_of": "2026-12-15",
  "benchmarks": [
   {
    "id": "brent",
    "label": "Brent",
    "unit": "$/bbl",
-   "value": 84.78,
-   "week_ago": 89.89,
+   "value": 83.17,
+   "week_ago": 90.75,
    "pre_crisis": 72.48,
    "peak": {
     "value": 126,
     "date": "2026-04-30",
     "note": "Futures intraday wartime high (Wikipedia chronology). Physical Dated Brent (EIA spot via FRED) peaked at $138.21 on 2026-04-07 and was $114.89 on 2026-09-22."
    },
-   "note": "Brent settled at $84.78/bbl on 14 Dec, up 1 cent, just off the four-month low hit the prior Friday, as the market weighed renewed Houthi claims against Saudi Arabia and continuing tanker attacks near Hormuz against a forecast 2027 supply surplus. week_ago is the 7 Dec settle, $89.89.",
+   "note": "Brent settled at $83.17/bbl on 15 Dec, down $1.61 (1.9%), its lowest close since early August, as demand concerns and a forecast 2027 supply surplus outweighed the Houthis' new claims of strikes on Riyadh, Jeddah port and Jubail (unverified). week_ago is the 8 Dec settle, $90.75.",
    "source": {
-    "name": "The Circuitry / World Oil Monitor — Brent settles at $84.78 and WTI at $77.52 near four-month lows",
-    "url": "https://thecircuitry.to/article/brent-settles-at-8478-and-wti-at-7752-near-four-month-lows-mxnshi1a",
-    "date": "2026-12-14"
+    "name": "The Nation (Thailand), via Reuters calculations — Brent and US crude fall 1.9% to four-month lows",
+    "url": "https://www.nationthailand.com/news/world/40074689",
+    "date": "2026-12-15"
    },
    "extra_sources": [
     {
-     "name": "CNBC — Oil edges higher from 4-month lows on worries about Middle East supply",
-     "url": "https://www.cnbc.com/2026/12/14/oil-price-today-wti-brent-hormuz.html",
-     "date": "2026-12-14"
-    },
-    {
-     "name": "Nation Thailand (Reuters) — Brent holds at US$84.78 on Dec 14 on 2027 surplus outlook",
-     "url": "https://www.nationthailand.com/news/world/40074640",
-     "date": "2026-12-14"
+     "name": "Armenpress — Oil Prices Down",
+     "url": "https://armenpress.am/en/article/1268434",
+     "date": "2026-12-15"
     }
    ]
   },
@@ -36,25 +31,25 @@
    "id": "wti",
    "label": "WTI",
    "unit": "$/bbl",
-   "value": 77.52,
-   "week_ago": 81.59,
+   "value": 76.08,
+   "week_ago": 82.29,
    "pre_crisis": 67.02,
    "peak": {
     "value": 114.58,
     "date": "2026-04-07",
     "note": "EIA Cushing spot high via FRED."
    },
-   "note": "WTI settled at $77.52/bbl on 14 Dec, up 32 cents, on the same Middle East supply concerns as Brent. week_ago is the 7 Dec settle, $81.59.",
+   "note": "WTI settled at $76.08/bbl on 15 Dec, down $1.44 (1.9%), also its lowest close since early August, on the same demand/supply-surplus concerns as Brent. week_ago is the 8 Dec settle, $82.29.",
    "source": {
-    "name": "The Circuitry / World Oil Monitor — Brent settles at $84.78 and WTI at $77.52 near four-month lows",
-    "url": "https://thecircuitry.to/article/brent-settles-at-8478-and-wti-at-7752-near-four-month-lows-mxnshi1a",
-    "date": "2026-12-14"
+    "name": "The Nation (Thailand), via Reuters calculations — Brent and US crude fall 1.9% to four-month lows",
+    "url": "https://www.nationthailand.com/news/world/40074689",
+    "date": "2026-12-15"
    },
    "extra_sources": [
     {
-     "name": "CNBC — Oil edges higher from 4-month lows on worries about Middle East supply",
-     "url": "https://www.cnbc.com/2026/12/14/oil-price-today-wti-brent-hormuz.html",
-     "date": "2026-12-14"
+     "name": "Armenpress — Oil Prices Down",
+     "url": "https://armenpress.am/en/article/1268434",
+     "date": "2026-12-15"
     }
    ]
   },
@@ -132,27 +127,22 @@
    ]
   }
  ],
- "note": "Brent and WTI edged up fractionally on 14 Dec, to $84.78 and $77.52, just off the four-month lows set the prior Friday, as the market weighed renewed Houthi claims against Saudi Arabia and a small-boat attack on a tanker in the Gulf of Aden against a forecast 2027 supply surplus. Iran's state gas company separately said it had restored about half the gas-production capacity the war knocked offline (unverified).",
+ "note": "Brent and WTI fell to their lowest settlements since early August on 15 Dec, to $83.17 and $76.08, as demand concerns and a forecast 2027 supply surplus outweighed the Houthis' new claims of strikes on Riyadh, Jeddah port and the Jubail industrial complex (unverified).",
  "note_sources": [
   {
-   "name": "CNBC — Oil edges higher from 4-month lows on worries about Middle East supply",
-   "url": "https://www.cnbc.com/2026/12/14/oil-price-today-wti-brent-hormuz.html",
-   "date": "2026-12-14"
+   "name": "The Nation (Thailand), via Reuters calculations — Brent and US crude fall 1.9% to four-month lows",
+   "url": "https://www.nationthailand.com/news/world/40074689",
+   "date": "2026-12-15"
   },
   {
-   "name": "Nation Thailand (Reuters) — Brent holds at US$84.78 on Dec 14 on 2027 surplus outlook",
-   "url": "https://www.nationthailand.com/news/world/40074640",
-   "date": "2026-12-14"
+   "name": "Armenpress — Oil Prices Down",
+   "url": "https://armenpress.am/en/article/1268434",
+   "date": "2026-12-15"
   },
   {
-   "name": "The Maritime Executive — Skiff Approaches and Opens Fire on a Tanker in Renewed Surge in Piracy",
-   "url": "https://maritime-executive.com/article/skiff-approaches-and-opens-fire-on-a-tanker-in-renewed-surge-in-piracy",
-   "date": "2026-12-11"
-  },
-  {
-   "name": "Critical Threats Project / ISW — Iran Update, December 14, 2026",
-   "url": "https://www.criticalthreats.org/analysis/iran-update-december-14-2026",
-   "date": "2026-12-14"
+   "name": "Critical Threats (ISW) — Iran Update, December 15, 2026",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-december-15-2026",
+   "date": "2026-12-15"
   }
  ]
 }

@@ -1,8 +1,29 @@
 {
- "updated": "2026-12-15",
- "situation_headline": "Brent, WTI ticked up Dec 14 off 4-month lows; Houthi claims against Saudi Arabia's East-West pipeline and Jeddah port remain unconfirmed. Iran's gas company said Dec 12 it has restored half the capacity lost in the war (unverified).",
+ "updated": "2026-12-16",
+ "situation_headline": "Brent and WTI fell to their lowest settlements since early August ($83.17, $76.08) on Dec 15. The Houthis claimed new strikes on Riyadh, Jeddah port and the Jubail industrial complex the same day; none of the claims has been independently confirmed.",
  "situation_summary": "US-Israeli strikes on Iran on 28 February 2026 set off a regional war. Iran closed the Strait of Hormuz, and it has not reopened to normal traffic, cutting off most Gulf oil and LNG exports; the IEA calls it the largest supply disruption in oil-market history. Retaliatory strikes damaged Gulf energy assets: Qatar lost ~17% of its LNG capacity for 3-5 years at Ras Laffan, Israel hit South Pars, and Saudi (Ras Tanura, SAMREF, Abqaiq, Jazan), Emirati (Fujairah, Shah, Habshan) and Kuwaiti (Mina al-Ahmadi) facilities were hit. An 8 April ceasefire and a 17 June US-Iran MoU briefly revived traffic and pushed oil back to pre-war levels, but the truce collapsed on 7-8 July. Since then the US has blockaded Iranian ports (from 14 July), Iran runs a permit-and-toll regime, and tanker attacks continue and have intensified since October, now concentrated on the Gulf of Oman and anchorages off the UAE (Fujairah, Khor Fakkan) rather than the strait itself. The second front is the Red Sea: the Houthis declared a ban on Saudi shipping from 20 July, struck tankers and the Jazan refinery, seized Mocha on 10 September, and in December escalated to strikes on Riyadh towers and a Saudi power station on Farasan Island. Drones from Iraq hit Abqaiq (27 July) and shut the East-West bypass pipeline (10-11 September); it restarted at reduced rates and by early December flows were back to roughly 3.5 mb/d, about half its 7 mb/d capacity. In the Black Sea, Ukrainian strikes on Russian ports and refineries (Baltic ports in March, Novorossiysk/CPC, Tuapse, Moscow) continue intermittently. Policy responses include a record 400 mb IEA stock release (US 172 mb) and the UAE's exit from OPEC (1 May). US LNG exports are at records as new trains start up, and Panama Canal and Trans Mountain flows to Asia have risen. On 10 December Israel's Knesset voted 58-50 to replace Benjamin Netanyahu with former military chief Gadi Eisenkot as prime minister; Eisenkot has said he sees no imminent need to resume strikes on Iran, a shift from Netanyahu's stance, though he has not declared a ceasefire and other fronts remain active. The same day the US House passed, 213-208, a fourth (non-binding) resolution directing the president to withdraw forces from hostilities with Iran absent congressional authorization; it needs Senate passage, which failed in November, and the White House opposes it. Both developments, combined with a forecast 2027 supply surplus, pushed Brent toward $85-86/bbl and WTI toward $77-78/bbl by 11 December, down from roughly $99-100 on 1 October (pre-crisis ~$72.5); TTF fell to around €75/MWh (pre-crisis ~€32).",
  "events": [
+  {
+   "id": "2026-12-16-houthis-claim-riyadh-jubail-strikes",
+   "date": "2026-12-15",
+   "title": "Houthis claim new strikes on Riyadh refinery, Jeddah port and Jubail industrial complex",
+   "summary": "Houthi military spokesperson Yahya Sarea claimed strikes on Dec 15 against Al Faisaliah Tower, a power station and an oil refinery in Riyadh, against Jeddah Port, and against a facility in Saudi Arabia's Jubail industrial complex, a day after an explosion was reported near the tower. Saudi Arabia's Joint Forces Command said air defenses intercepted three drones and a ballistic missile over Riyadh and three drones in western Saudi Arabia on Dec 15, but did not confirm damage at any of the claimed targets; no independent report has corroborated the strikes (Houthi claims, unverified, per CTP-ISW's Dec 15 Iran Update).",
+   "category": "military",
+   "severity": "medium",
+   "coords": null,
+   "assets": [
+    "riyadh-refinery",
+    "jubail-industrial-complex"
+   ],
+   "confidence": "unverified",
+   "sources": [
+    {
+     "name": "Critical Threats (ISW) — Iran Update, December 15, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-15-2026",
+     "date": "2026-12-15"
+    }
+   ]
+  },
   {
    "id": "2026-12-15-brent-wti-edge-up-four-month-lows",
    "date": "2026-12-14",

@@ -1,28 +1,28 @@
 {
- "as_of": "2026-12-15",
+ "as_of": "2026-12-16",
  "benchmarks": [
   {
    "id": "brent",
    "label": "Brent",
    "unit": "$/bbl",
-   "value": 83.17,
-   "week_ago": 90.75,
+   "value": 86.18,
+   "week_ago": 90.10,
    "pre_crisis": 72.48,
    "peak": {
     "value": 126,
     "date": "2026-04-30",
     "note": "Futures intraday wartime high (Wikipedia chronology). Physical Dated Brent (EIA spot via FRED) peaked at $138.21 on 2026-04-07 and was $114.89 on 2026-09-22."
    },
-   "note": "Brent settled at $83.17/bbl on 15 Dec, down $1.61 (1.9%), its lowest close since early August, as demand concerns and a forecast 2027 supply surplus outweighed the Houthis' new claims of strikes on Riyadh, Jeddah port and Jubail (unverified). week_ago is the 8 Dec settle, $90.75.",
+   "note": "Brent settled at $86.18/bbl on 16 Dec, up $3.01 (3.6%) — its biggest one-day gain since Nov 5 — after the EIA reported a surprise 2.1 million-barrel draw in US crude stocks and after fresh Gulf tanker attacks (a Dec 15 drone strike near Basra, an unverified IRGC claim of tankers on fire in Hormuz). A forecast 2027 supply surplus capped the gain. week_ago is the 9 Dec settle, $90.10.",
    "source": {
-    "name": "The Nation (Thailand), via Reuters calculations — Brent and US crude fall 1.9% to four-month lows",
-    "url": "https://www.nationthailand.com/news/world/40074689",
-    "date": "2026-12-15"
+    "name": "Reuters via Yahoo Finance — Oil prices edge higher after US crude stock draw, Gulf tanker attacks",
+    "url": "https://finance.yahoo.com/energy/articles/oil-prices-edge-higher-us-020410136.html",
+    "date": "2026-12-16"
    },
    "extra_sources": [
     {
-     "name": "Armenpress — Oil Prices Down",
-     "url": "https://armenpress.am/en/article/1268434",
+     "name": "The Nation (Thailand), via Reuters calculations — Brent and US crude fall 1.9% to four-month lows",
+     "url": "https://www.nationthailand.com/news/world/40074689",
      "date": "2026-12-15"
     }
    ]
@@ -31,24 +31,24 @@
    "id": "wti",
    "label": "WTI",
    "unit": "$/bbl",
-   "value": 76.08,
-   "week_ago": 82.29,
+   "value": 78.34,
+   "week_ago": 82.35,
    "pre_crisis": 67.02,
    "peak": {
     "value": 114.58,
     "date": "2026-04-07",
     "note": "EIA Cushing spot high via FRED."
    },
-   "note": "WTI settled at $76.08/bbl on 15 Dec, down $1.44 (1.9%), also its lowest close since early August, on the same demand/supply-surplus concerns as Brent. week_ago is the 8 Dec settle, $82.29.",
+   "note": "WTI settled at $78.34/bbl on 16 Dec, up $2.26 (3.0%), on the same surprise crude-draw and Gulf-attack drivers as Brent. week_ago is the 9 Dec settle, $82.35.",
    "source": {
-    "name": "The Nation (Thailand), via Reuters calculations — Brent and US crude fall 1.9% to four-month lows",
-    "url": "https://www.nationthailand.com/news/world/40074689",
-    "date": "2026-12-15"
+    "name": "Reuters via Yahoo Finance — Oil prices edge higher after US crude stock draw, Gulf tanker attacks",
+    "url": "https://finance.yahoo.com/energy/articles/oil-prices-edge-higher-us-020410136.html",
+    "date": "2026-12-16"
    },
    "extra_sources": [
     {
-     "name": "Armenpress — Oil Prices Down",
-     "url": "https://armenpress.am/en/article/1268434",
+     "name": "The Nation (Thailand), via Reuters calculations — Brent and US crude fall 1.9% to four-month lows",
+     "url": "https://www.nationthailand.com/news/world/40074689",
      "date": "2026-12-15"
     }
    ]
@@ -127,21 +127,16 @@
    ]
   }
  ],
- "note": "Brent and WTI fell to their lowest settlements since early August on 15 Dec, to $83.17 and $76.08, as demand concerns and a forecast 2027 supply surplus outweighed the Houthis' new claims of strikes on Riyadh, Jeddah port and the Jubail industrial complex (unverified).",
+ "note": "Brent and WTI rebounded 3.6% and 3.0% on 16 Dec, to $86.18 and $78.34, after a surprise US crude-stock draw and fresh Gulf tanker attacks, pulling back from the prior day's four-month lows ($83.17/$76.08) hit on demand concerns and a forecast 2027 supply surplus.",
  "note_sources": [
+  {
+   "name": "Reuters via Yahoo Finance — Oil prices edge higher after US crude stock draw, Gulf tanker attacks",
+   "url": "https://finance.yahoo.com/energy/articles/oil-prices-edge-higher-us-020410136.html",
+   "date": "2026-12-16"
+  },
   {
    "name": "The Nation (Thailand), via Reuters calculations — Brent and US crude fall 1.9% to four-month lows",
    "url": "https://www.nationthailand.com/news/world/40074689",
-   "date": "2026-12-15"
-  },
-  {
-   "name": "Armenpress — Oil Prices Down",
-   "url": "https://armenpress.am/en/article/1268434",
-   "date": "2026-12-15"
-  },
-  {
-   "name": "Critical Threats (ISW) — Iran Update, December 15, 2026",
-   "url": "https://www.criticalthreats.org/analysis/iran-update-december-15-2026",
    "date": "2026-12-15"
   }
  ]

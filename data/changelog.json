@@ -1,6 +1,18 @@
 {
  "entries": [
   {
+   "date": "2026-12-17",
+   "kind": "data",
+   "headline": "Brent, WTI jump 3.6% on surprise crude draw, fresh Gulf tanker attacks",
+   "changes": [
+    "Brent and WTI rebounded 3.6% and 3.0% on Dec 16, to $86.18 and $78.34 — Brent's biggest one-day gain since Nov 5 — after US crude stocks fell unexpectedly and fresh Gulf tanker attacks offset a forecast 2027 supply surplus.",
+    "A drone struck the tanker Pure Point while it was loading fuel near Iraq's Basra oil port on Dec 15, causing minor bow damage; Iraq's Oil Ministry said loadings continued as normal.",
+    "Iran's IRGC said four tankers caught fire in the Strait of Hormuz on Dec 16; Reuters could not verify the claim.",
+    "UKMTO reported a bulk carrier was illegally boarded off Yemen's Nishtun on Dec 15; the crew sheltered safely in the ship's citadel.",
+    "Refreshed pump prices from official US/EU/UK feeds."
+   ]
+  },
+  {
    "date": "2026-12-16",
    "kind": "data",
    "headline": "Brent, WTI fall to lowest since August; Houthis claim new Riyadh, Jeddah and Jubail strikes",

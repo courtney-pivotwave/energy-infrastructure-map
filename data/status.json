@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "assets": {
   "strait-of-hormuz": {
    "status": "closed",
@@ -967,9 +967,9 @@
   },
   "basra-oil-terminal": {
    "status": "reduced",
-   "summary": "Iraq halted its southern terminals around Mar 12 after two tankers were attacked off Basra (Argus), and loadings resumed on Apr 17 (Reuters). Exports recovered from about 0.1 mb/d in May to about 2 mb/d in August, about 2.65 mb/d in September and about 3.5 mb/d in October — close to the 3.3–3.5 mb/d pre-war level — after Iraq said it reached understandings with Washington on 8 November to keep exports moving through the Strait of Hormuz via a shipping lane near Oman (Reuters, citing Iraqi energy officials and Foreign Minister Fuad Hussein). No damage to the terminal has been reported.",
+   "summary": "Iraq halted its southern terminals around Mar 12 after two tankers were attacked off Basra (Argus), and loadings resumed on Apr 17 (Reuters). Exports recovered from about 0.1 mb/d in May to about 2 mb/d in August, about 2.65 mb/d in September and about 3.5 mb/d in October — close to the 3.3–3.5 mb/d pre-war level — after Iraq said it reached understandings with Washington on 8 November to keep exports moving through the Strait of Hormuz via a shipping lane near Oman (Reuters, citing Iraqi energy officials and Foreign Minister Fuad Hussein). A drone struck the tanker Pure Point while it was loading fuel near the terminal on Dec 15, causing only minor bow damage; Iraq's Oil Ministry confirmed the attack and said loadings continued as normal, with no other damage to the terminal reported.",
    "since": "2026-04-17",
-   "updated": "2026-11-09",
+   "updated": "2026-12-17",
    "confidence": "confirmed",
    "sources": [
     {
@@ -991,6 +991,11 @@
      "name": "Reuters, via gCaptain — Iraq Has Reached Understandings With US To Allow Oil Exports Through Hormuz",
      "url": "https://gcaptain.com/iraq-has-reached-understandings-with-us-to-allow-oil-exports-through-hormuz/",
      "date": "2026-11-08"
+    },
+    {
+     "name": "Baird Maritime — Tanker hit by drone while loading fuel near Iraqi port",
+     "url": "https://www.bairdmaritime.com/security/incidents/acts-of-war/tanker-hit-by-drone-while-loading-fuel-near-iraqi-port",
+     "date": "2026-12-15"
     }
    ]
   },

@@ -3037,6 +3037,23 @@
     "at": "2026-12-17T10:46:04.377Z",
     "media": "daily-board"
    }
+  },
+  "2026-12-16-explainer-riyadh-refinery": {
+   "x": {
+    "id": "2133611594487586992",
+    "at": "2026-12-17T17:13:39.599Z",
+    "media": "asset-card"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n4uy3p27dl2v",
+    "cid": "bafyreiej7ypiolhwmhxun2rrewiwrqxudojhqg6evlgvqx5uschk6d32he",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n4uy3p27dl2v",
+     "cid": "bafyreiej7ypiolhwmhxun2rrewiwrqxudojhqg6evlgvqx5uschk6d32he"
+    },
+    "at": "2026-12-17T17:13:41.478Z",
+    "media": "asset-card"
+   }
   }
  }
 }

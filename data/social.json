@@ -3093,6 +3093,38 @@
     "DataViz"
    ],
    "reply_to": null
+  },
+  {
+   "id": "2026-12-18-digest",
+   "created": "2026-12-18",
+   "type": "digest",
+   "text": "A Saudi-linked tanker, the Lilac, sank off Djibouti Dec 16 after a projectile strike; 19 of 26 aboard were rescued, several missing (reported). Brent topped $87/bbl Dec 17, up from $83 on Dec 15, on the attacks and a US crude-stock draw.",
+   "url": "https://strategicenergymap.org/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "MaritimeSecurity",
+    "Brent"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-18-explainer-basra-oil-terminal",
+   "created": "2026-12-18",
+   "type": "explainer",
+   "text": "Basra Oil Terminal ships nearly all Iraq's crude exports, ~3.3-3.5 million b/d pre-war. Drones hit two more tankers loading there Dec 16, days after hitting the tanker Pure Point; loadings continue as normal, Iraq says.",
+   "url": "https://strategicenergymap.org/facilities/basra-oil-terminal/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Iraq",
+    "Shipping"
+   ],
+   "reply_to": null
   }
  ]
 }

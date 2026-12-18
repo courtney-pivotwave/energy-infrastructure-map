@@ -1,6 +1,17 @@
 {
  "entries": [
   {
+   "date": "2026-12-18",
+   "kind": "data",
+   "headline": "Tanker sinks off Djibouti with crew missing; two more tankers hit near Basra",
+   "changes": [
+    "A Saudi-linked tanker, the Lilac, sank in the Gulf of Aden off Djibouti on Dec 16 after being struck by an unidentified projectile; Djibouti says a passing yacht rescued 19 of the 26 people aboard, with several still missing. No one has claimed responsibility.",
+    "Drones hit two more tankers loading fuel near Iraq's Basra oil port on Dec 16, two days after a drone struck the tanker Pure Point at the same anchorage; Iraq's Oil Ministry says loadings continue as normal.",
+    "Brent and WTI extended Dec 16's rebound into Dec 17 trading, each topping their highest intraday levels in about a week, on the fresh attacks.",
+    "Refreshed pump prices from official US/EU/UK feeds."
+   ]
+  },
+  {
    "date": "2026-12-17",
    "kind": "data",
    "headline": "Brent, WTI jump 3.6% on surprise crude draw, fresh Gulf tanker attacks",

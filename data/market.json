@@ -13,7 +13,7 @@
     "date": "2026-04-30",
     "note": "Futures intraday wartime high (Wikipedia chronology). Physical Dated Brent (EIA spot via FRED) peaked at $138.21 on 2026-04-07 and was $114.89 on 2026-09-22."
    },
-   "note": "Brent settled at $86.18/bbl on 16 Dec, up $3.01 (3.6%) — its biggest one-day gain since Nov 5 — after the EIA reported a surprise 2.1 million-barrel draw in US crude stocks and after fresh Gulf tanker attacks (a Dec 15 drone strike near Basra, an unverified IRGC claim of tankers on fire in Hormuz). A forecast 2027 supply surplus capped the gain. week_ago is the 9 Dec settle, $90.10.",
+   "note": "Brent settled at $86.18/bbl on 16 Dec, up $3.01 (3.6%) — its biggest one-day gain since Nov 5 — after the EIA reported a surprise 2.1 million-barrel draw in US crude stocks and after fresh Gulf tanker attacks (a Dec 15 drone strike near Basra, an unverified IRGC claim of tankers on fire in Hormuz). A forecast 2027 supply surplus capped the gain. week_ago is the 9 Dec settle, $90.10. Brent extended the gain into 17 Dec trading, topping $87/bbl intraday, after a Saudi-linked tanker sank off Djibouti and two more tankers were hit by drones near Basra (intraday, not a settlement; Reuters via CNBC and Euronews, 17 Dec).",
    "source": {
     "name": "Reuters via Yahoo Finance — Oil prices edge higher after US crude stock draw, Gulf tanker attacks",
     "url": "https://finance.yahoo.com/energy/articles/oil-prices-edge-higher-us-020410136.html",
@@ -39,7 +39,7 @@
     "date": "2026-04-07",
     "note": "EIA Cushing spot high via FRED."
    },
-   "note": "WTI settled at $78.34/bbl on 16 Dec, up $2.26 (3.0%), on the same surprise crude-draw and Gulf-attack drivers as Brent. week_ago is the 9 Dec settle, $82.35.",
+   "note": "WTI settled at $78.34/bbl on 16 Dec, up $2.26 (3.0%), on the same surprise crude-draw and Gulf-attack drivers as Brent. week_ago is the 9 Dec settle, $82.35. WTI extended the gain into 17 Dec trading, topping $79.80/bbl intraday, on the same renewed Gulf tanker attacks (intraday, not a settlement; Reuters via CNBC and Euronews, 17 Dec).",
    "source": {
     "name": "Reuters via Yahoo Finance — Oil prices edge higher after US crude stock draw, Gulf tanker attacks",
     "url": "https://finance.yahoo.com/energy/articles/oil-prices-edge-higher-us-020410136.html",

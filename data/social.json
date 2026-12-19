@@ -3125,6 +3125,38 @@
     "Shipping"
    ],
    "reply_to": null
+  },
+  {
+   "id": "2026-12-19-digest",
+   "created": "2026-12-19",
+   "type": "digest",
+   "text": "At least 7 tankers were hit by drones or projectiles across the Gulf and off Fujairah on Dec 16 \u2014 the worst single day since the war began, maritime trackers say \u2014 with 3 crew missing from the tanker Mulberry. Brent has held near $86/bbl since.",
+   "url": "https://strategicenergymap.org/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Tankers",
+    "UAE"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-19-explainer-abqaiq-processing-plant",
+   "created": "2026-12-19",
+   "type": "explainer",
+   "text": "Abqaiq stabilizes most Eastern Province crude, including Ghawar's, before export \u2014 a nameplate capacity of 7 million b/d. Drones hit it Jul 27; Aramco has never said how much was repaired.",
+   "url": "https://strategicenergymap.org/facilities/abqaiq-processing-plant/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Refining",
+    "SaudiArabia"
+   ],
+   "reply_to": null
   }
  ]
 }

@@ -1,6 +1,18 @@
 {
  "entries": [
   {
+   "date": "2026-12-19",
+   "kind": "data",
+   "headline": "Worst single day of tanker attacks yet: at least 7 ships hit, 3 crew missing",
+   "changes": [
+    "Maritime security trackers counted at least seven tankers struck by drones or projectiles across the Gulf and off Fujairah, UAE on Dec 16 — the highest single-day total since the war began.",
+    "Three crew are reported missing from the tanker Mulberry, hit in the Gulf; UKMTO confirmed a further strike on a tanker transiting the Strait of Hormuz on Dec 17.",
+    "Updated the Strait of Hormuz and Fujairah facility pages with the new incidents.",
+    "Added background on Abqaiq, the Saudi plant that stabilizes most Eastern Province crude, to its facility page.",
+    "Refreshed pump prices from official EU/UK feeds (the US EIA feed failed this run)."
+   ]
+  },
+  {
    "date": "2026-12-18",
    "kind": "data",
    "headline": "Tanker sinks off Djibouti with crew missing; two more tankers hit near Basra",

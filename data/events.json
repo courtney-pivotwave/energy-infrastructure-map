@@ -1,8 +1,31 @@
 {
- "updated": "2026-12-18",
- "situation_headline": "A Saudi-linked tanker, the Lilac, sank off Djibouti on Dec 16 after a projectile strike, with several crew missing; drones hit two more tankers near Iraq's Basra port the same day. Brent extended its rally into Dec 17, trading above $87, up from $83 on Dec 15.",
+ "updated": "2026-12-19",
+ "situation_headline": "At least seven tankers were hit by drones or projectiles across the Gulf and off Fujairah on Dec 16 — the worst single day since the war began, maritime trackers say — with three crew missing from the tanker Mulberry. Brent has held near $86-87/bbl since.",
  "situation_summary": "US-Israeli strikes on Iran on 28 February 2026 set off a regional war. Iran closed the Strait of Hormuz, and it has not reopened to normal traffic, cutting off most Gulf oil and LNG exports; the IEA calls it the largest supply disruption in oil-market history. Retaliatory strikes damaged Gulf energy assets: Qatar lost ~17% of its LNG capacity for 3-5 years at Ras Laffan, Israel hit South Pars, and Saudi (Ras Tanura, SAMREF, Abqaiq, Jazan), Emirati (Fujairah, Shah, Habshan) and Kuwaiti (Mina al-Ahmadi) facilities were hit. An 8 April ceasefire and a 17 June US-Iran MoU briefly revived traffic and pushed oil back to pre-war levels, but the truce collapsed on 7-8 July. Since then the US has blockaded Iranian ports (from 14 July), Iran runs a permit-and-toll regime, and tanker attacks continue and have intensified since October, now concentrated on the Gulf of Oman and anchorages off the UAE (Fujairah, Khor Fakkan) rather than the strait itself. The second front is the Red Sea: the Houthis declared a ban on Saudi shipping from 20 July, struck tankers and the Jazan refinery, seized Mocha on 10 September, and in December escalated to strikes on Riyadh towers and a Saudi power station on Farasan Island. Drones from Iraq hit Abqaiq (27 July) and shut the East-West bypass pipeline (10-11 September); it restarted at reduced rates and by early December flows were back to roughly 3.5 mb/d, about half its 7 mb/d capacity. In the Black Sea, Ukrainian strikes on Russian ports and refineries (Baltic ports in March, Novorossiysk/CPC, Tuapse, Moscow) continue intermittently. Policy responses include a record 400 mb IEA stock release (US 172 mb) and the UAE's exit from OPEC (1 May). US LNG exports are at records as new trains start up, and Panama Canal and Trans Mountain flows to Asia have risen. On 10 December Israel's Knesset voted 58-50 to replace Benjamin Netanyahu with former military chief Gadi Eisenkot as prime minister; Eisenkot has said he sees no imminent need to resume strikes on Iran, a shift from Netanyahu's stance, though he has not declared a ceasefire and other fronts remain active. The same day the US House passed, 213-208, a fourth (non-binding) resolution directing the president to withdraw forces from hostilities with Iran absent congressional authorization; it needs Senate passage, which failed in November, and the White House opposes it. Both developments, combined with a forecast 2027 supply surplus, pushed Brent toward $85-86/bbl and WTI toward $77-78/bbl by 11 December, down from roughly $99-100 on 1 October (pre-crisis ~$72.5); TTF fell to around €75/MWh (pre-crisis ~€32).",
  "events": [
+  {
+   "id": "2026-12-19-gulf-tanker-attacks-wave",
+   "date": "2026-12-16",
+   "title": "Record wave of drone and projectile strikes hits at least seven tankers across the Gulf in a day",
+   "summary": "Maritime security firms Orbital Risk Intelligence and Vanguard Tech counted at least seven commercial vessels struck by drones or unidentified projectiles on Dec 16 alone \u2014 the highest single-day total since the war began, per Orbital Risk Intelligence \u2014 on top of the two tankers already reported hit near Basra that day. Off Fujairah, UAE, the Marshall Islands-flagged VLCC Ocean Loyalty was hit by four drones while anchored (one crew member injured), the Liberia-flagged Plata Singapore was struck on the bow by two more drones in the same sequence, and the Antigua and Barbuda-flagged Mooni caught fire after a drone hit it in the Fujairah ship-to-ship transfer area. In the Gulf off Saudi Arabia, the Hong Kong-flagged VLCC Mulberry was hit by projectiles and caught fire in the engine room, with three crew members reported missing. Inside the Strait of Hormuz itself, the Singapore-flagged tanker Navig8 Prestige JKB caught fire after being struck around 20:00 UTC, with all crew reported safe; UKMTO separately confirmed a further projectile strike on a tanker transiting the strait on Dec 17. No group has claimed responsibility for any of the strikes; maritime-security analysts assess Iranian involvement as likely for most, following the IRGC Navy's Dec 16 claim of a 'new phase' of managing the strait (reported).",
+   "category": "shipping",
+   "severity": "high",
+   "coords": null,
+   "assets": ["strait-of-hormuz", "fujairah", "basra-oil-terminal"],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "Riviera Maritime Media \u2014 Three missing after tankers hit in wave of attacks across the Middle East Gulf",
+     "url": "https://www.rivieramm.com/news-content-hub/three-missing-after-tankers-hit-in-wave-of-attacks-across-the-middle-east-gulf-90907",
+     "date": "2026-12-17"
+    },
+    {
+     "name": "gCaptain (Reuters) \u2014 Iran Hits At Least Eight Oil Tankers in a Day",
+     "url": "https://gcaptain.com/iran-hits-at-least-eight-oil-tankers-in-a-day/",
+     "date": "2026-12-17"
+    }
+   ]
+  },
   {
    "id": "2026-12-18-lilac-tanker-sinks-djibouti",
    "date": "2026-12-16",

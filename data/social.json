@@ -3157,6 +3157,38 @@
     "SaudiArabia"
    ],
    "reply_to": null
+  },
+  {
+   "id": "2026-12-20-digest",
+   "created": "2026-12-20",
+   "type": "digest",
+   "text": "No new large-scale tanker attacks confirmed since Dec 16's record wave across the Gulf. Saudi Arabia says a Houthi projectile cut power to part of Jazan; mostly restored, no casualties. Brent settled $86.18/bbl Dec 16, WTI $78.34.",
+   "url": "https://strategicenergymap.org/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "SaudiArabia",
+    "OOTT"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-20-explainer-strait-of-hormuz",
+   "created": "2026-12-20",
+   "type": "explainer",
+   "text": "The Strait of Hormuz is 21 km wide at its narrowest but carries a fifth of the world's oil, ~20 million b/d. Closed to normal traffic since Feb 28. Kpler: clearance is 9 million b/d, 53% of prewar.",
+   "url": "https://strategicenergymap.org/chokepoints/strait-of-hormuz/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "MaritimeSecurity",
+    "Shipping"
+   ],
+   "reply_to": null
   }
  ]
 }

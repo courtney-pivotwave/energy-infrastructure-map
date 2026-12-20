@@ -1,6 +1,16 @@
 {
  "entries": [
   {
+   "date": "2026-12-20",
+   "kind": "data",
+   "headline": "No new large-scale tanker attacks since Dec 16's record wave; Saudi Arabia confirms Jazan power cut",
+   "changes": [
+    "Saudi Arabia's Energy Ministry confirmed a Houthi projectile cut power to part of the Jazan region on Dec 16; no casualties, and electricity was mostly restored within a day.",
+    "No new large-scale tanker attacks were confirmed since the Dec 16 wave covered in yesterday's update.",
+    "The US EIA pump-price feed failed again this run; EU and UK figures are unchanged from last week's official readings."
+   ]
+  },
+  {
    "date": "2026-12-19",
    "kind": "data",
    "headline": "Worst single day of tanker attacks yet: at least 7 ships hit, 3 crew missing",

@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-16",
+ "as_of": "2026-12-21",
  "benchmarks": [
   {
    "id": "brent",
@@ -57,25 +57,25 @@
    "id": "ttf",
    "label": "TTF gas",
    "unit": "€/MWh",
-   "value": 70.4,
-   "week_ago": 75.2,
+   "value": 66.8,
+   "week_ago": 70.4,
    "pre_crisis": 32.0,
    "peak": {
     "value": 102.89,
     "date": "2026-10-30",
     "note": "New 2026 high, the first close above €100/MWh, surpassing the prior 97.93 set 28 Oct (Trading Economics)."
    },
-   "note": "At €70.40/MWh per Trading Economics' Dec 15 reading, continuing to retreat from the €102.89 2026 high set 30 Oct on milder weather and strong LNG imports. week_ago is the 11 Dec read, €75.20 (most recent sourced figure; a precise reading for 7 days earlier wasn't available this run).",
+   "note": "At €66.80/MWh per Trading Economics' Dec 21 reading, down about 6.8% on the day to a three-and-a-half-month low, as record US LNG arrivals and weak Asian demand pull cargoes toward Europe — the fourth straight weekly decline. EU gas storage was just under 56% full as of Dec 20. week_ago is the Dec 15 read, €70.40.",
    "source": {
     "name": "Trading Economics — EU Natural Gas (TTF)",
     "url": "https://tradingeconomics.com/commodity/eu-natural-gas",
-    "date": "2026-12-15"
+    "date": "2026-12-21"
    },
    "extra_sources": [
     {
-     "name": "GMK Center — European gas prices fall below €75/MWh in December",
-     "url": "https://gmk.center/en/news/european-gas-prices-fall-below-e75-mwh-in-december/",
-     "date": "2026-12-09"
+     "name": "Bloomberg via Energy Connects — European gas set for fourth weekly drop as LNG flows near record",
+     "url": "https://www.energyconnects.com/news/utilities/2026/december/european-gas-set-for-fourth-weekly-drop-as-lng-flows-near-record/",
+     "date": "2026-12-11"
     }
    ]
   },
@@ -83,7 +83,7 @@
    "id": "jkm",
    "label": "JKM LNG",
    "unit": "$/MMBtu",
-   "value": 26.35,
+   "value": 21.31,
    "week_ago": 26.62,
    "pre_crisis": 10.75,
    "peak": {
@@ -91,11 +91,11 @@
     "date": "2026-10-30",
     "note": "New 2026 high, surpassing the prior 32.20 set 26 Oct (Trading Economics)."
    },
-   "note": "At $26.35/MMBtu on 14 Dec (Trading Economics), down 0.43% on the day. week_ago is the 10-11 Dec read, $26.62 (most recent sourced figure).",
+   "note": "At $21.31/MMBtu on 18 Dec (Trading Economics), up 1.8% on the day but down sharply from early December on mild Asian weather and ample Pacific LNG supply — the same mild-weather, strong-LNG-supply picture pulling down European gas. Single-sourced this run: only Trading Economics gave an exact figure. week_ago is the 10-11 Dec read, $26.62.",
    "source": {
     "name": "Trading Economics — LNG Japan/Korea (JKM)",
     "url": "https://tradingeconomics.com/commodity/liquefied-natural-gas-japan-korea",
-    "date": "2026-12-14"
+    "date": "2026-12-18"
    },
    "extra_sources": [
     {
@@ -109,14 +109,14 @@
    "id": "henry-hub",
    "label": "Henry Hub",
    "unit": "$/MMBtu",
-   "value": 3.9,
-   "week_ago": 4.04,
+   "value": 3.51,
+   "week_ago": 3.9,
    "pre_crisis": 2.99,
-   "note": "At $3.90/MMBtu per Trading Economics' Dec 15 reading, down about 0.9% on the day; still largely insulated from the Hormuz and Red Sea turmoil, which doesn't affect US domestic gas supply. week_ago is the 11 Dec read, $4.04 (most recent sourced figure).",
+   "note": "At $3.51/MMBtu per Trading Economics' Dec 21 reading, a two-week low, pressured by record Lower 48 output, storage about 7% above the five-year average, and mild weather into early January; still largely insulated from the Hormuz and Red Sea turmoil, which doesn't affect US domestic gas supply. Prices had touched a 10-month high near $4.00 on Dec 11. week_ago is the Dec 15 read, $3.90.",
    "source": {
     "name": "Trading Economics — US Natural Gas (Henry Hub futures)",
     "url": "https://tradingeconomics.com/commodity/natural-gas",
-    "date": "2026-12-15"
+    "date": "2026-12-21"
    },
    "extra_sources": [
     {
@@ -127,7 +127,7 @@
    ]
   }
  ],
- "note": "Brent and WTI rebounded 3.6% and 3.0% on 16 Dec, to $86.18 and $78.34, after a surprise US crude-stock draw and fresh Gulf tanker attacks, pulling back from the prior day's four-month lows ($83.17/$76.08) hit on demand concerns and a forecast 2027 supply surplus.",
+ "note": "Oil benchmarks are unchanged from the 16 Dec settlement (Brent $86.18, WTI $78.34) — no newer Reuters/Bloomberg settlement could be sourced this run. Gas has decoupled from that conflict-risk premium: TTF fell to a three-and-a-half-month low (€66.80, 21 Dec) and JKM is down sharply from its early-December level, both on mild weather and strong LNG supply rather than the Gulf attacks.",
  "note_sources": [
   {
    "name": "Reuters via Yahoo Finance — Oil prices edge higher after US crude stock draw, Gulf tanker attacks",

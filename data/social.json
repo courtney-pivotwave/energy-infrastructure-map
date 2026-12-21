@@ -3173,6 +3173,70 @@
     "Shipping"
    ],
    "reply_to": "2026-12-18-digest"
+  },
+  {
+   "id": "2026-12-20-digest",
+   "created": "2026-12-20",
+   "type": "digest",
+   "text": "No new large-scale tanker attacks confirmed since Dec 16's record wave across the Gulf. Saudi Arabia says a Houthi projectile cut power to part of Jazan; mostly restored, no casualties. Brent settled $86.18/bbl Dec 16, WTI $78.34.",
+   "url": "https://strategicenergymap.org/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "SaudiArabia",
+    "OOTT"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-20-explainer-strait-of-hormuz",
+   "created": "2026-12-20",
+   "type": "explainer",
+   "text": "The Strait of Hormuz is 21 km wide at its narrowest but carries a fifth of the world's oil, ~20 million b/d. Closed to normal traffic since Feb 28. Kpler: clearance is 9 million b/d, 53% of prewar.",
+   "url": "https://strategicenergymap.org/chokepoints/strait-of-hormuz/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "MaritimeSecurity",
+    "Shipping"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-21-digest",
+   "created": "2026-12-21",
+   "type": "digest",
+   "text": "No new large-scale tanker attacks since Dec 16's record wave of Gulf strikes, the war's worst day. Brent/WTI held near $86/$78 all week. TTF gas fell to a 3.5-month low and US diesel eased to $5.02/gal — a weather story, not falling Gulf risk.",
+   "url": "https://strategicenergymap.org/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Diesel",
+    "OOTT"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-21-chart-fuel-weekly",
+   "created": "2026-12-21",
+   "type": "chart",
+   "text": "Diesel prices since the Strait of Hormuz closed: US +32%, EU average +19%, UK +31% (week of Dec 14 vs week of Feb 23).",
+   "url": "https://strategicenergymap.org/fuel-prices/",
+   "event_id": null,
+   "image": "fuel-weekly",
+   "alt": "Bar chart of the change in diesel prices since the week of Feb 23, 2026 for the US, UK, EU average, Germany, France, Italy, Spain, the Netherlands and Poland.",
+   "video": null,
+   "tags": [
+    "FuelPrices",
+    "Diesel"
+   ],
+   "reply_to": null
   }
  ]
 }

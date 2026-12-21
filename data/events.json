@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19",
- "situation_headline": "At least seven tankers were hit by drones or projectiles across the Gulf and off Fujairah on Dec 16 — the worst single day since the war began, maritime trackers say — with three crew missing from the tanker Mulberry. Brent has held near $86-87/bbl since.",
+ "updated": "2026-12-21",
+ "situation_headline": "No new large-scale tanker attacks confirmed since Dec 16's record wave of strikes across the Gulf and off Fujairah, the war's worst single day. Brent/WTI have held near $86/$78 since, while European and Asian gas prices fell sharply this week on mild weather and strong LNG supply.",
  "situation_summary": "US-Israeli strikes on Iran on 28 February 2026 set off a regional war. Iran closed the Strait of Hormuz, and it has not reopened to normal traffic, cutting off most Gulf oil and LNG exports; the IEA calls it the largest supply disruption in oil-market history. Retaliatory strikes damaged Gulf energy assets: Qatar lost ~17% of its LNG capacity for 3-5 years at Ras Laffan, Israel hit South Pars, and Saudi (Ras Tanura, SAMREF, Abqaiq, Jazan), Emirati (Fujairah, Shah, Habshan) and Kuwaiti (Mina al-Ahmadi) facilities were hit. An 8 April ceasefire and a 17 June US-Iran MoU briefly revived traffic and pushed oil back to pre-war levels, but the truce collapsed on 7-8 July. Since then the US has blockaded Iranian ports (from 14 July), Iran runs a permit-and-toll regime, and tanker attacks continue and have intensified since October, now concentrated on the Gulf of Oman and anchorages off the UAE (Fujairah, Khor Fakkan) rather than the strait itself. The second front is the Red Sea: the Houthis declared a ban on Saudi shipping from 20 July, struck tankers and the Jazan refinery, seized Mocha on 10 September, and in December escalated to strikes on Riyadh towers and a Saudi power station on Farasan Island. Drones from Iraq hit Abqaiq (27 July) and shut the East-West bypass pipeline (10-11 September); it restarted at reduced rates and by early December flows were back to roughly 3.5 mb/d, about half its 7 mb/d capacity. In the Black Sea, Ukrainian strikes on Russian ports and refineries (Baltic ports in March, Novorossiysk/CPC, Tuapse, Moscow) continue intermittently. Policy responses include a record 400 mb IEA stock release (US 172 mb) and the UAE's exit from OPEC (1 May). US LNG exports are at records as new trains start up, and Panama Canal and Trans Mountain flows to Asia have risen. On 10 December Israel's Knesset voted 58-50 to replace Benjamin Netanyahu with former military chief Gadi Eisenkot as prime minister; Eisenkot has said he sees no imminent need to resume strikes on Iran, a shift from Netanyahu's stance, though he has not declared a ceasefire and other fronts remain active. The same day the US House passed, 213-208, a fourth (non-binding) resolution directing the president to withdraw forces from hostilities with Iran absent congressional authorization; it needs Senate passage, which failed in November, and the White House opposes it. Both developments, combined with a forecast 2027 supply surplus, pushed Brent toward $85-86/bbl and WTI toward $77-78/bbl by 11 December, down from roughly $99-100 on 1 October (pre-crisis ~$72.5); TTF fell to around €75/MWh (pre-crisis ~€32).",
  "events": [
   {
@@ -119,6 +119,29 @@
      "name": "Reuters via Yahoo Finance — Oil prices edge higher after US crude stock draw, Gulf tanker attacks",
      "url": "https://finance.yahoo.com/energy/articles/oil-prices-edge-higher-us-020410136.html",
      "date": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-20-jazan-power-plant-strike",
+   "date": "2026-12-16",
+   "title": "Houthi projectile cuts power to part of Saudi Arabia's Jazan region",
+   "summary": "Saudi Arabia's Energy Ministry said a hostile aerial projectile struck a power generation plant in the Jazan region on Dec 16, cutting electricity to a limited number of customers; no casualties were reported and emergency crews restored power to most affected customers within a day while assessing damage. The Saudi-led coalition said the Houthis fired the projectile and warned of a response; the Houthis had not claimed the strike as of this report (reported).",
+   "category": "infrastructure",
+   "severity": "medium",
+   "coords": [16.89, 42.57],
+   "assets": [],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "The National — Houthi attack disrupts power supplies in Saudi Arabia's Jazan region",
+     "url": "https://www.thenationalnews.com/news/gulf/2026/12/17/houthi-attack-disrupts-power-supplies-in-saudi-arabias-jazan-region/",
+     "date": "2026-12-17"
+    },
+    {
+     "name": "The Defense Post — Saudi Arabia says Houthi projectile hit Jazan power plant, cutting electricity",
+     "url": "https://thedefensepost.com/2026/12/17/saudi-arabia-says-houthi-projectile-hit-jazan-power-plant-cutting-electricity/",
+     "date": "2026-12-17"
     }
    ]
   },

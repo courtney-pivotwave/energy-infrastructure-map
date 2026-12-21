@@ -1953,6 +1953,1260 @@
     "at": "2026-11-10T18:40:55.208Z",
     "media": "asset-card"
    }
+  },
+  "2026-11-10-digest": {
+   "x": {
+    "id": "2120470826566775256",
+    "at": "2026-11-11T10:56:56.398Z",
+    "media": "daily-board"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3mzzsawgdiy26",
+    "cid": "bafyreigcmwydrn574qshrtebox4pq3rexacnztwh444u7w6kvml6o3pfti",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3mzzsawgdiy26",
+     "cid": "bafyreigcmwydrn574qshrtebox4pq3rexacnztwh444u7w6kvml6o3pfti"
+    },
+    "at": "2026-11-11T10:56:58.333Z",
+    "media": "daily-board"
+   }
+  },
+  "2026-11-10-explainer-jazan-refinery": {
+   "x": {
+    "id": "2120587983124365367",
+    "at": "2026-11-11T18:42:28.726Z",
+    "media": "asset-card"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n22mbec2o326",
+    "cid": "bafyreiayuc7qpvlgoeamrulfsyhirumkg2aigfphnp7jhvumu7ifamdscq",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n22mbec2o326",
+     "cid": "bafyreiayuc7qpvlgoeamrulfsyhirumkg2aigfphnp7jhvumu7ifamdscq"
+    },
+    "at": "2026-11-11T18:42:30.424Z",
+    "media": "asset-card"
+   }
+  },
+  "2026-11-11-digest": {
+   "x": {
+    "id": "2120833751554863108",
+    "at": "2026-11-12T10:59:04.454Z",
+    "media": "daily-board"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n24cto7mze26",
+    "cid": "bafyreie42ssxsr3jgdo4dosqdtkioih5o6onbrl2whwo4freb7eor2qn5e",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n24cto7mze26",
+     "cid": "bafyreie42ssxsr3jgdo4dosqdtkioih5o6onbrl2whwo4freb7eor2qn5e"
+    },
+    "at": "2026-11-12T10:59:06.531Z",
+    "media": "daily-board"
+   }
+  },
+  "2026-11-11-explainer-tuapse-refinery": {
+   "x": {
+    "id": "2120954045728694542",
+    "at": "2026-11-12T18:57:04.801Z",
+    "media": "asset-card"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n255kfksou2j",
+    "cid": "bafyreigjm23tyd4hyfuy62zuh4zinf7l3s7rmx5zrsrg36bshwviuq6dmq",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n255kfksou2j",
+     "cid": "bafyreigjm23tyd4hyfuy62zuh4zinf7l3s7rmx5zrsrg36bshwviuq6dmq"
+    },
+    "at": "2026-11-12T18:57:07.069Z",
+    "media": "asset-card"
+   }
+  },
+  "2026-11-12-digest": {
+   "x": {
+    "id": "2121195509201391903",
+    "at": "2026-11-13T10:56:34.167Z",
+    "media": "daily-board"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n26t643yel23",
+    "cid": "bafyreie4xnjbxvcgoj2633xresftr3x4d65zgplznloqf2lt4louqnnlmi",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n26t643yel23",
+     "cid": "bafyreie4xnjbxvcgoj2633xresftr3x4d65zgplznloqf2lt4louqnnlmi"
+    },
+    "at": "2026-11-13T10:56:35.916Z",
+    "media": "daily-board"
+   }
+  },
+  "2026-11-12-explainer-mina-abdullah-refinery": {
+   "x": {
+    "id": "2121310051805581319",
+    "at": "2026-11-13T18:31:43.267Z",
+    "media": "asset-card"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n27mly2emf2e",
+    "cid": "bafyreih4elyblnp243jn5qjjsw3i3zxudmhdrn6hhtto5kw5twfbrglkke",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n27mly2emf2e",
+     "cid": "bafyreih4elyblnp243jn5qjjsw3i3zxudmhdrn6hhtto5kw5twfbrglkke"
+    },
+    "at": "2026-11-13T18:31:45.316Z",
+    "media": "asset-card"
+   }
+  },
+  "2026-11-13-digest": {
+   "x": {
+    "id": "2121557085217239153",
+    "at": "2026-11-14T10:53:20.672Z",
+    "media": "daily-board"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n2bdhb6bhl26",
+    "cid": "bafyreidklfsvdjdvt7qpryqoviaxoytpaqa4pbn4flinim4ypf2t33fo3a",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n2bdhb6bhl26",
+     "cid": "bafyreidklfsvdjdvt7qpryqoviaxoytpaqa4pbn4flinim4ypf2t33fo3a"
+    },
+    "at": "2026-11-14T10:53:22.624Z",
+    "media": "daily-board"
+   }
+  },
+  "2026-11-13-explainer-habshan-fujairah": {
+   "x": {
+    "id": "2121651827976323165",
+    "at": "2026-11-14T17:09:49.058Z",
+    "media": "asset-card"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n2byihgv2t2h",
+    "cid": "bafyreib65u7olsnf7o7ttugz7h5ai5ibb4e35ddhpr5nxohwxhzrq4kivi",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n2byihgv2t2h",
+     "cid": "bafyreib65u7olsnf7o7ttugz7h5ai5ibb4e35ddhpr5nxohwxhzrq4kivi"
+    },
+    "at": "2026-11-14T17:09:51.474Z",
+    "media": "asset-card"
+   }
+  },
+  "2026-11-14-digest": {
+   "x": {
+    "id": "2121717543672959301",
+    "at": "2026-11-14T21:30:56.913Z",
+    "media": "daily-board"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n2ch3f3o2q2v",
+    "cid": "bafyreidalujegfazx3v4l5yssy7ck7r4lyegq733ql742ob6l7balsbv7y",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n2ch3f3o2q2v",
+     "cid": "bafyreidalujegfazx3v4l5yssy7ck7r4lyegq733ql742ob6l7balsbv7y"
+    },
+    "at": "2026-11-14T21:30:58.289Z",
+    "media": "daily-board"
+   }
+  },
+  "2026-11-14-explainer-ghawar-oil": {
+   "x": {
+    "id": "2121919777459384362",
+    "at": "2026-11-15T10:54:33.185Z",
+    "media": "asset-card"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n2dtydarya2v",
+    "cid": "bafyreih7kbn6zew6qlq2g3bu45rn4owdi6kzxauptt6rwzl6ix7szkevcm",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n2dtydarya2v",
+     "cid": "bafyreih7kbn6zew6qlq2g3bu45rn4owdi6kzxauptt6rwzl6ix7szkevcm"
+    },
+    "at": "2026-11-15T10:54:34.836Z",
+    "media": "asset-card"
+   }
+  },
+  "2026-11-15-digest": {
+   "x": {
+    "id": "2122022572145393736",
+    "at": "2026-11-15T17:43:01.380Z",
+    "media": "daily-board"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n2eksqff3j2j",
+    "cid": "bafyreie2cmjbqfw77ozuarx2i6toupyvgiorpse3jmnoi77nfyqltq3ddy",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n2eksqff3j2j",
+     "cid": "bafyreie2cmjbqfw77ozuarx2i6toupyvgiorpse3jmnoi77nfyqltq3ddy"
+    },
+    "at": "2026-11-15T17:43:03.312Z",
+    "media": "daily-board"
+   }
+  },
+  "2026-11-15-explainer-suez-canal": {
+   "x": {
+    "id": "2122099750396637501",
+    "at": "2026-11-15T22:49:41.993Z"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n2f3x56zbo2j",
+    "cid": "bafyreihzdjawz35bqnm4jc3jjgynrc3zxr67bto7xires5xpbh7nbchn2u",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n2f3x56zbo2j",
+     "cid": "bafyreihzdjawz35bqnm4jc3jjgynrc3zxr67bto7xires5xpbh7nbchn2u"
+    },
+    "at": "2026-11-15T22:49:43.835Z"
+   }
+  },
+  "2026-11-16-digest": {
+   "x": {
+    "id": "2122281941215175081",
+    "at": "2026-11-16T10:53:39.741Z",
+    "media": "daily-board"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n2gefnzqzo2f",
+    "cid": "bafyreihoqwnzmpbtmj2y5xnk7gczntux6wder2omyvg3usbvz3tqe5u2ii",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n2gefnzqzo2f",
+     "cid": "bafyreihoqwnzmpbtmj2y5xnk7gczntux6wder2omyvg3usbvz3tqe5u2ii"
+    },
+    "at": "2026-11-16T10:53:40.935Z",
+    "media": "daily-board"
+   }
+  },
+  "2026-11-16-chart-fuel-weekly": {
+   "x": {
+    "id": "2122435171211485360",
+    "at": "2026-11-16T21:02:32.608Z",
+    "media": "chart"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n2hgggq2r62v",
+    "cid": "bafyreigewesbns7hldgodqkz2uicrvgy4ynpdshl7kgx6j7aqeihzvpmui",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n2hgggq2r62v",
+     "cid": "bafyreigewesbns7hldgodqkz2uicrvgy4ynpdshl7kgx6j7aqeihzvpmui"
+    },
+    "at": "2026-11-16T21:02:34.744Z",
+    "media": "chart"
+   }
+  },
+  "2026-11-17-digest": {
+   "x": {
+    "id": "2122645787733881268",
+    "at": "2026-11-17T10:59:27.500Z",
+    "media": "daily-board"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n2iv6xa3fv23",
+    "cid": "bafyreiehojqtqqi56luibsscg4kdqh3ary6gzcwgubmqtkjp3ve2yxj2la",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n2iv6xa3fv23",
+     "cid": "bafyreiehojqtqqi56luibsscg4kdqh3ary6gzcwgubmqtkjp3ve2yxj2la"
+    },
+    "at": "2026-11-17T10:59:29.527Z",
+    "media": "daily-board"
+   }
+  },
+  "2026-11-17-event-tanker-on-phoenix": {
+   "x": {
+    "id": "2122779698707263785",
+    "at": "2026-11-17T19:51:34.374Z",
+    "media": "locator-card"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n2jswh5qrl23",
+    "cid": "bafyreicziv3xkbjdv2v76koxdflr3qj3lyratosujjua5wwb4owinbzqj4",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n2jswh5qrl23",
+     "cid": "bafyreicziv3xkbjdv2v76koxdflr3qj3lyratosujjua5wwb4owinbzqj4"
+    },
+    "at": "2026-11-17T19:51:36.764Z",
+    "media": "locator-card"
+   }
+  },
+  "2026-11-17-explainer-bab-el-mandeb": {
+   "x": {
+    "id": "2123006564659257378",
+    "at": "2026-11-18T10:53:03.465Z",
+    "media": "asset-card"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n2lfcgmrfa2d",
+    "cid": "bafyreicevzgbs4yzjpxafhfyca2c45um5kfwqfw47ggddehtnlk6kvrpdu",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n2lfcgmrfa2d",
+     "cid": "bafyreicevzgbs4yzjpxafhfyca2c45um5kfwqfw47ggddehtnlk6kvrpdu"
+    },
+    "at": "2026-11-18T10:53:05.447Z",
+    "media": "asset-card"
+   }
+  },
+  "2026-11-18-digest": {
+   "x": {
+    "id": "2123135303443677594",
+    "at": "2026-11-18T19:24:37.148Z",
+    "media": "daily-board"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n2mbv6cawn2v",
+    "cid": "bafyreifht47piwhkwyjj3ps5kmcxveri65m3hp436ujspyfigm35vd5ose",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n2mbv6cawn2v",
+     "cid": "bafyreifht47piwhkwyjj3ps5kmcxveri65m3hp436ujspyfigm35vd5ose"
+    },
+    "at": "2026-11-18T19:24:39.230Z",
+    "media": "daily-board"
+   }
+  },
+  "2026-11-18-explainer-strait-of-hormuz": {
+   "x": {
+    "id": "2123368910036844729",
+    "at": "2026-11-19T10:52:53.299Z",
+    "media": "asset-card"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n2nvr2mg4m2u",
+    "cid": "bafyreihr3xwrad4tonsxoyoepngp3vsufkp4sjggly64ulqmd4msridmji",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n2nvr2mg4m2u",
+     "cid": "bafyreihr3xwrad4tonsxoyoepngp3vsufkp4sjggly64ulqmd4msridmji"
+    },
+    "at": "2026-11-19T10:52:55.471Z",
+    "media": "asset-card"
+   }
+  },
+  "2026-11-19-digest": {
+   "x": {
+    "id": "2123499055531917807",
+    "at": "2026-11-19T19:30:02.401Z",
+    "media": "daily-board"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n2osnrxovz2k",
+    "cid": "bafyreihkxwm5aeatqy23pawbiuhiojwy5xfqhrtvvbfmkadfkizf7qiesi",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n2osnrxovz2k",
+     "cid": "bafyreihkxwm5aeatqy23pawbiuhiojwy5xfqhrtvvbfmkadfkizf7qiesi"
+    },
+    "at": "2026-11-19T19:30:04.916Z",
+    "media": "daily-board"
+   }
+  },
+  "2026-11-19-chart-chokepoints-weekly": {
+   "x": {
+    "id": "2123732188520706138",
+    "at": "2026-11-20T10:56:25.658Z",
+    "media": "chart"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n2qggbsp4l23",
+    "cid": "bafyreih7hpzwlflxzc2wvw7w74u5cp5sx4h4wgoomo4wsnboxk4rk7yroa",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n2qggbsp4l23",
+     "cid": "bafyreih7hpzwlflxzc2wvw7w74u5cp5sx4h4wgoomo4wsnboxk4rk7yroa"
+    },
+    "at": "2026-11-20T10:56:26.887Z",
+    "media": "chart"
+   }
+  },
+  "2026-11-20-digest": {
+   "x": {
+    "id": "2123855618809200896",
+    "at": "2026-11-20T19:06:53.741Z",
+    "media": "daily-board"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n2rbtcpxz42s",
+    "cid": "bafyreiemuil324gumfpyus6dcm4m2uvqrvpiboozn2wqnh4kot2rwsfln4",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n2rbtcpxz42s",
+     "cid": "bafyreiemuil324gumfpyus6dcm4m2uvqrvpiboozn2wqnh4kot2rwsfln4"
+    },
+    "at": "2026-11-20T19:06:55.324Z",
+    "media": "daily-board"
+   }
+  },
+  "2026-11-20-explainer-riyadh-refinery": {
+   "x": {
+    "id": "2124094100764766458",
+    "at": "2026-11-21T10:54:32.306Z",
+    "media": "asset-card"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n2swrtrx7e23",
+    "cid": "bafyreifhdz5bq5reihybyn5cp4bmhiuknmzo65oxjg22urkvpfmd3yi52u",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n2swrtrx7e23",
+     "cid": "bafyreifhdz5bq5reihybyn5cp4bmhiuknmzo65oxjg22urkvpfmd3yi52u"
+    },
+    "at": "2026-11-21T10:54:34.273Z",
+    "media": "asset-card"
+   }
+  },
+  "2026-11-21-digest": {
+   "x": {
+    "id": "2124200749240656320",
+    "at": "2026-11-21T17:58:19.211Z",
+    "media": "daily-board"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n2tohmu4k72j",
+    "cid": "bafyreibxkyh46zlykxmiv3w3do5asi3xwu4bsbrehzlnz75wpdtjdw3iau",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n2tohmu4k72j",
+     "cid": "bafyreibxkyh46zlykxmiv3w3do5asi3xwu4bsbrehzlnz75wpdtjdw3iau"
+    },
+    "at": "2026-11-21T17:58:21.333Z",
+    "media": "daily-board"
+   }
+  },
+  "2026-11-21-explainer-east-west-pipeline": {
+   "x": {
+    "id": "2124281223614714338",
+    "at": "2026-11-21T23:18:05.889Z",
+    "media": "asset-card"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n2uadgmu7d2o",
+    "cid": "bafyreiawlx7my6kpouqvoyvlhpjw4dj6eqk7wmngmrtqsj7ztdjko5sg6u",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n2uadgmu7d2o",
+     "cid": "bafyreiawlx7my6kpouqvoyvlhpjw4dj6eqk7wmngmrtqsj7ztdjko5sg6u"
+    },
+    "at": "2026-11-21T23:18:07.829Z",
+    "media": "asset-card"
+   }
+  },
+  "2026-11-22-digest": {
+   "x": {
+    "id": "2124457267978293348",
+    "at": "2026-11-22T10:57:38.069Z",
+    "media": "daily-board"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n2vhgbufwf23",
+    "cid": "bafyreib5xipvzshtau2rpomn7hqkr2hrokafjrmgfwoja5d5ijxfw5by44",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n2vhgbufwf23",
+     "cid": "bafyreib5xipvzshtau2rpomn7hqkr2hrokafjrmgfwoja5d5ijxfw5by44"
+    },
+    "at": "2026-11-22T10:57:39.613Z",
+    "media": "daily-board"
+   }
+  },
+  "2026-11-22-event-kharg-tanker-convoy": {
+   "x": {
+    "id": "2124571401197654462",
+    "at": "2026-11-22T18:31:09.556Z",
+    "media": "locator-card"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n2warbkhz32j",
+    "cid": "bafyreihym4bloyoqdyzbyhrqufpedfhucne76qmad6izsfgzwtmekwcusm",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n2warbkhz32j",
+     "cid": "bafyreihym4bloyoqdyzbyhrqufpedfhucne76qmad6izsfgzwtmekwcusm"
+    },
+    "at": "2026-11-22T18:31:11.839Z",
+    "media": "locator-card"
+   }
+  },
+  "2026-11-22-explainer-cpc-pipeline": {
+   "x": {
+    "id": "2124819350775377938",
+    "at": "2026-11-23T10:56:25.412Z",
+    "media": "asset-card"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n2xxt2gkam2o",
+    "cid": "bafyreibzewl75kdxuv3xohhyztcaf4rtg427ul7u464vs4e2hqdhjvkntu",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n2xxt2gkam2o",
+     "cid": "bafyreibzewl75kdxuv3xohhyztcaf4rtg427ul7u464vs4e2hqdhjvkntu"
+    },
+    "at": "2026-11-23T10:56:27.221Z",
+    "media": "asset-card"
+   }
+  },
+  "2026-11-23-digest": {
+   "x": {
+    "id": "2124996304178729295",
+    "at": "2026-11-23T22:39:34.484Z",
+    "media": "daily-board"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n2z74eubz723",
+    "cid": "bafyreiag4vderla3rkwbt2v4oxvpswtvray4rkmf5wncfbe4nefj4jxwzm",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n2z74eubz723",
+     "cid": "bafyreiag4vderla3rkwbt2v4oxvpswtvray4rkmf5wncfbe4nefj4jxwzm"
+    },
+    "at": "2026-11-23T22:39:36.199Z",
+    "media": "daily-board"
+   }
+  },
+  "2026-11-23-chart-fuel-weekly": {
+   "x": {
+    "id": "2125182432190058579",
+    "at": "2026-11-24T10:59:10.702Z",
+    "media": "chart"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n32iguzugf22",
+    "cid": "bafyreid5g2xteaind7x4awu2dksrmjjmoos34j5u4xgevctn76dqdrlq5m",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n32iguzugf22",
+     "cid": "bafyreid5g2xteaind7x4awu2dksrmjjmoos34j5u4xgevctn76dqdrlq5m"
+    },
+    "at": "2026-11-24T10:59:11.971Z",
+    "media": "chart"
+   }
+  },
+  "2026-11-24-digest": {
+   "x": {
+    "id": "2125336783953285288",
+    "at": "2026-11-24T21:12:31.029Z",
+    "media": "daily-board"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n33kpmzrpu22",
+    "cid": "bafyreifvbvhxmghqdtxzmzl5c4ozp45yaji5tm527o3fi3pnjxipdhcb3u",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n33kpmzrpu22",
+     "cid": "bafyreifvbvhxmghqdtxzmzl5c4ozp45yaji5tm527o3fi3pnjxipdhcb3u"
+    },
+    "at": "2026-11-24T21:12:32.927Z",
+    "media": "daily-board"
+   }
+  },
+  "2026-11-24-explainer-moscow-refinery": {
+   "x": {
+    "id": "2125544375639761331",
+    "at": "2026-11-25T10:57:24.744Z",
+    "media": "asset-card"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n34ysngnk422",
+    "cid": "bafyreial777d4qiypnjhdpvb7tiuipcl2bhry7sfbrv37yaumpf6ad4lde",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n34ysngnk422",
+     "cid": "bafyreial777d4qiypnjhdpvb7tiuipcl2bhry7sfbrv37yaumpf6ad4lde"
+    },
+    "at": "2026-11-25T10:57:25.959Z",
+    "media": "asset-card"
+   }
+  },
+  "2026-11-25-digest": {
+   "x": {
+    "id": "2125688169446445065",
+    "at": "2026-11-25T20:28:47.840Z",
+    "media": "daily-board"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n35yqeyes724",
+    "cid": "bafyreicjkjzechaky6zcirwrk5lrttfqeugimqu6rw23bbvbv4ybjiutw4",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n35yqeyes724",
+     "cid": "bafyreicjkjzechaky6zcirwrk5lrttfqeugimqu6rw23bbvbv4ybjiutw4"
+    },
+    "at": "2026-11-25T20:28:49.870Z",
+    "media": "daily-board"
+   }
+  },
+  "2026-11-25-explainer-samref-refinery": {
+   "x": {
+    "id": "2125906207982354534",
+    "at": "2026-11-26T10:55:12.286Z",
+    "media": "asset-card"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n37j5muy4g2n",
+    "cid": "bafyreicwmt57x64pddbiz4pxp2jvy4ygh3uriprit37jr7437xix5oqmo4",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n37j5muy4g2n",
+     "cid": "bafyreicwmt57x64pddbiz4pxp2jvy4ygh3uriprit37jr7437xix5oqmo4"
+    },
+    "at": "2026-11-26T10:55:15.716Z",
+    "media": "asset-card"
+   }
+  },
+  "2026-11-26-digest": {
+   "x": {
+    "id": "2126046273975591236",
+    "at": "2026-11-26T20:11:46.594Z",
+    "media": "daily-board"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n3aiaulmwd2e",
+    "cid": "bafyreifpjitpky35y4thpaazr7w3kur67lyvf3amz2jv3bo2df7eols6j4",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n3aiaulmwd2e",
+     "cid": "bafyreifpjitpky35y4thpaazr7w3kur67lyvf3amz2jv3bo2df7eols6j4"
+    },
+    "at": "2026-11-26T20:11:48.766Z",
+    "media": "daily-board"
+   }
+  },
+  "2026-11-26-chart-chokepoints-weekly": {
+   "x": {
+    "id": "2126268978439868472",
+    "at": "2026-11-27T10:56:43.518Z",
+    "media": "chart"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n3bzpbchph2v",
+    "cid": "bafyreieafdxkolretefmoar5xruxup3gmva3muypwo77nzru2zmv4bpenu",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n3bzpbchph2v",
+     "cid": "bafyreieafdxkolretefmoar5xruxup3gmva3muypwo77nzru2zmv4bpenu"
+    },
+    "at": "2026-11-27T10:56:45.108Z",
+    "media": "chart"
+   }
+  },
+  "2026-11-27-digest": {
+   "x": {
+    "id": "2126405175351165434",
+    "at": "2026-11-27T19:57:55.381Z",
+    "media": "daily-board"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n3cxwz566r2v",
+    "cid": "bafyreiddmtvdbytmn5c22q36yfmfflox4tn73mdyxiceng6mxzt2bi6yqe",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n3cxwz566r2v",
+     "cid": "bafyreiddmtvdbytmn5c22q36yfmfflox4tn73mdyxiceng6mxzt2bi6yqe"
+    },
+    "at": "2026-11-27T19:57:57.290Z",
+    "media": "daily-board"
+   }
+  },
+  "2026-11-27-explainer-jazan-refinery": {
+   "x": {
+    "id": "2126632261508288531",
+    "at": "2026-11-28T11:00:16.958Z",
+    "media": "asset-card"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n3ekejz6vm2i",
+    "cid": "bafyreien6qrvpap7nyczpt2ti7utpntjbvly6p42cbd55q7rmbgpehd5fe",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n3ekejz6vm2i",
+     "cid": "bafyreien6qrvpap7nyczpt2ti7utpntjbvly6p42cbd55q7rmbgpehd5fe"
+    },
+    "at": "2026-11-28T11:00:18.178Z",
+    "media": "asset-card"
+   }
+  },
+  "2026-11-28-digest": {
+   "x": {
+    "id": "2126752523101036931",
+    "at": "2026-11-28T18:58:09.530Z",
+    "media": "daily-board"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n3ff32x63s2v",
+    "cid": "bafyreihmphqqys6mbgw5khjxn64pq7vtswhs6v5xceuzhs5oh6xawymsc4",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n3ff32x63s2v",
+     "cid": "bafyreihmphqqys6mbgw5khjxn64pq7vtswhs6v5xceuzhs5oh6xawymsc4"
+    },
+    "at": "2026-11-28T18:58:11.390Z",
+    "media": "daily-board"
+   }
+  },
+  "2026-11-28-explainer-abqaiq-processing-plant": {
+   "x": {
+    "id": "2126993856764023043",
+    "at": "2026-11-29T10:57:07.958Z",
+    "media": "asset-card"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n3h2nxxurz2x",
+    "cid": "bafyreibgiwafk3wkdh6ybw4bhmhy2urmqf6e3c7ydmfigm7bzxfsjnftfm",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n3h2nxxurz2x",
+     "cid": "bafyreibgiwafk3wkdh6ybw4bhmhy2urmqf6e3c7ydmfigm7bzxfsjnftfm"
+    },
+    "at": "2026-11-29T10:57:14.160Z",
+    "media": "asset-card"
+   }
+  },
+  "2026-11-29-digest": {
+   "x": {
+    "id": "2127119108944572551",
+    "at": "2026-11-29T19:14:50.427Z",
+    "media": "daily-board"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n3hwhtcsq32q",
+    "cid": "bafyreiemu3mrzufzyawjx6h4roryouu6epa6gvjcjjxu47qf4emvqdpnqm",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n3hwhtcsq32q",
+     "cid": "bafyreiemu3mrzufzyawjx6h4roryouu6epa6gvjcjjxu47qf4emvqdpnqm"
+    },
+    "at": "2026-11-29T19:14:52.903Z",
+    "media": "daily-board"
+   }
+  },
+  "2026-11-29-explainer-ras-al-juaymah-terminal": {
+   "x": {
+    "id": "2127356388066177474",
+    "at": "2026-11-30T10:57:42.175Z",
+    "media": "asset-card"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n3jl5rwmxg2w",
+    "cid": "bafyreicncmxvliyichgvcjwa2s5qoscvnzxs7jgfogivagfkow3sof5dam",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n3jl5rwmxg2w",
+     "cid": "bafyreicncmxvliyichgvcjwa2s5qoscvnzxs7jgfogivagfkow3sof5dam"
+    },
+    "at": "2026-11-30T10:57:44.252Z",
+    "media": "asset-card"
+   }
+  },
+  "2026-11-30-digest": {
+   "x": {
+    "id": "2127718823294074926",
+    "at": "2026-12-01T10:57:53.431Z",
+    "media": "daily-board"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n3m3mzzmlt2d",
+    "cid": "bafyreig53a2ricagri24qpjfevwzfnvvr43crzzw4633fj5asvegb2l6ki",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n3m3mzzmlt2d",
+     "cid": "bafyreig53a2ricagri24qpjfevwzfnvvr43crzzw4633fj5asvegb2l6ki"
+    },
+    "at": "2026-12-01T10:57:55.379Z",
+    "media": "daily-board"
+   }
+  },
+  "2026-12-01-digest": {
+   "x": {
+    "id": "2128081412318507257",
+    "at": "2026-12-02T10:58:41.405Z",
+    "media": "daily-board"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n3om5f2sx72v",
+    "cid": "bafyreihtmpu27vlogmyklquuc5w6rzkgvzfybrz4ou2gwux3re4cdiezji",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n3om5f2sx72v",
+     "cid": "bafyreihtmpu27vlogmyklquuc5w6rzkgvzfybrz4ou2gwux3re4cdiezji"
+    },
+    "at": "2026-12-02T10:58:43.125Z",
+    "media": "daily-board"
+   }
+  },
+  "2026-12-02-digest": {
+   "x": {
+    "id": "2128443033553117362",
+    "at": "2026-12-03T10:55:38.657Z",
+    "media": "daily-board"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n3r4gubxhv2e",
+    "cid": "bafyreid5cwss2nkmsklodngw5yzyvew5o2cb7rnegaokcadt7dlpeojihu",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n3r4gubxhv2e",
+     "cid": "bafyreid5cwss2nkmsklodngw5yzyvew5o2cb7rnegaokcadt7dlpeojihu"
+    },
+    "at": "2026-12-03T10:55:40.488Z",
+    "media": "daily-board"
+   }
+  },
+  "2026-12-02-explainer-bab-el-mandeb": {
+   "x": {
+    "id": "2128481500609806577",
+    "at": "2026-12-03T13:28:29.862Z"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n3rey74ejq2f",
+    "cid": "bafyreiblvhrecwdr3ox4kqeylavet2cucebkhta4tyicwd4olnn224bng4",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n3rey74ejq2f",
+     "cid": "bafyreiblvhrecwdr3ox4kqeylavet2cucebkhta4tyicwd4olnn224bng4"
+    },
+    "at": "2026-12-03T13:28:31.566Z"
+   }
+  },
+  "2026-12-03-digest": {
+   "x": {
+    "id": "2128806147620819224",
+    "at": "2026-12-04T10:58:31.760Z",
+    "media": "daily-board"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n3tn2wt7c42f",
+    "cid": "bafyreigs5dvmhlf2c6rkjccr2wiornyvcbsjal57dqug3w5wj4432kevmq",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n3tn2wt7c42f",
+     "cid": "bafyreigs5dvmhlf2c6rkjccr2wiornyvcbsjal57dqug3w5wj4432kevmq"
+    },
+    "at": "2026-12-04T10:58:33.624Z",
+    "media": "daily-board"
+   }
+  },
+  "2026-12-03-chart-chokepoints-weekly": {
+   "x": {
+    "id": "2128938310756409590",
+    "at": "2026-12-04T19:43:41.915Z",
+    "media": "chart"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n3ukfzadq52p",
+    "cid": "bafyreihjqe4epmoit5gdoepxglucurarycec7xabi5k4kit4wlwwhabrs4",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n3ukfzadq52p",
+     "cid": "bafyreihjqe4epmoit5gdoepxglucurarycec7xabi5k4kit4wlwwhabrs4"
+    },
+    "at": "2026-12-04T19:43:43.647Z",
+    "media": "chart"
+   }
+  },
+  "2026-12-04-digest": {
+   "x": {
+    "id": "2129167345989882339",
+    "at": "2026-12-05T10:53:48.191Z",
+    "media": "daily-board"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n3wzchwuc72e",
+    "cid": "bafyreigplny7v7rhgsvenahzfalcqm6pw33t66nszxlopudu4avdo4qiau",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n3wzchwuc72e",
+     "cid": "bafyreigplny7v7rhgsvenahzfalcqm6pw33t66nszxlopudu4avdo4qiau"
+    },
+    "at": "2026-12-05T19:15:30.489Z",
+    "media": "daily-board"
+   }
+  },
+  "2026-12-05-digest": {
+   "x": {
+    "id": "2129530574981169270",
+    "at": "2026-12-06T10:57:08.779Z",
+    "media": "daily-board"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n3ynwckfva2a",
+    "cid": "bafyreihqxahuh2xqz2ltd5fpkevp3xabty6ml5expe6nnbrfqb5kgrjcny",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n3ynwckfva2a",
+     "cid": "bafyreihqxahuh2xqz2ltd5fpkevp3xabty6ml5expe6nnbrfqb5kgrjcny"
+    },
+    "at": "2026-12-06T10:57:10.610Z",
+    "media": "daily-board"
+   }
+  },
+  "2026-12-06-digest": {
+   "x": {
+    "id": "2129656368944587113",
+    "at": "2026-12-06T19:17:00.373Z",
+    "media": "daily-board"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n3zju4z5l22f",
+    "cid": "bafyreib2wjtwhlcqcw7soyjyvxghqh3dnkwvwd4xg45jkuv26o6oysc7hy",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n3zju4z5l22f",
+     "cid": "bafyreib2wjtwhlcqcw7soyjyvxghqh3dnkwvwd4xg45jkuv26o6oysc7hy"
+    },
+    "at": "2026-12-06T19:17:01.751Z",
+    "media": "daily-board"
+   }
+  },
+  "2026-12-06-explainer-mina-abdullah-refinery": {
+   "x": {
+    "id": "2129892457068253545",
+    "at": "2026-12-07T10:55:08.153Z",
+    "media": "asset-card"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n436bn6khh2e",
+    "cid": "bafyreigj3aghp2fmh36ujcsje5a73xxdczwhqa4bctlqwbspfad5eb5rmi",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n436bn6khh2e",
+     "cid": "bafyreigj3aghp2fmh36ujcsje5a73xxdczwhqa4bctlqwbspfad5eb5rmi"
+    },
+    "at": "2026-12-07T10:55:10.118Z",
+    "media": "asset-card"
+   }
+  },
+  "2026-12-07-digest": {
+   "x": {
+    "id": "2130256211375526382",
+    "at": "2026-12-08T11:00:33.910Z",
+    "media": "daily-board"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n45p2b3rtc2e",
+    "cid": "bafyreieryuc5saruls2gjvaemqsfb522i2ffmafky55w342dgmeq7teq4i",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n45p2b3rtc2e",
+     "cid": "bafyreieryuc5saruls2gjvaemqsfb522i2ffmafky55w342dgmeq7teq4i"
+    },
+    "at": "2026-12-08T11:00:35.673Z",
+    "media": "daily-board"
+   }
+  },
+  "2026-12-07-explainer-east-west-pipeline": {
+   "x": {
+    "id": "2130428502058934591",
+    "at": "2026-12-08T22:25:11.269Z",
+    "media": "asset-card"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n46vchg7fc2a",
+    "cid": "bafyreifnnjmecbc3tz4y7h3sapakhlbee6z3c6eibxonjpr7nwu36e3pmm",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n46vchg7fc2a",
+     "cid": "bafyreifnnjmecbc3tz4y7h3sapakhlbee6z3c6eibxonjpr7nwu36e3pmm"
+    },
+    "at": "2026-12-08T22:25:12.757Z",
+    "media": "asset-card"
+   }
+  },
+  "2026-12-08-digest": {
+   "x": {
+    "id": "2130616733387862244",
+    "at": "2026-12-09T10:53:09.163Z",
+    "media": "daily-board"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n4a73wn3h72e",
+    "cid": "bafyreiel7idcdb5tnlr6yrusjpvk2g7pnuqek5sbgjoe3gc4xo7abe22mi",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n4a73wn3h72e",
+     "cid": "bafyreiel7idcdb5tnlr6yrusjpvk2g7pnuqek5sbgjoe3gc4xo7abe22mi"
+    },
+    "at": "2026-12-09T10:53:10.906Z",
+    "media": "daily-board"
+   }
+  },
+  "2026-12-09-digest": {
+   "x": {
+    "id": "2130980116566245553",
+    "at": "2026-12-10T10:57:06.345Z",
+    "media": "daily-board"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n4cprwbhn72f",
+    "cid": "bafyreihskf2w6mvqujj4cypkl27w2efgmsjuhdkls2tgeopkvjmaaxnqee",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n4cprwbhn72f",
+     "cid": "bafyreihskf2w6mvqujj4cypkl27w2efgmsjuhdkls2tgeopkvjmaaxnqee"
+    },
+    "at": "2026-12-10T10:57:08.088Z",
+    "media": "daily-board"
+   }
+  },
+  "2026-12-10-digest": {
+   "x": {
+    "id": "2131344424508506363",
+    "at": "2026-12-11T11:04:44.154Z",
+    "media": "daily-board"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n4faoi5v232a",
+    "cid": "bafyreigeza274ankpldrflznvq3tveebhfq25tlluw2l2lmuk537ghxgem",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n4faoi5v232a",
+     "cid": "bafyreigeza274ankpldrflznvq3tveebhfq25tlluw2l2lmuk537ghxgem"
+    },
+    "at": "2026-12-11T11:04:45.728Z",
+    "media": "daily-board"
+   }
+  },
+  "2026-12-11-digest": {
+   "x": {
+    "id": "2131701436069073315",
+    "at": "2026-12-12T10:43:22.340Z",
+    "media": "daily-board"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n4hpx7kfk222",
+    "cid": "bafyreiedgn77bgn4koidcfn5eelranbw6lvzboiaau4jhu7wzibw3lqyki",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n4hpx7kfk222",
+     "cid": "bafyreiedgn77bgn4koidcfn5eelranbw6lvzboiaau4jhu7wzibw3lqyki"
+    },
+    "at": "2026-12-12T10:43:24.336Z",
+    "media": "daily-board"
+   }
+  },
+  "2026-12-12-digest": {
+   "x": {
+    "id": "2132063465103610112",
+    "at": "2026-12-13T10:41:56.878Z",
+    "media": "daily-board"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n4kadkulxx22",
+    "cid": "bafyreidloy2bodcf22ucpwyyx2xponepjpnlqhlw2dsol2y4cvkkxwovoq",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n4kadkulxx22",
+     "cid": "bafyreidloy2bodcf22ucpwyyx2xponepjpnlqhlw2dsol2y4cvkkxwovoq"
+    },
+    "at": "2026-12-13T10:41:58.196Z",
+    "media": "daily-board"
+   }
+  },
+  "2026-12-13-digest": {
+   "x": {
+    "id": "2132426296504524892",
+    "at": "2026-12-14T10:43:42.505Z",
+    "media": "daily-board"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n4mqvnh67l22",
+    "cid": "bafyreicgkzvdblvlzea5a2lvrlmrh4rhu7xwzscox65jb2toqkoji2tfhi",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n4mqvnh67l22",
+     "cid": "bafyreicgkzvdblvlzea5a2lvrlmrh4rhu7xwzscox65jb2toqkoji2tfhi"
+    },
+    "at": "2026-12-14T10:43:44.394Z",
+    "media": "daily-board"
+   }
+  },
+  "2026-12-14-digest": {
+   "x": {
+    "id": "2132789625261375750",
+    "at": "2026-12-15T10:47:26.864Z",
+    "media": "daily-board"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n4pblawvxn2n",
+    "cid": "bafyreifnhn7j4srrgrivhjovzm5ytd5v5zzssbv52ribww6ru6e6m2jxva",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n4pblawvxn2n",
+     "cid": "bafyreifnhn7j4srrgrivhjovzm5ytd5v5zzssbv52ribww6ru6e6m2jxva"
+    },
+    "at": "2026-12-15T10:47:28.743Z",
+    "media": "daily-board"
+   }
+  },
+  "2026-12-15-digest": {
+   "x": {
+    "id": "2133150909764940248",
+    "at": "2026-12-16T10:43:03.806Z",
+    "media": "daily-board"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n4rrsdaxi72x",
+    "cid": "bafyreid6kwssvtjcq5sk3mvkdq2smfslyvd2kmzwmfhmh4rz42pus4raau",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n4rrsdaxi72x",
+     "cid": "bafyreid6kwssvtjcq5sk3mvkdq2smfslyvd2kmzwmfhmh4rz42pus4raau"
+    },
+    "at": "2026-12-16T10:43:05.347Z",
+    "media": "daily-board"
+   }
+  },
+  "2026-12-15-chart-hormuz-bypass": {
+   "x": {
+    "id": "2133295606529667563",
+    "at": "2026-12-16T20:18:02.192Z",
+    "media": "chart"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n4srwhoccm2m",
+    "cid": "bafyreiaevgjgnr6hsnr5h6cwv5xb4bnwigq7trbrm5ep3wbajmrwsvstfe",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n4srwhoccm2m",
+     "cid": "bafyreiaevgjgnr6hsnr5h6cwv5xb4bnwigq7trbrm5ep3wbajmrwsvstfe"
+    },
+    "at": "2026-12-16T20:18:03.471Z",
+    "media": "chart"
+   }
+  },
+  "2026-12-16-digest": {
+   "x": {
+    "id": "2133514047488245926",
+    "at": "2026-12-17T10:46:02.572Z",
+    "media": "daily-board"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n4ucglgek525",
+    "cid": "bafyreiagmhoqg7fj25bnq667sf63eyjf74cxdrj7a4xr5qsgnv5p4ad4ha",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n4ucglgek525",
+     "cid": "bafyreiagmhoqg7fj25bnq667sf63eyjf74cxdrj7a4xr5qsgnv5p4ad4ha"
+    },
+    "at": "2026-12-17T10:46:04.377Z",
+    "media": "daily-board"
+   }
+  },
+  "2026-12-16-explainer-riyadh-refinery": {
+   "x": {
+    "id": "2133611594487586992",
+    "at": "2026-12-17T17:13:39.599Z",
+    "media": "asset-card"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n4uy3p27dl2v",
+    "cid": "bafyreiej7ypiolhwmhxun2rrewiwrqxudojhqg6evlgvqx5uschk6d32he",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n4uy3p27dl2v",
+     "cid": "bafyreiej7ypiolhwmhxun2rrewiwrqxudojhqg6evlgvqx5uschk6d32he"
+    },
+    "at": "2026-12-17T17:13:41.478Z",
+    "media": "asset-card"
+   }
+  },
+  "2026-12-17-digest": {
+   "x": {
+    "id": "2133672620902015340",
+    "at": "2026-12-17T21:16:09.447Z",
+    "media": "daily-board"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n4vfncu6q424",
+    "cid": "bafyreihc4f3wjfhctebaebaloi2xk5ofrmuis45tg7k5i3qh5mvkanshse",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n4vfncu6q424",
+     "cid": "bafyreihc4f3wjfhctebaebaloi2xk5ofrmuis45tg7k5i3qh5mvkanshse"
+    },
+    "at": "2026-12-17T21:16:10.725Z",
+    "media": "daily-board"
+   }
+  },
+  "2026-12-17-chart-chokepoints-weekly": {
+   "x": {
+    "id": "2133876280152187377",
+    "at": "2026-12-18T10:45:25.549Z",
+    "media": "chart"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n4wsuffxzc2x",
+    "cid": "bafyreifibtif5oehart3gfmnsqgaxdakhtkbdz7sker3qgtl3zx5kj2qhe",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n4wsuffxzc2x",
+     "cid": "bafyreifibtif5oehart3gfmnsqgaxdakhtkbdz7sker3qgtl3zx5kj2qhe"
+    },
+    "at": "2026-12-18T10:45:27.180Z",
+    "media": "chart"
+   }
+  },
+  "2026-12-18-digest": {
+   "x": {
+    "id": "2133967275896066170",
+    "at": "2026-12-18T16:47:00.713Z",
+    "media": "daily-board"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n4xh2xkn2t24",
+    "cid": "bafyreihktx7smzlel6uhi3ajpcei2p4zugvk6m34riqa65gzn7xkpftz5i",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n4xh2xkn2t24",
+     "cid": "bafyreihktx7smzlel6uhi3ajpcei2p4zugvk6m34riqa65gzn7xkpftz5i"
+    },
+    "at": "2026-12-18T16:47:02.404Z",
+    "media": "daily-board"
+   }
+  },
+  "2026-12-18-explainer-basra-oil-terminal": {
+   "x": {
+    "id": "2134033395411771656",
+    "at": "2026-12-18T21:09:44.767Z",
+    "media": "asset-card"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n4xvqrcfot2p",
+    "cid": "bafyreihkdk4ltngvgpxrodgeb4huhxqgfghcllsyeu6vnsyaov762dpvg4",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n4xvqrcfot2p",
+     "cid": "bafyreihkdk4ltngvgpxrodgeb4huhxqgfghcllsyeu6vnsyaov762dpvg4"
+    },
+    "at": "2026-12-18T21:09:46.630Z",
+    "media": "asset-card"
+   }
+  },
+  "2026-12-19-digest": {
+   "x": {
+    "id": "2134239017206223134",
+    "at": "2026-12-19T10:46:48.862Z",
+    "media": "daily-board"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n4zdfsocem2n",
+    "cid": "bafyreifrabg3kesx2uqymf4keqo5tled6dwbndi52jozsb53btnkfijrym",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n4zdfsocem2n",
+     "cid": "bafyreifrabg3kesx2uqymf4keqo5tled6dwbndi52jozsb53btnkfijrym"
+    },
+    "at": "2026-12-19T10:46:50.792Z",
+    "media": "daily-board"
+   }
+  },
+  "2026-12-19-explainer-abqaiq-processing-plant": {
+   "x": {
+    "id": "2134316525133627439",
+    "at": "2026-12-19T15:54:48.170Z",
+    "media": "asset-card"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n4zumk2pan2m",
+    "cid": "bafyreie7ox3lyqulirfbs7vkuvi7uuygo4fkap3tu6nqhwyjjiacasljai",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n4zumk2pan2m",
+     "cid": "bafyreie7ox3lyqulirfbs7vkuvi7uuygo4fkap3tu6nqhwyjjiacasljai"
+    },
+    "at": "2026-12-19T15:54:50.270Z",
+    "media": "asset-card"
+   }
+  },
+  "2026-12-20-digest": {
+   "x": {
+    "id": "2134599868450590862",
+    "at": "2026-12-20T10:40:42.477Z",
+    "media": "daily-board"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n53tjsp5cm2s",
+    "cid": "bafyreihrtrhajdeolin2itmvzwgvfetxmutju2anyj2t5lfkjshzjnff7a",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n53tjsp5cm2s",
+     "cid": "bafyreihrtrhajdeolin2itmvzwgvfetxmutju2anyj2t5lfkjshzjnff7a"
+    },
+    "at": "2026-12-20T10:40:44.449Z",
+    "media": "daily-board"
+   }
+  },
+  "2026-12-20-explainer-strait-of-hormuz": {
+   "x": {
+    "id": "2134682737990582571",
+    "at": "2026-12-20T16:10:00.163Z",
+    "media": "asset-card"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n54fwmw4ze2p",
+    "cid": "bafyreiedt453qbrj2xggilrwbvkdj6abmckftxnftg3m3snj6usdixncla",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n54fwmw4ze2p",
+     "cid": "bafyreiedt453qbrj2xggilrwbvkdj6abmckftxnftg3m3snj6usdixncla"
+    },
+    "at": "2026-12-20T16:10:02.030Z",
+    "media": "asset-card"
+   }
+  },
+  "2026-12-21-digest": {
+   "x": {
+    "id": "2134963762360914312",
+    "at": "2026-12-21T10:46:41.536Z",
+    "media": "daily-board"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n56edgvr752p",
+    "cid": "bafyreiaddx55b572zek5meifhjbo6zs35vrt3dnjodr2izbpctyp7lqdby",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n56edgvr752p",
+     "cid": "bafyreiaddx55b572zek5meifhjbo6zs35vrt3dnjodr2izbpctyp7lqdby"
+    },
+    "at": "2026-12-21T10:46:43.879Z",
+    "media": "daily-board"
+   }
   }
  }
 }

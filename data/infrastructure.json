@@ -1578,8 +1578,21 @@
     49.3
    ],
    "size": 6,
-   "details": "Iran. Iran's largest oil export terminal. ~5 million bpd capacity. Handles ~90% of Iranian crude exports.",
-   "geo": null
+   "capacity": {
+    "value": 1.5,
+    "unit": "mb/d",
+    "basis": "effective",
+    "source": {
+     "name": "Kpler, via Kpler blog — Explainer: Why Kharg Island is the backbone of Iran's oil economy",
+     "url": "https://www.kpler.com/blog/explainer-why-kharg-island-is-the-backbone-of-irans-oil-economy---and-its-greatest-vulnerability",
+     "date": "2026-03-16"
+    },
+    "as_of": "2026-03-16",
+    "note": "Kpler's 12-month average loading rate through Kharg (~1.5 million bpd, ~94% of Iran's crude exports); peak VLCC loadings there reached ~2.0 million bpd. Iranian officials have claimed a 6-10 million bpd nameplate figure, which is a claim by a party to the conflict, unverified, and not used here."
+   },
+   "verified": "2026-12-21",
+   "details": "Iran's dominant crude oil export terminal, operated by the National Iranian Oil Company via Iran Oil Terminal Company. About 25 km off Iran's Gulf coast and more than 480 km northwest of the Strait of Hormuz; deepwater berths let VLCCs load directly. Kpler tracking put its loading rate at roughly 1.5-2.0 million bpd, about 94% of Iran's crude exports in the year to March 2026, with about 31 million barrels of storage. US strikes hit military targets on the island on 13-14 March 2026 but the White House said the oil terminal itself was spared. Exports have since collapsed under the US naval blockade in place since 14 July 2026 (see status).",
+   "geo": "Kharg Island sits in the northern Persian Gulf, in Iranian territorial waters, linked to onshore fields by subsea and overland pipelines. Its deep anchorage is one of the few points on Iran's coast able to berth VLCCs directly, which is why almost all Iranian crude exports funnel through this one facility — a concentration that makes it both economically central and strategically exposed. It lies far enough from the strait itself that this map tracks it separately from the Strait of Hormuz chokepoint, but any tanker loading here still has to transit Hormuz to reach open water."
   },
   {
    "id": "kozmino-bay",

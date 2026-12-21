@@ -1,8 +1,3145 @@
 {
- "updated": "2026-10-23",
- "situation_headline": "Brent hit a five-month high near $113 after a Houthi drone strike killed two near Aramco's Shaybah oilfield on Oct 21 (confirmed, no output impact); the US ordered non-emergency diplomats and families out of Saudi Arabia the same day.",
- "situation_summary": "US-Israeli strikes on Iran on 28 February 2026 set off a regional war. Iran closed the Strait of Hormuz, and it has not reopened to normal traffic, cutting off most Gulf oil and LNG exports; the IEA calls it the largest supply disruption in oil-market history. Retaliatory strikes damaged Gulf energy assets: Qatar lost ~17% of its LNG capacity for 3-5 years at Ras Laffan, Israel hit South Pars, and Saudi (Ras Tanura, SAMREF, Abqaiq, Jazan), Emirati (Fujairah, Shah, Habshan) and Kuwaiti (Mina al-Ahmadi) facilities were hit. An 8 April ceasefire and a 17 June US-Iran MoU briefly revived traffic and pushed oil back to pre-war levels, but the truce collapsed on 7-8 July. Since then the US has blockaded Iranian ports (from 14 July), Iran runs a permit-and-toll regime, and tanker attacks continue. The second front is the Red Sea: the Houthis declared a ban on Saudi shipping from 20 July, struck tankers and the Jazan refinery, and seized Mocha on 10 September. Drones from Iraq hit Abqaiq (27 July) and shut the East-West bypass pipeline (10-11 September); it restarted at reduced rates around 22 September and by 28 September flows had recovered to roughly 3.5 mb/d, about half its 7 mb/d capacity. Saudi Arabia has also offset the outage by selling roughly 60 million barrels for ship-to-ship transfer at Sohar, Oman, pushing STS capacity there and at Fujairah to its limit and tightening the VLCC market. In the Black Sea, Ukrainian strikes on Russian ports and refineries (Baltic ports in March, Novorossiysk/CPC, Tuapse, Moscow) and Turkey briefly halted Novorossiysk-bound transit permits in early August before resuming them two days later. Policy responses include a record 400 mb IEA stock release (US 172 mb), the UAE's exit from OPEC (1 May) and US consideration of diesel export curbs. US LNG exports are at records as new trains start up (Golden Pass, Corpus Christi Stage 3), and Panama Canal and Trans Mountain flows to Asia have risen. As of 1 October Brent was around $99-100 (pre-crisis ~$72.5) and TTF ~€73/MWh (pre-crisis ~€32). Iran offered at the UN to reopen the strait within a week if the US lifted its naval blockade; Trump rejected the offer on 26 September. By late September, JPMorgan and Goldman Sachs estimated regional oil flows had recovered close to pre-war volumes even as tanker attacks and reporting gaps persist, while Trump and Iran continued trading claims over sanctions relief and the sequencing of any reopening.",
+ "updated": "2026-12-21",
+ "situation_headline": "No new large-scale tanker attacks confirmed since Dec 16's record wave of strikes across the Gulf and off Fujairah, the war's worst single day. Brent/WTI have held near $86/$78 since, while European and Asian gas prices fell sharply this week on mild weather and strong LNG supply.",
+ "situation_summary": "US-Israeli strikes on Iran on 28 February 2026 set off a regional war. Iran closed the Strait of Hormuz, and it has not reopened to normal traffic, cutting off most Gulf oil and LNG exports; the IEA calls it the largest supply disruption in oil-market history. Retaliatory strikes damaged Gulf energy assets: Qatar lost ~17% of its LNG capacity for 3-5 years at Ras Laffan, Israel hit South Pars, and Saudi (Ras Tanura, SAMREF, Abqaiq, Jazan), Emirati (Fujairah, Shah, Habshan) and Kuwaiti (Mina al-Ahmadi) facilities were hit. An 8 April ceasefire and a 17 June US-Iran MoU briefly revived traffic and pushed oil back to pre-war levels, but the truce collapsed on 7-8 July. Since then the US has blockaded Iranian ports (from 14 July), Iran runs a permit-and-toll regime, and tanker attacks continue and have intensified since October, now concentrated on the Gulf of Oman and anchorages off the UAE (Fujairah, Khor Fakkan) rather than the strait itself. The second front is the Red Sea: the Houthis declared a ban on Saudi shipping from 20 July, struck tankers and the Jazan refinery, seized Mocha on 10 September, and in December escalated to strikes on Riyadh towers and a Saudi power station on Farasan Island. Drones from Iraq hit Abqaiq (27 July) and shut the East-West bypass pipeline (10-11 September); it restarted at reduced rates and by early December flows were back to roughly 3.5 mb/d, about half its 7 mb/d capacity. In the Black Sea, Ukrainian strikes on Russian ports and refineries (Baltic ports in March, Novorossiysk/CPC, Tuapse, Moscow) continue intermittently. Policy responses include a record 400 mb IEA stock release (US 172 mb) and the UAE's exit from OPEC (1 May). US LNG exports are at records as new trains start up, and Panama Canal and Trans Mountain flows to Asia have risen. On 10 December Israel's Knesset voted 58-50 to replace Benjamin Netanyahu with former military chief Gadi Eisenkot as prime minister; Eisenkot has said he sees no imminent need to resume strikes on Iran, a shift from Netanyahu's stance, though he has not declared a ceasefire and other fronts remain active. The same day the US House passed, 213-208, a fourth (non-binding) resolution directing the president to withdraw forces from hostilities with Iran absent congressional authorization; it needs Senate passage, which failed in November, and the White House opposes it. Both developments, combined with a forecast 2027 supply surplus, pushed Brent toward $85-86/bbl and WTI toward $77-78/bbl by 11 December, down from roughly $99-100 on 1 October (pre-crisis ~$72.5); TTF fell to around €75/MWh (pre-crisis ~€32).",
  "events": [
+  {
+   "id": "2026-12-19-gulf-tanker-attacks-wave",
+   "date": "2026-12-16",
+   "title": "Record wave of drone and projectile strikes hits at least seven tankers across the Gulf in a day",
+   "summary": "Maritime security firms Orbital Risk Intelligence and Vanguard Tech counted at least seven commercial vessels struck by drones or unidentified projectiles on Dec 16 alone \u2014 the highest single-day total since the war began, per Orbital Risk Intelligence \u2014 on top of the two tankers already reported hit near Basra that day. Off Fujairah, UAE, the Marshall Islands-flagged VLCC Ocean Loyalty was hit by four drones while anchored (one crew member injured), the Liberia-flagged Plata Singapore was struck on the bow by two more drones in the same sequence, and the Antigua and Barbuda-flagged Mooni caught fire after a drone hit it in the Fujairah ship-to-ship transfer area. In the Gulf off Saudi Arabia, the Hong Kong-flagged VLCC Mulberry was hit by projectiles and caught fire in the engine room, with three crew members reported missing. Inside the Strait of Hormuz itself, the Singapore-flagged tanker Navig8 Prestige JKB caught fire after being struck around 20:00 UTC, with all crew reported safe; UKMTO separately confirmed a further projectile strike on a tanker transiting the strait on Dec 17. No group has claimed responsibility for any of the strikes; maritime-security analysts assess Iranian involvement as likely for most, following the IRGC Navy's Dec 16 claim of a 'new phase' of managing the strait (reported).",
+   "category": "shipping",
+   "severity": "high",
+   "coords": null,
+   "assets": ["strait-of-hormuz", "fujairah", "basra-oil-terminal"],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "Riviera Maritime Media \u2014 Three missing after tankers hit in wave of attacks across the Middle East Gulf",
+     "url": "https://www.rivieramm.com/news-content-hub/three-missing-after-tankers-hit-in-wave-of-attacks-across-the-middle-east-gulf-90907",
+     "date": "2026-12-17"
+    },
+    {
+     "name": "gCaptain (Reuters) \u2014 Iran Hits At Least Eight Oil Tankers in a Day",
+     "url": "https://gcaptain.com/iran-hits-at-least-eight-oil-tankers-in-a-day/",
+     "date": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-18-lilac-tanker-sinks-djibouti",
+   "date": "2026-12-16",
+   "title": "Saudi-linked tanker Lilac sinks off Djibouti after projectile strike; crew missing",
+   "summary": "UKMTO said the Dominica-flagged oil/chemical tanker Lilac sank about 33 nautical miles (61 km) northeast of Djibouti on Dec 16 after being hit by an unidentified projectile, with multiple casualties. Djibouti's government said a passing yacht rescued 19 of the 26 people aboard; several crew remained missing. No group has claimed responsibility; maritime-security analysts called a Houthi attack 'likely' but this is not independently confirmed (reported).",
+   "category": "shipping",
+   "severity": "high",
+   "coords": [11.96, 43.54],
+   "assets": ["bab-el-mandeb"],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "gCaptain (UKMTO) — Tanker Sinks After Attack Off Djibouti, Multiple Casualties Reported",
+     "url": "https://gcaptain.com/tanker-sinks-after-attack-off-djibouti-multiple-casualties-reported/",
+     "date": "2026-12-16"
+    },
+    {
+     "name": "Euronews — Oil prices climb for second day as tanker attacks fuel supply fears",
+     "url": "https://www.euronews.com/2026/12/17/oil-prices-climb-for-second-day-as-tanker-attacks-fuel-supply-fears",
+     "date": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-18-basra-two-tankers-drone-strikes",
+   "date": "2026-12-16",
+   "title": "Drones hit two more tankers loading fuel near Iraq's Basra port",
+   "summary": "Two tankers loading petroleum products near Iraq's Basra port were struck by drones on Dec 16, two days after a drone hit the tanker Pure Point at the same anchorage; one of Wednesday's tankers caught fire at the stern, the other was damaged without catching fire, and both crews were evacuated unhurt. A third tanker carrying Iraqi crude was targeted more than 100 nautical miles offshore the same day. Iraq's Oil Ministry said it could not yet identify who was responsible; loadings continued as normal (reported).",
+   "category": "shipping",
+   "severity": "medium",
+   "coords": null,
+   "assets": ["basra-oil-terminal"],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "CNBC (Reuters) — Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
+     "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
+     "date": "2026-12-17"
+    },
+    {
+     "name": "Euronews — Oil prices climb for second day as tanker attacks fuel supply fears",
+     "url": "https://www.euronews.com/2026/12/17/oil-prices-climb-for-second-day-as-tanker-attacks-fuel-supply-fears",
+     "date": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-brent-wti-jump-crude-draw-tanker-attacks",
+   "date": "2026-12-16",
+   "title": "Brent, WTI jump most in weeks after surprise US crude draw, fresh Gulf tanker attacks",
+   "summary": "Brent settled at $86.18/bbl, up $3.01 (3.6%) — its biggest one-day gain since Nov 5 — and WTI rose $2.26 (3.0%) to $78.34/bbl on Dec 16, after EIA data showed US crude stocks fell 2.1 million barrels against an expected build. Reuters also pointed to fresh Gulf attacks: the Dec 15 drone strike on the tanker Pure Point near Basra and an unverified IRGC claim of tankers on fire in the Strait of Hormuz. A forecast 2027 supply surplus (now 2.5 million b/d per the IEA, down from 3.8 million) and doubts about a bipartisan path to limit the Iran war capped the gain late in the session (confirmed settlement, Reuters via Yahoo Finance).",
+   "category": "market",
+   "severity": "medium",
+   "coords": null,
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "Reuters via Yahoo Finance — Oil prices edge higher after US crude stock draw, Gulf tanker attacks",
+     "url": "https://finance.yahoo.com/energy/articles/oil-prices-edge-higher-us-020410136.html",
+     "date": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-irgc-four-tankers-fire-claim",
+   "date": "2026-12-16",
+   "title": "Iran's IRGC says four tankers on fire in Strait of Hormuz",
+   "summary": "Iran's Revolutionary Guards navy said four tankers caught fire after explosions in the Strait of Hormuz on Dec 16; Reuters said it could not immediately verify the claim, and no vessel was named (IRGC claim, unverified).",
+   "category": "military",
+   "severity": "low",
+   "coords": null,
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "unverified",
+   "sources": [
+    {
+     "name": "Reuters via Yahoo Finance — Oil prices edge higher after US crude stock draw, Gulf tanker attacks",
+     "url": "https://finance.yahoo.com/energy/articles/oil-prices-edge-higher-us-020410136.html",
+     "date": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-20-jazan-power-plant-strike",
+   "date": "2026-12-16",
+   "title": "Houthi projectile cuts power to part of Saudi Arabia's Jazan region",
+   "summary": "Saudi Arabia's Energy Ministry said a hostile aerial projectile struck a power generation plant in the Jazan region on Dec 16, cutting electricity to a limited number of customers; no casualties were reported and emergency crews restored power to most affected customers within a day while assessing damage. The Saudi-led coalition said the Houthis fired the projectile and warned of a response; the Houthis had not claimed the strike as of this report (reported).",
+   "category": "infrastructure",
+   "severity": "medium",
+   "coords": [16.89, 42.57],
+   "assets": [],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "The National — Houthi attack disrupts power supplies in Saudi Arabia's Jazan region",
+     "url": "https://www.thenationalnews.com/news/gulf/2026/12/17/houthi-attack-disrupts-power-supplies-in-saudi-arabias-jazan-region/",
+     "date": "2026-12-17"
+    },
+    {
+     "name": "The Defense Post — Saudi Arabia says Houthi projectile hit Jazan power plant, cutting electricity",
+     "url": "https://thedefensepost.com/2026/12/17/saudi-arabia-says-houthi-projectile-hit-jazan-power-plant-cutting-electricity/",
+     "date": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-basra-tanker-drone-strike",
+   "date": "2026-12-15",
+   "title": "Drone strikes tanker Pure Point loading fuel near Iraq's Basra oil port",
+   "summary": "A drone struck the tanker Pure Point while it was loading fuel near Iraq's Basra oil port on Dec 15, causing minor damage to its bow; all crew were reported safe, and a second drone fell into the sea nearby. Iraq's Oil Ministry confirmed the attack and said crude loadings continued as normal; no one has claimed responsibility (confirmed: Iraqi Oil Ministry and port officials via Reuters).",
+   "category": "shipping",
+   "severity": "low",
+   "coords": [29.68, 48.81],
+   "assets": [
+    "basra-oil-terminal"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "Baird Maritime — Tanker hit by drone while loading fuel near Iraqi port",
+     "url": "https://www.bairdmaritime.com/security/incidents/acts-of-war/tanker-hit-by-drone-while-loading-fuel-near-iraqi-port",
+     "date": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-bulk-carrier-boarded-nishtun-yemen",
+   "date": "2026-12-15",
+   "title": "Bulk carrier illegally boarded off Yemen's Nishtun, crew shelters in citadel",
+   "summary": "UKMTO reported four unauthorized people boarded a westbound bulk carrier about 98 nautical miles south of Nishtun, Yemen, in the Gulf of Aden's transit corridor on Dec 15; the master and crew sheltered in the ship's citadel. Military authorities confirmed the four people aboard and observed a skiff equipped with boarding gear, and UKMTO reclassified the incident as an illegal boarding. No casualties were reported, and the incident has not been described as a hijacking (confirmed: UKMTO).",
+   "category": "shipping",
+   "severity": "low",
+   "coords": [14.17, 52.18],
+   "assets": [
+    "bab-el-mandeb"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "gCaptain — Bulk Carrier Boarded Off Yemen as Crew Shelters in Citadel",
+     "url": "https://gcaptain.com/bulk-carrier-boarded-off-yemen-as-crew-shelters-in-citadel/",
+     "date": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-16-houthis-claim-riyadh-jubail-strikes",
+   "date": "2026-12-15",
+   "title": "Houthis claim new strikes on Riyadh refinery, Jeddah port and Jubail industrial complex",
+   "summary": "Houthi military spokesperson Yahya Sarea claimed strikes on Dec 15 against Al Faisaliah Tower, a power station and an oil refinery in Riyadh, against Jeddah Port, and against a facility in Saudi Arabia's Jubail industrial complex, a day after an explosion was reported near the tower. Saudi Arabia's Joint Forces Command said air defenses intercepted three drones and a ballistic missile over Riyadh and three drones in western Saudi Arabia on Dec 15, but did not confirm damage at any of the claimed targets; no independent report has corroborated the strikes (Houthi claims, unverified, per CTP-ISW's Dec 15 Iran Update).",
+   "category": "military",
+   "severity": "medium",
+   "coords": null,
+   "assets": [
+    "riyadh-refinery",
+    "jubail-industrial-complex"
+   ],
+   "confidence": "unverified",
+   "sources": [
+    {
+     "name": "Critical Threats (ISW) — Iran Update, December 15, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-15-2026",
+     "date": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-15-brent-wti-edge-up-four-month-lows",
+   "date": "2026-12-14",
+   "title": "Brent, WTI edge up off four-month lows after a 7% weekly drop",
+   "summary": "Brent settled at $84.78/bbl (up 1 cent) and WTI at $77.52/bbl (up 32 cents) on Dec 14, near the four-month lows both hit the prior Friday, as investors weighed renewed Houthi claims against Saudi Arabia and continued tanker attacks near the Strait of Hormuz against a forecast 2027 supply surplus (confirmed settlement, Reuters via CNBC).",
+   "category": "market",
+   "severity": "low",
+   "coords": null,
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "CNBC — Oil edges higher from 4-month lows on worries about Middle East supply",
+     "url": "https://www.cnbc.com/2026/12/14/oil-price-today-wti-brent-hormuz.html",
+     "date": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-15-iran-gas-production-half-restored",
+   "date": "2026-12-12",
+   "title": "Iran's gas company says it has restored half the production capacity lost in the war",
+   "summary": "National Iranian Gas Company CEO Saeed Tavakoli said Iran had restored more than 115 million cubic meters a day of gas production, about half of the roughly 230 million cubic meters a day of capacity the company says the war knocked offline, with full restoration requiring extensive further engineering and construction work. Iran's pre-war output was on the order of 650 million cubic meters a day. No independent production data confirms the figure (Iranian official claim, unverified).",
+   "category": "infrastructure",
+   "severity": "low",
+   "coords": null,
+   "assets": [
+    "north-field-south-pars-gas"
+   ],
+   "confidence": "unverified",
+   "sources": [
+    {
+     "name": "Critical Threats (ISW) — Iran Update, December 14, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-14-2026",
+     "date": "2026-12-14"
+    },
+    {
+     "name": "PressTV (Fars News) — Iran restores half of gas production facilities damaged during US-Israeli war",
+     "url": "https://www.presstv.co.uk/Detail/2026/12/12/782950/iran-restores-half-of-gas-production-facilities-damaged-during-us-israeli-war",
+     "date": "2026-12-12"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-15-gulf-of-aden-tanker-attacked-small-boat",
+   "date": "2026-12-11",
+   "title": "Armed men in small boat fire on tanker in Gulf of Aden",
+   "summary": "UKMTO reported a small boat carrying five armed people opened fire on a tanker about 60 nautical miles southwest of Aden, near the eastern approaches to Bab el-Mandeb; armed guards aboard the tanker returned fire and the attackers left. The vessel and crew were unharmed. UKMTO linked the incident to a wider resurgence of piracy off Yemen and Somalia (48 incidents logged so far this year) rather than to the Houthis or another party to the conflict.",
+   "category": "shipping",
+   "severity": "low",
+   "coords": [12.2, 44.8],
+   "assets": [
+    "bab-el-mandeb"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "anews — Tanker targeted by small boat in Gulf of Aden, UK maritime agency says",
+     "url": "https://www.anews.com.tr/middle-east/2026/12/11/tanker-targeted-by-small-boat-in-gulf-of-aden-uk-maritime-agency",
+     "date": "2026-12-11"
+    },
+    {
+     "name": "The Maritime Executive — Skiff Approaches and Opens Fire on a Tanker in Renewed Surge in Piracy",
+     "url": "https://maritime-executive.com/article/skiff-approaches-and-opens-fire-on-a-tanker-in-renewed-surge-in-piracy",
+     "date": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-houthis-claim-east-west-pipeline-jeddah-strikes",
+   "date": "2026-12-12",
+   "title": "Houthis claim strikes on Saudi East-West pipeline pumping station, Jeddah port",
+   "summary": "Houthi military spokesman Yahya Saree claimed Dec 12 strikes on East-West pipeline pumping station No. 9 (causing a fire), a Riyadh-area gas-pumping facility, Jeddah Port, the King Abdullah Financial District, and a border-guard post on the Red Sea's Rumayn Island — following through on threats issued days earlier against the port and a Riyadh tower. Saudi Arabia made no official statement, and ISW/Critical Threats and wire reporting (Reuters, AFP, Anadolu) found no independent confirmation of damage at any site (Houthi claim, unverified).",
+   "category": "military",
+   "severity": "medium",
+   "coords": null,
+   "assets": [
+    "east-west-pipeline"
+   ],
+   "confidence": "unverified",
+   "sources": [
+    {
+     "name": "Critical Threats (ISW) — Iran Update, December 13, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-13-2026",
+     "date": "2026-12-13"
+    },
+    {
+     "name": "The Express Tribune (Reuters/AFP/Anadolu) — Houthis claim attacks on Saudi oil pipeline, Riyadh financial district, Jeddah Port",
+     "url": "https://tribune.com.pk/story/2645332/houthis-claim-attacks-on-saudi-oil-pipeline-riyadh-financial-district-jeddah-port",
+     "date": "2026-12-13"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-13-us-presses-more-hormuz-transits",
+   "date": "2026-12-10",
+   "title": "US presses shipowners for more Hormuz tankers, offers no new military support",
+   "summary": "US Central Command and Treasury officials held a two-day forum in London this week, drawing more than 100 US and international industry and government representatives, to press shipping companies and oil traders to route more tankers through the Strait of Hormuz; four sources told Reuters the US offered no additional military support despite continued attacks on shipping. CENTCOM said about 4,500 commercial vessels carrying more than 2 billion barrels of crude have transited the strait under US military protection in recent months. Energy Secretary Chris Wright said separately on Dec 11 that countering Iran's attacks \"takes more ships\" and that fuel prices had room to fall further.",
+   "category": "policy",
+   "severity": "medium",
+   "coords": null,
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "Reuters via gCaptain — U.S. Presses for More Hormuz Transits But Offers No Additional Military Support, Sources Say",
+     "url": "https://gcaptain.com/u-s-presses-for-more-hormuz-transits-but-offers-no-additional-military-support-sources-say/",
+     "date": "2026-12-10"
+    },
+    {
+     "name": "Transport Topics (Bloomberg) — U.S. asked shipowners to send more tankers through Hormuz",
+     "url": "https://www.ttnews.com/articles/us-shipowners-more-tankers",
+     "date": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-13-goldman-gulf-exports-december",
+   "date": "2026-12-11",
+   "title": "Goldman Sachs: Gulf oil, LNG and product exports set to rise further in December",
+   "summary": "A Goldman Sachs note from analysts Mary Quiroga and Samantha Dart, reported by Bloomberg, forecasts Persian Gulf crude exports reaching 98% of the 2025 average in December, up from 93% in November; refined-product exports rising to 62% of the 2025 average from 54%; and LNG to 57% from 47%. Goldman said shipowners have adapted to near-daily attacks near Fujairah, but warned that \"further escalation, particularly strikes on export facilities, might reduce exports.\"",
+   "category": "market",
+   "severity": "low",
+   "coords": null,
+   "assets": [
+    "strait-of-hormuz",
+    "ras-laffan-lng"
+   ],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "gCaptain (Bloomberg) — Gulf Oil Exports to Rise Despite Tanker Attacks, Goldman Says",
+     "url": "https://gcaptain.com/gulf-oil-exports-to-rise-despite-tanker-attacks-goldman-says/",
+     "date": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-12-houthis-threaten-jeddah-riyadh-tower",
+   "date": "2026-12-11",
+   "title": "Houthis threaten Jeddah port, Riyadh financial-district tower after Saudi strikes on Hudaydah",
+   "summary": "Houthi military spokesperson Yahya Sarea issued evacuation orders for a tower in Riyadh's King Abdullah Financial District and for Jeddah Port, citing Saudi-led coalition strikes on Hudaydah Port (Houthi claim, unverified). No strike has been reported to have followed. The Joint Maritime Information Center was separately rating the Gulf of Oman threat SUBSTANTIAL and the Strait of Hormuz SEVERE as of Dec 7.",
+   "category": "military",
+   "severity": "medium",
+   "coords": null,
+   "assets": [],
+   "confidence": "unverified",
+   "sources": [
+    {
+     "name": "Critical Threats (ISW) — Iran Update, December 11, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-11-2026",
+     "date": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-12-iran-reaffirms-hormuz-ban-israeli-port-callers",
+   "date": "2026-12-10",
+   "title": "Iran reaffirms 24-month Hormuz ban on vessels that called at Israeli ports from 2027",
+   "summary": "Iran's Persian Gulf Strait Authority announced that vessels calling at Israeli ports on or after Jan 1, 2027 will be barred from transiting the Strait of Hormuz for 24 months. ISW/CTP assessed the move reaffirms an existing ban on vessels linked to Israel by origin, destination, ownership or charter, rather than expanding restrictions on commercial traffic generally, and is intended to reinforce Iran's claimed control of the strait.",
+   "category": "policy",
+   "severity": "low",
+   "coords": null,
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "Critical Threats (ISW) — Iran Update, December 11, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-11-2026",
+     "date": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-11-brent-wti-plunge-eisenkot-house-vote",
+   "date": "2026-12-11",
+   "title": "Brent, WTI tumble ~5% to lowest since August on Eisenkot's rise, House Iran vote",
+   "summary": "Brent fell about 4.6% to roughly $85.75/bbl and WTI about 4.8% to roughly $78/bbl in early 11 December trading (5:33am ET), the lowest levels since late August, before paring some losses later in the session. Analysts attributed the drop to Thursday's change of Israeli leadership and the US House's war-powers vote (both confirmed, see related events), plus a fading geopolitical risk premium amid a forecast 2027 supply surplus, a stronger dollar and a hawkish Federal Reserve outlook. Phillip Nova's Priyanka Sachdeva cautioned that \"markets are pricing in the possibility of peace, not peace itself,\" noting neither development guarantees normal flows through the Strait of Hormuz (confirmed, CNBC).",
+   "category": "market",
+   "severity": "high",
+   "coords": null,
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "CNBC — Oil falls after U.S. House vote to curb Iran war, Netanyahu ouster",
+     "url": "https://www.cnbc.com/2026/12/11/oil-wti-brent-hormuz-iran-israel.html",
+     "date": "2026-12-10"
+    },
+    {
+     "name": "CNBC — Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+     "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+     "date": "2026-12-10"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-11-eisenkot-ousts-netanyahu-pm",
+   "date": "2026-12-10",
+   "title": "Gadi Eisenkot ousts Netanyahu as Israel's PM in 58-50 Knesset vote",
+   "summary": "Israel's Knesset voted 58-50, with 11 abstentions, to confirm a new government led by Gadi Eisenkot, a former military chief, ending Benjamin Netanyahu's tenure as prime minister on 10 December; Eisenkot and his cabinet were sworn in immediately after. Eisenkot said \"the war fronts are still open\" and pledged to stop Iran from gaining nuclear weapons, but said he sees no imminent need to resume US-Israeli strikes on Iran — a shift from Netanyahu, who had lobbied for renewed attacks. He has not declared a ceasefire, and fighting continues on other fronts (confirmed, Al Jazeera, Haaretz, UPI).",
+   "category": "diplomatic",
+   "severity": "high",
+   "coords": null,
+   "assets": [],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "Al Jazeera — Gadi Eisenkot becomes Israel's new prime minister, replacing Netanyahu",
+     "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
+     "date": "2026-12-10"
+    },
+    {
+     "name": "CNBC — Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+     "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+     "date": "2026-12-10"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-11-house-fourth-iran-war-powers-vote",
+   "date": "2026-12-10",
+   "title": "US House passes fourth resolution to curb Trump's Iran war powers, 213-208",
+   "summary": "The US House of Representatives voted 213-208 on 10 December to direct the president to withdraw US forces from hostilities with Iran unless Congress explicitly authorizes continued operations — the fourth such House vote since the war began, sponsored by Rep. Thomas Massie with several Republicans joining Democrats. CNBC reported the measure is a concurrent resolution that \"is not binding and does not have the force of law\" on its own; it now goes to the Senate, which rejected an earlier version on 19 November, and the White House opposes it. The House's own defense-authorization bill imposes no binding limit, only a requirement that the Pentagon report the war's costs to Congress (confirmed, CNBC, India Shipping News).",
+   "category": "policy",
+   "severity": "medium",
+   "coords": null,
+   "assets": [],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "CNBC — Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+     "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+     "date": "2026-12-10"
+    },
+    {
+     "name": "India Shipping News — US House passes 4th Iran war powers resolution in 213-208 vote",
+     "url": "https://indiashippingnews.com/trade/us-house-passes-4th-iran-war-powers-resolution-in-213-208-vote/",
+     "date": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-11-iran-closes-schools-offices-energy-shortage",
+   "date": "2026-12-09",
+   "title": "Iran closes schools, government offices nationwide citing energy shortages",
+   "summary": "Iran closed government offices and moved schools and universities to online classes nationwide for one day on 9 December, citing ongoing energy shortages; essential services, banks, and military and police establishments stayed open. A deputy Tavanir (state utility) official said a day earlier that Iran needed to cut gas use by 10% because of lower output. The Critical Threats Project's 10 December Iran Update said closures affected at least 25 of Iran's 31 provinces, a scale broadly consistent with prior winters (confirmed, RFE/RL; Critical Threats/ISW).",
+   "category": "policy",
+   "severity": "medium",
+   "coords": null,
+   "assets": [],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "RFE/RL — Iran Closes Government Offices, Schools As It Grapples With Energy Shortages",
+     "url": "https://www.rferl.org/a/iran-government-closure-energy-shortages/33916368.html",
+     "date": "2026-12-09"
+    },
+    {
+     "name": "Critical Threats Project / ISW — Iran Update, December 10, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-10-2026-6b1b51ec97cf7",
+     "date": "2026-12-10"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-brent-wti-steady-dec9",
+   "date": "2026-12-09",
+   "title": "Brent, WTI steady near $90, $82 as surplus outlook offsets Hormuz risk",
+   "summary": "Brent settled down 0.7% at $90.10/bbl and WTI rose 0.1% to $82.35/bbl on 9 December, after both benchmarks had risen almost 1% on 8 December to end a three-session losing streak; traders weighed a prospective 2027 supply surplus against continuing tanker attacks in the Strait of Hormuz and Gulf of Oman (confirmed settlement, Reuters via Investing.com).",
+   "category": "market",
+   "severity": "low",
+   "coords": null,
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "Investing.com (Reuters) — Oil steadies as traders weigh tanker attacks against supply glut concerns",
+     "url": "https://www.investing.com/news/commodities-news/oil-steadies-as-traders-weigh-tanker-attacks-against-supply-glut-concerns-5075212",
+     "date": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-iran-halts-gas-exports-iraq",
+   "date": "2026-12-08",
+   "title": "Iran halts gas exports to Iraq without warning",
+   "summary": "Iran stopped supplying natural gas to Iraq without warning on 8 December, per Arabic-language energy outlet Attaqa as cited by ISW/Critical Threats; Iraq normally relies on Iranian gas for roughly a third to 40% of its power generation. ISW/CTP noted Iran has halted flows before in winter but usually gave advance notice, and assessed the lack of warning may reflect pressure on Baghdad over US sanctions or conservation amid an Iranian gas shortage (reported). Iraq reopened the Mandali border crossing with Iran on 9 December during a visit by Iran's foreign minister.",
+   "category": "policy",
+   "severity": "medium",
+   "coords": null,
+   "assets": [
+    "north-field-south-pars-gas"
+   ],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "Critical Threats Project / ISW — Iran Update, December 9, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-9-2026",
+     "date": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-kingdom-tower-riyadh-hit",
+   "date": "2026-12-08",
+   "title": "Houthi projectile hits Kingdom Tower in central Riyadh, injures 13",
+   "summary": "A Houthi projectile struck the Kingdom Tower in central Riyadh on 8 December, injuring 13 civilians and damaging the building's lower floors; the Houthis had threatened the tower beforehand (reported, a Reuters witness account and Houthi Telegram channel, via ISW/CTP). No energy facility was reported hit. Saudi air defenses separately said they intercepted multiple Houthi drones, ballistic missiles and cruise missiles over western and southern Saudi Arabia the same day.",
+   "category": "military",
+   "severity": "medium",
+   "coords": null,
+   "assets": [],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "Critical Threats Project / ISW — Iran Update, December 9, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-9-2026",
+     "date": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-farasan-island-power-station-hit",
+   "date": "2026-12-06",
+   "title": "Houthi strike hits Farasan Island power station off Saudi Arabia",
+   "summary": "The Saudi-led coalition said Houthi forces struck a power generation plant on Saudi Arabia's Farasan Island, off the Jazan coast, on 6 December; no injuries were reported (reported, coalition statement via KUNA). The Houthis separately claimed, on 9 December, further strikes on Jeddah port, a power plant in Jizan and the Farasan Island plant again; these later claims are unverified and were not confirmed by Saudi authorities.",
+   "category": "infrastructure",
+   "severity": "medium",
+   "coords": [
+    16.7,
+    41.9
+   ],
+   "assets": [],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "Kuwait Times (KUNA) — Houthi attack hits power station on Saudi Arabia's Farasan Island, no injuries",
+     "url": "https://kuwaittimes.com/article/55111/world/houthi-attack-hits-power-station-on-saudi-arabias-farasan-island-no-injuries/amp",
+     "date": "2026-12-07"
+    },
+    {
+     "name": "Critical Threats Project / ISW — Iran Update, December 9, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-9-2026",
+     "date": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-09-tyumen-refinery-drone-strike",
+   "date": "2026-12-07",
+   "title": "Drone strike hits Russia's Tyumen oil refinery in the Urals",
+   "summary": "Drones struck Russia's Tyumen (former Antipino) refinery on 7 December, the largest in the Urals Federal District; one crashed into the site's fence and another was shot down nearby, and staff were evacuated. Regional governor Alexander Moor said air defenses and mobile fire units responded but did not name an attacker; the independent Telegram channel Astra cited witnesses describing the crash and evacuation. No casualties were reported. The plant was hit by a drone strike in July that reportedly halted operations for a period (reported).",
+   "category": "infrastructure",
+   "severity": "medium",
+   "coords": [
+    57.09,
+    65.68
+   ],
+   "assets": [],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "Meduza (citing Astra) — Ukrainian drones attack oil refinery in Russia's Tyumen",
+     "url": "https://meduza.io/en/news/2026/12/07/ukrainian-drones-attack-oil-refinery-in-russia-s-tyumen",
+     "date": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-09-jmic-gulf-of-oman-substantial",
+   "date": "2026-12-07",
+   "title": "JMIC raises Gulf of Oman shipping-threat level to “substantial”",
+   "summary": "The Joint Maritime Information Center (JMIC) raised its threat assessment for the Gulf of Oman to SUBSTANTIAL on 7 December, citing six Iranian attacks on shipping over the prior two weeks; it continues to rate the Strait of Hormuz itself as SEVERE. The upgrade followed a run of attacks on tankers anchored off the UAE (Fujairah, Dibba, Khor Fakkan) between 4 and 7 December, including the Indian-flagged crude tanker Desh Viraat (reported).",
+   "category": "shipping",
+   "severity": "medium",
+   "coords": [
+    25.3,
+    56.8
+   ],
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "gCaptain — Six Tankers Attacked in Four Days as U.S. Disables Blockade Runner and Loses F-16 Near Hormuz",
+     "url": "https://gcaptain.com/six-tankers-attacked-in-four-days-as-u-s-disables-blockade-runner-and-loses-f-16-near-hormuz/",
+     "date": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-09-centcom-disables-fogas-lpg-carrier",
+   "date": "2026-12-06",
+   "title": "US says it disabled an LPG carrier trying to breach Iran blockade",
+   "summary": "CENTCOM said on 6 December that US forces disabled the Angola-flagged LPG carrier Fogas in the Gulf of Oman after it repeatedly ignored instructions while trying to breach the US naval blockade of Iranian ports. No crew injuries were reported. The claim rests on CENTCOM's own account; no independent confirmation of the vessel's identity or the circumstances was found this run (US military claim, unverified).",
+   "category": "military",
+   "severity": "low",
+   "coords": [
+    25.0,
+    58.0
+   ],
+   "assets": [
+    "kharg-island"
+   ],
+   "confidence": "unverified",
+   "sources": [
+    {
+     "name": "gCaptain — Six Tankers Attacked in Four Days as U.S. Disables Blockade Runner and Loses F-16 Near Hormuz",
+     "url": "https://gcaptain.com/six-tankers-attacked-in-four-days-as-u-s-disables-blockade-runner-and-loses-f-16-near-hormuz/",
+     "date": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-09-irgc-five-tankers-fire-hormuz-claim",
+   "date": "2026-12-05",
+   "title": "Iran's IRGC navy says five tankers caught fire in Strait of Hormuz",
+   "summary": "Iran's IRGC navy said five oil tankers were hit by explosions and caught fire in the eastern Strait of Hormuz on 5 December, alleging the vessels were illicitly moving crude on unauthorized routes with tracking systems switched off. The report, carried by Iran's IRNA news agency, names no vessels and offers no independent confirmation (Iranian state media/IRGC claim, unverified). It is separate from four other tanker incidents UKMTO reported off the UAE the same weekend.",
+   "category": "military",
+   "severity": "low",
+   "coords": [
+    26.5,
+    56.4
+   ],
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "unverified",
+   "sources": [
+    {
+     "name": "Al Jazeera — Five oil tankers catch fire in Strait of Hormuz, IRGC navy says",
+     "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says",
+     "date": "2026-12-05"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-08-ukmto-hormuz-projectile-strike",
+   "date": "2026-12-07",
+   "title": "UKMTO: tanker struck by unidentified projectile transiting Strait of Hormuz",
+   "summary": "UKMTO reported that an unidentified projectile struck a tanker transiting the Strait of Hormuz around 7 December; the crew was reported safe (reported, Reuters via Nation Thailand). Reuters separately cited the maritime-risk firm Marisks reporting six possible tanker attacks off the UAE's eastern coast within about 48 hours, a count not independently corroborated this run.",
+   "category": "shipping",
+   "severity": "medium",
+   "coords": null,
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "Nation Thailand (Reuters) — Brent falls below US$90 a barrel on Dec 7 as surplus looms",
+     "url": "https://www.nationthailand.com/news/world/40074378",
+     "date": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-08-brent-wti-fall-third-session",
+   "date": "2026-12-07",
+   "title": "Brent, WTI fall for a third session to $89.89, $81.59 on supply-surplus outlook",
+   "summary": "Brent settled down $1.74 (1.9%) at $89.89/bbl and WTI fell $1.56 (1.9%) to $81.59/bbl on 7 December, a third straight decline, as a prospective 2027 supply surplus outweighed fresh UKMTO-reported tanker attacks near the Strait of Hormuz (confirmed settlement, Reuters).",
+   "category": "market",
+   "severity": "low",
+   "coords": null,
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "Nation Thailand (Reuters) — Brent falls below US$90 a barrel on Dec 7 as surplus looms",
+     "url": "https://www.nationthailand.com/news/world/40074378",
+     "date": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-08-aramco-january-osp-widest-discount-2003",
+   "date": "2026-12-05",
+   "title": "Aramco cuts January Arab Light price to Asia to widest discount since 2003",
+   "summary": "Saudi Aramco cut its January 2027 Arab Light official selling price for Asian buyers by $1/bbl, to $8 below the Oman/Dubai benchmark — the widest discount in Reuters price data since 2003 and a third straight monthly cut. Aramco also cut most grades to northwest Europe and the Mediterranean by $1/bbl and left North American prices unchanged. The cuts track a widely forecast 2027 supply surplus as Gulf exports recover faster than demand, even as attacks on Hormuz shipping continue (confirmed, Reuters).",
+   "category": "market",
+   "severity": "medium",
+   "coords": null,
+   "assets": [],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "Nation Thailand (Reuters) — Brent falls below US$90 a barrel on Dec 7 as surplus looms",
+     "url": "https://www.nationthailand.com/news/world/40074378",
+     "date": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-07-ukmto-uae-tanker-sanctioned-vessel",
+   "date": "2026-12-06",
+   "title": "Tanker struck off UAE anchorage; reportedly a US-sanctioned vessel tied to Iranian oil evasion",
+   "summary": "UKMTO reported an attack on a vessel anchored off the United Arab Emirates on 6 December. ISW/Critical Threats said the vessel was reportedly the Alexandra, a tanker the US sanctioned in 2025 for facilitating Iranian oil-export evasion, and that it was the second US-sanctioned tanker struck off the UAE in two days, citing a 5 December report from maritime-risk firm Tilt.now that four tankers were hit, including a sanctioned vessel and an Indian-flagged VLCC (reported, ISW/Critical Threats citing UKMTO; vessel identities not independently confirmed beyond that account).",
+   "category": "shipping",
+   "severity": "medium",
+   "coords": null,
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "Critical Threats (ISW) — Iran Update, December 6, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-6-2026",
+     "date": "2026-12-06"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-07-desh-viraat-fujairah-anchorage",
+   "date": "2026-12-05",
+   "title": "Indian-flagged tanker Desh Viraat hit by projectile at Fujairah anchorage",
+   "summary": "India's shipping minister Sarbananda Sonowal said the Indian-flagged tanker Desh Viraat was struck by an unknown projectile while at anchor off Fujairah, UAE, on 5 December; no casualties were reported (reported, Reuters). Maritime intelligence service Marisks separately reported six possible tanker attacks off the UAE's eastern coast within about 48 hours, a count not independently corroborated this run.",
+   "category": "shipping",
+   "severity": "medium",
+   "coords": null,
+   "assets": [
+    "fujairah"
+   ],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "Reuters via AsiaOne — Oil rises over US$1 a barrel on supply concerns, tanker attacks",
+     "url": "https://www.asiaone.com/money/oil-rises-over-us1-barrel-supply-concerns-tanker-attacks",
+     "date": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-07-ratcliffe-iran-export-blockade-december",
+   "date": "2026-12-05",
+   "title": "CIA director says US blockade will end Iran's oil exports by close of December",
+   "summary": "CIA Director John Ratcliffe said on 5 December at the Reagan National Defense Forum that the US Navy's blockade of Iran's Persian Gulf access had cut off the regime's oil revenue, and predicted Iran's crude exports would ‘effectively end’ by the close of December — for the first time in 47 years (US official statement, unverified forecast). He said the administration would rely on continued economic pressure rather than further military strikes, calling the approach ‘strategic patience.’",
+   "category": "policy",
+   "severity": "low",
+   "coords": null,
+   "assets": [],
+   "confidence": "unverified",
+   "sources": [
+    {
+     "name": "All Israel News — US officials signal confidence Iran blockade will force concessions without new strikes",
+     "url": "https://allisraelnews.com/us-officials-signal-confidence-iran-blockade-will-force-concessions-without-new-strikes",
+     "date": "2026-12-06"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-07-houthi-east-west-pipeline-shuqaiq-claim",
+   "date": "2026-12-03",
+   "title": "Houthis claim new strikes on East-West pipeline pumping station, Shuqaiq power plant",
+   "summary": "The Houthis claimed strikes on an oil pumping station on Saudi Arabia's East-West Pipeline and a power plant in Shuqaiq, Jizan province, on 3 December (Houthi claim, unverified, per ISW/Critical Threats). Saudi Arabia did not confirm or comment on the claim. Saudi air defenses reportedly intercepted a cruise missile, two ballistic missiles and four drones over Riyadh and western Saudi Arabia the same day.",
+   "category": "military",
+   "severity": "low",
+   "coords": null,
+   "assets": [
+    "east-west-pipeline"
+   ],
+   "confidence": "unverified",
+   "sources": [
+    {
+     "name": "Critical Threats (ISW) — Iran Update, December 3, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-03-2026",
+     "date": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-05-reuters-isw-hormuz-attack-tempo",
+   "date": "2026-12-04",
+   "title": "Reuters/ISW: Iran's attacks on Hormuz's southern shipping route up sharply since mid-October",
+   "summary": "Reuters, cited in ISW/Critical Threats' 4 December Iran Update, reported that Iran attacked vessels on the US-protected southern transit route off Oman's Musandam Peninsula 21 times between 11 October and 4 December — including eight times in six days in late November — versus 16 attacks in that same area from the war's 28 February start through 10 October; Iran has also targeted tugboats supporting US escort operations (reported, Reuters via ISW/CTP). Iran has used dhows since October to fire rocket-propelled grenades at ships or attach limpet mines to hulls, per the same report. US officials told Western media on 2 December that US forces have struck Iranian cruise-missile launch sites used against transiting vessels almost daily since 22 November, and CENTCOM has thwarted at least two Iranian attempts to re-mine the strait with unmanned surface vessels since 29 November, after the US said in August it had demined the strait (US officials, unverified operational claims; attack-count and method reporting independently sourced to Reuters).",
+   "category": "shipping",
+   "severity": "medium",
+   "coords": null,
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "ISW/Critical Threats — Iran Update, December 4, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-4-2026",
+     "date": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-05-irgc-tanker-explosion-claim-dec4",
+   "date": "2026-12-04",
+   "title": "Iran's navy claims another tanker exploded east of Hormuz; no independent confirmation",
+   "summary": "Iran's IRGC Navy said an oil tanker exploded east of the Strait of Hormuz on 4 December, continuing a string of daily tanker-mine and explosion claims since late November (Iranian state media/IRGC claim, unverified). As of 5 December no shipowner, flag state, UKMTO or other independent source had confirmed the incident, named the vessel, or given its flag.",
+   "category": "military",
+   "severity": "low",
+   "coords": null,
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "unverified",
+   "sources": [
+    {
+     "name": "ISW/Critical Threats — Iran Update, December 4, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-4-2026",
+     "date": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-05-brent-wti-fall-second-session",
+   "date": "2026-12-04",
+   "title": "Brent, WTI fall for a second session to $91.63, $83.15 on thin, risk-off trading",
+   "summary": "Brent settled $1.31 (1.4%) lower at $91.63/bbl and WTI settled $1.21 (1.4%) lower at $83.15/bbl on 4 December, a second straight decline, as light holiday-season volume, a broader risk-off selloff and a weak November US payrolls report weighed on sentiment; open interest in Brent fell to its lowest since September 2024 (confirmed settlement, Bloomberg via Rigzone). Macquarie forecast a roughly 3 million b/d supply surplus in 2027, echoing the IEA, Goldman Sachs and JPMorgan. Crude had rebounded midweek on tanker and infrastructure attacks before giving back those gains; Middle East exports have held up and Hormuz flows remain uncertain, per the same report.",
+   "category": "market",
+   "severity": "low",
+   "coords": null,
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "Rigzone (Bloomberg) — Oil Ends Week Lower Amid Market Slump",
+     "url": "https://www.rigzone.com/news/oil_ends_week_lower_amid_market_slump-04-dec-2026-185247-article",
+     "date": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-04-brent-wti-fall-inventory-build",
+   "date": "2026-12-03",
+   "title": "Brent, WTI settle lower, snapping two-day rally, as US crude stocks build for fourth week",
+   "summary": "Brent fell $2.39 (2.5%) to settle at $92.94/bbl and WTI fell $2.63 (3%) to $84.36/bbl on 3 December, ending a two-session rally, after the EIA reported US commercial crude inventories (excluding the SPR) rose 3.3 million barrels to 422.2 million for the week ended 27 November, the fourth straight weekly build, alongside record US crude output (confirmed settlement, Bloomberg via Rigzone; EIA data). The EIA separately reported the Strategic Petroleum Reserve at its lowest level in records dating to August 1982. Continuing Hormuz tanker attacks limited the decline.",
+   "category": "market",
+   "severity": "medium",
+   "coords": null,
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "Rigzone (Bloomberg) — Oil Falls as Traders Take Profits",
+     "url": "https://www.rigzone.com/news/wire/oil_falls_as_traders_take_profits-03-dec-2026-185235-article/",
+     "date": "2026-12-03"
+    },
+    {
+     "name": "The National — Oil prices edge lower as rising US supply offsets Strait of Hormuz disruption",
+     "url": "https://www.thenationalnews.com/business/energy/2026/12/04/oil-prices-edge-lower-as-rising-us-supply-offsets-hormuz-disruption/",
+     "date": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-04-imo-hormuz-attack-intensity-record",
+   "date": "2026-12-03",
+   "title": "NYT: Hormuz fighting at highest intensity since summer; IMO tally reaches 150 incidents, 26 seafarer deaths",
+   "summary": "The New York Times reported that US-Iran fighting over the Strait of Hormuz has reached its highest intensity since the summer: Iranian forces attacked at least 15 commercial vessels in the second half of November, and US forces have intercepted roughly a dozen Iranian drones over the strait per day on average (reported, NYT via CNBC). The International Maritime Organization has counted 150 incidents in and around the strait since the war began on 28 February, through 2 December, including 26 seafarer deaths — up from the 133 incidents and 25 deaths IMO-linked counts reported in early November. The NYT, citing US officials, said US forces have suffered more damage than the Pentagon has publicly disclosed; that claim is not independently verified.",
+   "category": "shipping",
+   "severity": "medium",
+   "coords": null,
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "CNBC — Iran threatens to retaliate regionwide if its energy sites are hit",
+     "url": "https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html",
+     "date": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-04-kpler-iran-export-evasion-blockade",
+   "date": "2026-12-02",
+   "title": "WSJ/Kpler: tankers moved over $1bn of Iranian exports despite US naval blockade",
+   "summary": "The Wall Street Journal reported that Kpler tracking identified more than 180 cargoes of Iranian exports — liquefied petroleum gas, refined products and petrochemicals — worth an estimated $1 billion moving despite the US naval blockade of Iranian ports (reported, WSJ/Kpler via CNBC). The blockade, aimed at cutting off Tehran's oil revenue, was imposed in April, lifted in June after a preliminary understanding with Iran, and reimposed weeks later after that agreement collapsed.",
+   "category": "market",
+   "severity": "medium",
+   "coords": null,
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "CNBC — Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
+     "url": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html",
+     "date": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-04-senate-dems-blockade-funding-amendment",
+   "date": "2026-12-02",
+   "title": "Senate Democrats propose amendment requiring Congress authorize enforcement of Iran naval blockade",
+   "summary": "Democratic Sens. Tammy Duckworth, Tim Kaine and Jeff Merkley drafted an amendment to a stopgap government-funding bill that would block Pentagon spending on any use of force against Iran, including enforcement of the US naval blockade of Iranian ports, without congressional authorization; it would still allow the US to defend its personnel and facilities abroad, with the Pentagon required to notify Congress within three days of such spending (reported). The amendment had not been attached to the bill or brought to a vote as of 2 December.",
+   "category": "policy",
+   "severity": "low",
+   "coords": null,
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "CNBC — Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
+     "url": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html",
+     "date": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-03-houthi-missile-debris-riyadh-tower",
+   "date": "2026-12-03",
+   "title": "Houthi missile intercepted over Riyadh; debris hits office tower, injures four",
+   "summary": "The Saudi-led coalition said it intercepted a Houthi missile fired toward Riyadh on 3 December; Saudi Civil Defence said falling debris struck an office tower, injuring four people and prompting an emergency response (confirmed, via Saudi Civil Defence and coalition statements). No energy facility was reported hit.",
+   "category": "military",
+   "severity": "medium",
+   "coords": null,
+   "assets": [],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "Al Jazeera — Iran war live: IRGC says tanker hit in Hormuz; 4 injured in Riyadh attack",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked",
+     "date": "2026-12-03"
+    },
+    {
+     "name": "Khaleej Times — US-Israel-Iran-Saudi Arabia-Yemen war live updates, December 3, 2026",
+     "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-3-2026",
+     "date": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-03-irgc-further-mine-claims-hormuz",
+   "date": "2026-12-03",
+   "title": "Iran's navy claims further tanker mine strikes in Hormuz Dec 1-3; no independent confirmation",
+   "summary": "Iran's Revolutionary Guards navy said three tankers struck naval mines while leaving the Strait of Hormuz on 1 December, revised on 2 December to two tankers catching fire near Oman's Khasab and in the eastern strait, and claimed a further tanker exploded and caught fire after hitting a mine on an \"unauthorised\" southern route on 3 December (Iranian state media/IRGC claims, unverified; no vessel names, flags or independent confirmation found this run). Armed forces chief of staff Ali Abdollahi separately warned Tehran would target regional energy infrastructure if Iran's own facilities were struck.",
+   "category": "military",
+   "severity": "low",
+   "coords": [
+    26.2,
+    56.48
+   ],
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "unverified",
+   "sources": [
+    {
+     "name": "UPI — Iran claims three oil tankers struck mines near Strait of Hormuz",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/01/iran-hormuz-strait-oil-tankers-mines/9231796155567",
+     "date": "2026-12-01"
+    },
+    {
+     "name": "CNBC — Oil rises as Mideast disruptions offset ample supply",
+     "url": "https://www.cnbc.com/2026/12/02/oil-price-shipping-hormuz-wti-brent.html",
+     "date": "2026-12-02"
+    },
+    {
+     "name": "Al Jazeera — Iran war live: IRGC says tanker hit in Hormuz; 4 injured in Riyadh attack",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked",
+     "date": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-03-iran-threatens-regional-energy-infrastructure",
+   "date": "2026-12-02",
+   "title": "Iran's armed forces chief threatens regional energy infrastructure if Iran's is struck",
+   "summary": "Iran's armed forces chief of staff, Ali Abdollahi, said on 2 December that Tehran would target regional oil terminals and other energy infrastructure if Iran's own energy facilities were attacked (Iranian official statement, unverified). The warning came as Iran's Foreign Ministry separately said Iran \"reserves the right\" to counter the US naval blockade and warned Gulf states against helping enforce it (unverified).",
+   "category": "diplomatic",
+   "severity": "medium",
+   "coords": null,
+   "assets": [],
+   "confidence": "unverified",
+   "sources": [
+    {
+     "name": "CNBC — Oil rises as Mideast disruptions offset ample supply",
+     "url": "https://www.cnbc.com/2026/12/02/oil-price-shipping-hormuz-wti-brent.html",
+     "date": "2026-12-02"
+    },
+    {
+     "name": "Critical Threats Project / ISW — Iran Update, December 2, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-2-2026",
+     "date": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-03-mt-leader-mt-glasgow-tankers-struck-hormuz",
+   "date": "2026-12-02",
+   "title": "Liberia-flagged crude tanker, LNG carrier struck exiting Strait of Hormuz; crews safe",
+   "summary": "The Liberia-flagged crude tanker MT Leader was hit by a drone on 1 December and the Liberia-flagged LNG carrier MT Glasgow was struck by an unidentified projectile on 2 December while exiting the Strait of Hormuz, UKMTO said (confirmed, UKMTO advisory via Arab News). India's shipping minister Sarbananda Sonowal said all crew aboard both vessels — 10 Indian seafarers on MT Leader and 2 on MT Glasgow — were safe; no group claimed responsibility for either attack.",
+   "category": "shipping",
+   "severity": "medium",
+   "coords": null,
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "Arab News — LNG tanker struck in Hormuz Strait, maritime agency says",
+     "url": "https://www.arabnews.com/middle-east/lng-tanker-struck-in-hormuz-strait-maritime-agency-3014942",
+     "date": "2026-12-02"
+    },
+    {
+     "name": "India Shipping News — Another Liberia-flagged vessel carrying 2 Indian seafarers attacked in Hormuz, all crew safe: Shipping Minister",
+     "url": "https://indiashippingnews.com/maritime/another-liberia-flagged-vessel-carrying-2-indian-seafarers-attacked-in-hormuz-all-crew-safe-shipping-minister/",
+     "date": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-03-brent-wti-extend-gains",
+   "date": "2026-12-02",
+   "title": "Brent, WTI extend gains for second session to $95.33, $86.99 on Hormuz tanker attacks",
+   "summary": "Brent crude settled at $95.33/bbl on 2 December, up 54 cents, and WTI settled at $86.99/bbl, up 58 cents, extending the prior session's jump as attacks on shipping in the Strait of Hormuz kept a geopolitical risk premium in the market (confirmed settlement, CNBC). ING said oil continues to flow from the Persian Gulf, pointing to a growing supply surplus in 2027, which it said should limit further gains (analyst view, attributed).",
+   "category": "market",
+   "severity": "medium",
+   "coords": null,
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "CNBC — Oil rises as Mideast disruptions offset ample supply",
+     "url": "https://www.cnbc.com/2026/12/02/oil-price-shipping-hormuz-wti-brent.html",
+     "date": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-01-netanyahu-strike-paused-trump-no-deal",
+   "date": "2026-12-01",
+   "title": "AP: Netanyahu paused planned Iran strike after failing to win US backing; Trump rules out a deal",
+   "summary": "The Associated Press reported on 1 December, citing officials from two Middle Eastern countries, that Israeli Prime Minister Benjamin Netanyahu paused a strike on Iran planned for this week after failing to secure US backing for it (reported, AP via officials; not independently confirmed by Israel). Separately, President Trump said the same day that the US is \"not looking for an agreement in any way, shape, or form\" with Iran, adding he wants a long-term end to the war and is not seeking a change of Iran's leadership, though he would accept one (Reuters). Neither development changed any asset's operating status, but easing near-term escalation risk was cited by analysts as one factor capping Dec 1's oil-price rally.",
+   "category": "diplomatic",
+   "severity": "medium",
+   "coords": null,
+   "assets": [],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "AP via CP24 — Netanyahu backed off from striking Iran this week after failing to get US support, officials say",
+     "url": "https://www.cp24.com/news/world/2026/12/01/netanyahu-backed-off-from-striking-iran-this-week-after-failing-to-get-us-support-officials-say/",
+     "date": "2026-12-01"
+    },
+    {
+     "name": "Reuters via Yahoo News — Trump says US not looking for an agreement with Iran",
+     "url": "https://ca.news.yahoo.com/trump-says-us-not-looking-181338142.html",
+     "date": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-01-brent-wti-jump-hormuz-houthi",
+   "date": "2026-12-01",
+   "title": "Brent jumps 4.8% to $94.79, WTI to $86.41, on renewed Hormuz and Houthi risk",
+   "summary": "Brent (the February contract, now front-month after January expired) settled at $94.79/bbl on 1 December, up $4.35 (4.81%), and WTI settled at $86.41, up $4.01 (4.87%) — both rebounding from November's steepest monthly drop since March 2020 (confirmed settlement, CNBC via Reuters). CNBC tied the rally to Iran's navy claiming fresh mine strikes on tankers near the Strait of Hormuz and a Saudi-led coalition report that it intercepted Houthi cruise missiles and drones aimed at Riyadh and the Eastern Province on 1 December (coalition claim, unverified), plus an analyst-cited roughly 40% drop since late August in empty tanker capacity heading into the strait (reported). Iran's chief negotiator, Mohammad Baqer Qalibaf, said that if Iran cannot export its oil, no one else should (Iranian official statement, unverified). Gains were capped by Gulf crude exports running near 15 million b/d in September and October, the highest since February (Kpler data via Reuters).",
+   "category": "market",
+   "severity": "medium",
+   "coords": null,
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "CNBC — Oil rises as Mideast disruptions offset ample supply",
+     "url": "https://www.cnbc.com/2026/12/01/oil-mideast-disruptions-supply-wti-brent-hormuz.html",
+     "date": "2026-12-01"
+    },
+    {
+     "name": "CNBC — Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says",
+     "url": "https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html",
+     "date": "2026-12-01"
+    },
+    {
+     "name": "Reuters via Investing.com — Oil heads for first monthly loss in five on Middle East exports",
+     "url": "https://www.investing.com/news/commodities-news/oil-heads-for-first-monthly-loss-in-five-on-middle-east-exports-5054808",
+     "date": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-iraq-opec-exit-report",
+   "date": "2026-11-30",
+   "title": "Reuters: Iraq weighs pause or exit from OPEC amid Saudi capacity dispute; Baghdad, Saudi minister downplay",
+   "summary": "Reuters reported, citing people familiar with the matter, that Iraq is weighing suspending or ending its OPEC membership after a dispute with Saudi Arabia over an independent review of members' production capacity (reported). Iraq's Oil Ministry denied the reports in a post on X. Saudi Energy Minister Prince Abdulaziz bin Salman told CNBC he had not been told Iraq was considering leaving, and said OPEC+ delayed its 2027 output-quota decision to June 2027 because of Middle East security uncertainty rather than the capacity dispute.",
+   "category": "policy",
+   "severity": "medium",
+   "coords": null,
+   "assets": [],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "CNBC — Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
+     "url": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html",
+     "date": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-houthi-gas-facility-drone-strike-claim",
+   "date": "2026-11-30",
+   "title": "Houthis claim drone strike on Saudi gas facility, small fire reported",
+   "summary": "Houthi military spokesman Yahya Saree said the group struck a civilian gas facility in southwestern Saudi Arabia with a drone on 30 November, calling it retaliation for \"Saudi aggression\" (Houthi claim, unverified). A small fire resulted, per CNBC; no casualties were reported, and neither the facility nor its operator was identified by name, so no asset tracked here can be tied to the claim and no independent confirmation was found this run.",
+   "category": "military",
+   "severity": "low",
+   "coords": null,
+   "assets": [],
+   "confidence": "unverified",
+   "sources": [
+    {
+     "name": "CNBC — Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says",
+     "url": "https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html",
+     "date": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-irgc-third-tanker-mine-hormuz",
+   "date": "2026-11-30",
+   "title": "Iran's navy claims third tanker hit mine in Hormuz; US says it destroyed mine-laying drone boat",
+   "summary": "Iran's Revolutionary Guard Corps said a tanker caught fire and was abandoned early on 30 November after hitting a naval mine in the Strait of Hormuz's southern waters off Oman's Ghanam (Umm al-Ghanam) Island, the third such mine claim by Iran's navy in about a week; Tasnim said the vessel was one of three tankers that had entered a \"prohibited area\" with navigation systems off, and that the other two turned back (Iranian state media claims, unverified — no vessel name, flag or independent confirmation found this run). US Central Command said on 29 November it struck an Iranian unmanned surface vessel attempting to lay mines in the strait and that primary transit routes remain clear of mines, and separately denied Iranian navy claims that US forces had seized two Iranian tankers (CENTCOM statements, unverified). Iran's army commander, Amir Hatami, repeated that the strait will stay closed until Iran's conditions are met (unverified). A JMIC advisory cited by CNBC recorded 109 Hormuz crossings in the 72 hours to 29 November, versus a roughly 138-a-day pre-war average (reported).",
+   "category": "shipping",
+   "severity": "medium",
+   "coords": [
+    26.2,
+    56.48
+   ],
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "unverified",
+   "sources": [
+    {
+     "name": "CNBC — Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
+     "url": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html",
+     "date": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-houthis-vow-target-saudi-red-sea-ports",
+   "date": "2026-11-29",
+   "title": "Saudi-led coalition strikes Houthi targets; Houthis vow to target Jeddah, other Red Sea ports",
+   "summary": "The Saudi-led coalition said it intercepted a Houthi ballistic missile aimed at Riyadh on 29 November and destroyed a missile-launch platform in Yemen's Saada governorate that it said had been used to attack Aramco's Jazan refinery, and it warned civilians to leave the Yemeni Red Sea port of Ras Isa (coalition claims via spokesman Turki al-Maliki, unverified). Houthi military spokesman Yahya Saree said on X that the group would target the port of Jeddah and all Saudi Red Sea ports in response (Houthi claim, unverified); no attack on those ports has been reported. Those ports, along with Yanbu, are among the bypass routes used to move Saudi crude around the Strait of Hormuz, so a materialized attack would be energy-relevant.",
+   "category": "military",
+   "severity": "medium",
+   "coords": null,
+   "assets": [
+    "jazan-refinery",
+    "yanbu-terminal"
+   ],
+   "confidence": "unverified",
+   "sources": [
+    {
+     "name": "CNBC — Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports",
+     "url": "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html",
+     "date": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-opec-defers-2027-quotas",
+   "date": "2026-11-29",
+   "title": "OPEC+ defers 2027 output-quota decision to June after dispute with Iraq",
+   "summary": "OPEC+'s 29 November ministerial meeting ended without new 2027 production quotas: the group endorsed a Maximum Sustainable Production Capacity (MSC) assessment as the reference for setting 2027 baselines, but after Iraq and Kazakhstan pushed for higher allocations tied to their own capacity estimates, the group pushed the quota decision to its 43rd ministerial meeting on 6 June 2027 (or earlier, market conditions permitting), with further MSC deliberation due to conclude by end-March 2027. The seven core members (including Saudi Arabia, Russia and Iraq) kept existing output levels unchanged for now (confirmed; CNBC, Upstox).",
+   "category": "policy",
+   "severity": "medium",
+   "coords": null,
+   "assets": [],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "CNBC — Oil prices: Brent, WTI set for first monthly decline since June",
+     "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
+     "date": "2026-11-30"
+    },
+    {
+     "name": "Upstox — OPEC+ fails to agree on 2027 output levels, defers decision to June",
+     "url": "https://upstox.com/news/business-news/latest-updates/opec-fails-to-agree-on-2027-output-levels-defers-decision-to-june/article-204138",
+     "date": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-27-brent-weekly-gain-jizan-hormuz",
+   "date": "2026-11-27",
+   "title": "Brent settles at $95.44, logs first November weekly gain, after Jazan refinery strike",
+   "summary": "Brent crude futures settled down $1.13 (1.2%) at $95.44/bbl on 27 November in a holiday-shortened session, but still posted their first weekly gain in November, up about 3% (confirmed settlement, per CNBC/Reuters). WTI settled at $83.08, down about 1% from the prior settlement (no Thursday close for the US Thanksgiving holiday). The market continued to price in the Houthi strike that killed a worker and halted some operations at Aramco's Jazan refinery on 26 November, plus continuing Iranian attacks on Hormuz-area shipping; OPEC+ was reported set to keep Q1 2027 output targets unchanged at its Sunday meeting.",
+   "category": "market",
+   "severity": "medium",
+   "coords": null,
+   "assets": [
+    "jazan-refinery",
+    "strait-of-hormuz"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "CNBC — Brent oil posts weekly gain on Middle East supply fears",
+     "url": "https://www.cnbc.com/2026/11/27/brent-oil-wti-hormuz-middle-east.html",
+     "date": "2026-11-27"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-26-jazan-refinery-strike-worker-killed",
+   "date": "2026-11-26",
+   "title": "Houthi strike kills worker, halts some operations at Aramco's Jazan refinery",
+   "summary": "Saudi Arabia's Energy Ministry said a hostile aerial projectile struck Aramco's Jazan refinery on 26 November, killing a Nepalese worker and wounding several others and forcing a temporary halt to some operations; a fire was brought under control and emergency teams were assessing damage (confirmed, Saudi Energy Ministry via Saudi Press Agency, Reuters). The Saudi-led coalition said Yemen's Houthi movement carried out the attack and said it had destroyed a ballistic-missile launch platform in Hudaydah it said was used to launch it (coalition claim, unverified); the strike came a day after the Houthis claimed attacks on Ras Tanura, Jeddah and Jizan port.",
+   "category": "military",
+   "severity": "high",
+   "coords": [
+    16.73,
+    42.6
+   ],
+   "assets": [
+    "jazan-refinery"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "The Jerusalem Post (Reuters) — Houthi attack on Saudi Aramco's Jazan refinery kills worker, halts some operations",
+     "url": "https://www.jpost.com/middle-east/article-916252",
+     "date": "2026-11-26"
+    },
+    {
+     "name": "aNewz (Reuters) — Houthi strike kills Nepalese worker at Saudi Aramco refinery",
+     "url": "https://anewz.tv/region/middle-east/27347/houthi-strike-kills-nepalese-worker-at-saudi-aramco-refinery/news",
+     "date": "2026-11-27"
+    },
+    {
+     "name": "CNBC — Brent oil posts weekly gain on Middle East supply fears",
+     "url": "https://www.cnbc.com/2026/11/27/brent-oil-wti-hormuz-middle-east.html",
+     "date": "2026-11-27"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-26-centcom-disables-pacific-archer-gulf-of-oman",
+   "date": "2026-11-26",
+   "title": "CENTCOM says it disabled bulk carrier Pacific Archer off Bandar Abbas under Iran blockade",
+   "summary": "US Central Command said a US aircraft disabled the Palau-flagged bulk carrier Pacific Archer in the Gulf of Oman on 26 November after it left Bandar Abbas and ignored US Navy warnings not to breach the naval blockade on Iran; CENTCOM said it was the first such disabling it has announced since 7 November (CENTCOM claim via its own statement, unverified — no independent report of the incident found this run). Reuters reported the disabling on 28 November; Mohammad Mokhber, an adviser to Iran's supreme leader, said Iran would not allow the Strait of Hormuz blockade to stand, and navy commander Shahram Irani said efforts to break it were underway and Iranian ports remained active (Iranian officials' statements via state media, unverified — no detail given of how Iran would do this).",
+   "category": "military",
+   "severity": "medium",
+   "coords": [
+    25.5,
+    57.5
+   ],
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "unverified",
+   "sources": [
+    {
+     "name": "Critical Threats Project / ISW — Iran Update, November 27, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-november-27-2026",
+     "date": "2026-11-27"
+    },
+    {
+     "name": "gCaptain (Reuters) — US Disables Ship Trying To Leave Iran, As Tehran Vows To Confront Blockade",
+     "url": "https://gcaptain.com/us-disables-ship-trying-to-leave-iran-as-tehran-vows-to-confront-blockade/",
+     "date": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-28-piracy-ship-boarded-off-yemen",
+   "date": "2026-11-28",
+   "title": "Armed individuals board, then leave, cargo ship off Yemen in Gulf of Aden",
+   "summary": "UKMTO received a report that armed individuals had boarded and briefly taken command of a cargo ship about 64 nautical miles southwest of Balhaf, Yemen; the individuals left the vessel, the crew was reported safe, and the ship continued to its next port of call (reported; UKMTO advisory via Reuters/gCaptain). It was not immediately clear who was responsible, and the ship was not identified as a tanker.",
+   "category": "shipping",
+   "severity": "low",
+   "coords": [
+    13.2,
+    47.4
+   ],
+   "assets": [
+    "bab-el-mandeb"
+   ],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "gCaptain (Reuters/UKMTO) — Armed Individuals Exit Ship Off Yemen With Crew Safe",
+     "url": "https://gcaptain.com/armed-individuals-exit-ship-off-yemen-with-crew-safe/",
+     "date": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-24-iraq-orders-federal-takeover-kurdish-oil-fields",
+   "date": "2026-11-24",
+   "title": "Baghdad orders federal takeover of Kurdish-secured oil fields, border crossings",
+   "summary": "Iraqi Prime Minister Ali al-Zaidi ordered the federal Oil Ministry to take over management of oilfields in Kirkuk, Nineveh, Salahuddin and Diyala provinces that are in disputed territory but under Kurdish security control, directed the Border Ports Authority to take over all Kurdish-region crossings, and barred the Kurdistan Regional Government from approving oil exports except through the federal ministry, following an oil-smuggling investigation at the North Oil Company (confirmed; Reuters, Al Jazeera). Iraq's Federal Supreme Court issued a ruling the next day affirming federal authority over borders, oil exports and revenues. The KRG called the move unconstitutional and rejected it; thousands protested in Erbil on 26 November, and Baghdad denied reports of troop movements toward the region. Iraq's federal presidencies have agreed to a national dialogue on 1 December.",
+   "category": "policy",
+   "severity": "medium",
+   "coords": null,
+   "assets": [],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "Al Jazeera — How an oil feud is deepening rift between Baghdad and Iraq's Kurdish region",
+     "url": "https://www.aljazeera.com/news/2026/11/26/how-an-oil-feud-is-deepening-rift-between-baghdad-and-iraqs-kurdish-region",
+     "date": "2026-11-26"
+    },
+    {
+     "name": "Critical Threats Project / ISW — Iran Update, November 27, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-november-27-2026",
+     "date": "2026-11-27"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-26-oil-settles-96-hormuz-mines",
+   "date": "2026-11-26",
+   "title": "Brent settles at $96.57, highest close since Nov 6, on Ras Tanura claim and new Hormuz mine reports",
+   "summary": "Brent crude futures settled up $1.96 (1.2%) at $96.57/bbl on 26 November, their highest close since 6 November, as markets continued pricing in the Houthi-claimed Ras Tanura refinery strike and fresh Iranian mine claims in the Strait of Hormuz (confirmed settlement, per Reuters). WTI did not settle because of the US Thanksgiving holiday; it traded around $84.84/bbl intraday, per the same Reuters report.",
+   "category": "market",
+   "severity": "medium",
+   "coords": null,
+   "assets": [
+    "ras-tanura-refinery",
+    "ras-tanura-terminal",
+    "strait-of-hormuz"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "Global Banking & Finance (Reuters) — Oil rises on supply concerns as Iran claims mine strikes on ships",
+     "url": "https://www.globalbankingandfinance.com/oil-rises-supply-concerns-iran-claims-mine-strikes-ships/",
+     "date": "2026-11-26"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-26-irgc-mine-claim-khasab-hormuz",
+   "date": "2026-11-26",
+   "title": "Iran's IRGC claims two tankers hit mines, caught fire north of Oman's Khasab in Hormuz",
+   "summary": "Iran's Revolutionary Guards said two tankers, including a supertanker it said was carrying more than 2 million barrels of crude, exploded and caught fire after hitting sea mines while attempting an \"unauthorized\" transit of the Strait of Hormuz north of Oman's Khasab port (IRGC claim, unverified). No vessel was named, and no independent outlet or tracker had confirmed the claim as of this writing.",
+   "category": "military",
+   "severity": "low",
+   "coords": null,
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "unverified",
+   "sources": [
+    {
+     "name": "Global Banking & Finance (Reuters) — Oil rises on supply concerns as Iran claims mine strikes on ships",
+     "url": "https://www.globalbankingandfinance.com/oil-rises-supply-concerns-iran-claims-mine-strikes-ships/",
+     "date": "2026-11-26"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-25-oil-jumps-ras-tanura-claim",
+   "date": "2026-11-25",
+   "title": "Brent jumps 3.5% to $94.61 after Houthi claim of Ras Tanura refinery strike",
+   "summary": "Brent crude settled up 3.5% at $94.61/bbl and WTI up 2% at $83.68/bbl on 25 November, after Yemen's Houthis said they struck Saudi Arabia's Ras Tanura refinery and export complex with a missile (confirmed settlement, via CNBC citing Bloomberg pricing). PVM analyst Tamas Varga said the Houthi statement drove the rally and traders were also covering short positions ahead of the US Thanksgiving holiday; gains were capped by a larger-than-expected US crude inventory build (+1.1 million barrels in the week to 20 November) and continuing oversupply concerns.",
+   "category": "market",
+   "severity": "medium",
+   "coords": null,
+   "assets": [
+    "ras-tanura-refinery",
+    "ras-tanura-terminal"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "CNBC — Oil climbs after Houthis say they attacked Saudi refinery",
+     "url": "https://www.cnbc.com/2026/11/25/oil-wti-brent-hormuz-middle-east.html",
+     "date": "2026-11-25"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-25-houthi-ras-tanura-strike-claim",
+   "date": "2026-11-25",
+   "title": "Houthis claim missile strike on Saudi Arabia's Ras Tanura refinery; satellite imagery shows smoke plume",
+   "summary": "Houthi military spokesperson Yahya Sarea said Yemeni forces struck Saudi Arabia's Ras Tanura refinery and export complex, the kingdom's largest, with a ballistic missile (Houthi claim, unverified). Critical Threats Project/ISW reviewed satellite imagery showing a large smoke plume near the site and assessed it as likely confirming a strike, though the exact cause and extent of any damage are not independently established; Saudi authorities and Aramco made no public statement on the claim.",
+   "category": "military",
+   "severity": "high",
+   "coords": [
+    26.6,
+    50.1
+   ],
+   "assets": [
+    "ras-tanura-refinery",
+    "ras-tanura-terminal"
+   ],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "Critical Threats Project / ISW — Iran Update, November 25, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-november-25-2026",
+     "date": "2026-11-25"
+    },
+    {
+     "name": "CNBC — Oil climbs after Houthis say they attacked Saudi refinery",
+     "url": "https://www.cnbc.com/2026/11/25/oil-wti-brent-hormuz-middle-east.html",
+     "date": "2026-11-25"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-25-jizan-port-struck-jeddah-claimed",
+   "date": "2026-11-25",
+   "title": "Saudi officials confirm projectile hit Jizan port; Houthis also claim Jeddah strike",
+   "summary": "Saudi Joint Forces Command spokesperson Maj. Gen. Turki al-Maliki said an unspecified projectile struck Jizan port on 25 November, causing minor damage (reported, Saudi government statement via ISW/CTP). The Houthis, who a day earlier struck Hudaydah-area targets and warned they would hit \"all\" Saudi Red Sea ports, also claimed a strike on Jeddah port; Saudi authorities did not confirm that claim, and no independent report found it (Houthi claim, unverified).",
+   "category": "military",
+   "severity": "medium",
+   "coords": [
+    16.73,
+    42.6
+   ],
+   "assets": [
+    "jazan-refinery"
+   ],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "Critical Threats Project / ISW — Iran Update, November 25, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-november-25-2026",
+     "date": "2026-11-25"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-24-brent-rebounds-hormuz-attack-reports",
+   "date": "2026-11-24",
+   "title": "Brent rebounds 2.3% to $91.40 as Hormuz attack reports offset diplomacy hopes",
+   "summary": "Brent crude settled up 2.3% at $91.40/bbl and WTI up 2.4% at $82.05/bbl on 24 November, partly reversing the prior day's selloff, as reports of renewed Hormuz tanker attacks offset lingering Iran-diplomacy hopes in thin pre-Thanksgiving trading (confirmed, Bloomberg via Rigzone). Analysts also pointed to oversupply concerns from the IEA's latest surplus forecasts as a cap on the rebound.",
+   "category": "market",
+   "severity": "medium",
+   "coords": null,
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "Rigzone (Bloomberg) — Oil Climbs Despite Growing Oversupply Fears",
+     "url": "https://www.rigzone.com/news/oil_climbs_despite_growing_oversupply_fears-24-nov-2026-185160-article",
+     "date": "2026-11-24"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-24-hormuz-transits-fall-40pct-marinetraffic",
+   "date": "2026-11-24",
+   "title": "Hormuz-area Gulf vessel traffic down about 40% week-on-week, MarineTraffic data shows",
+   "summary": "MarineTraffic data cited by Al Jazeera showed vessels entering and exiting the Gulf fell to 125 in the week of 17-23 November from 226 in the week of 1-7 November, a drop of more than 40% (reported, MarineTraffic via Al Jazeera). The figure is steeper than UKMTO's 15% week-on-week decline reported five days earlier for a different weekly window, underscoring that Iran's continuing tanker attacks keep weighing on traffic through the strait.",
+   "category": "shipping",
+   "severity": "medium",
+   "coords": null,
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "Al Jazeera — Hormuz oil traffic is down 40 percent: Are Iran's tanker attacks working?",
+     "url": "https://www.aljazeera.com/news/2026/11/24/hormuz-oil-traffic-is-down-40-percent-are-irans-tanker-attacks-working",
+     "date": "2026-11-24"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-24-irgc-navy-mine-claim-east-hormuz",
+   "date": "2026-11-24",
+   "title": "Iran's navy, IRGC claim tankers hit mines east of Hormuz; no independent confirmation",
+   "summary": "Iran's navy and IRGC separately said tankers struck mines and caught fire east of the Strait of Hormuz, in a zone Iran calls restricted; army chief Amir Hatami and IRGC navy chief Ali Ozmaei said Iran is tightening control of the strait (IRGC/navy claims, unverified, per Tasnim News Agency). No independent outlet or tracker confirmed the claim as of this writing.",
+   "category": "military",
+   "severity": "low",
+   "coords": null,
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "unverified",
+   "sources": [
+    {
+     "name": "Tasnim News Agency — Iran's navy, IRGC statements on tanker mine claims east of Hormuz",
+     "url": "https://www.tasnimnews.ir/en/news/2026/11/24/3757033",
+     "date": "2026-11-24"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-oil-prices-fall-trump-iran-diplomacy",
+   "date": "2026-11-23",
+   "title": "Brent falls 3.5% to $89.37 as traders unwind Iran-escalation hedges",
+   "summary": "Brent crude settled down 3.5% at $89.37/bbl and WTI down 4.5% at $80.17/bbl on 23 November, as traders unwound hedges taken against a feared weekend escalation by US forces against Iran, after President Trump signaled more time for diplomacy with Tehran while saying he could resume the war next year if talks fail (confirmed, Rigzone via Reuters pricing). Brent is now down about 24% from a late-October high above $117. Kpler data cited by Gulf News put Middle East crude exports at 18.99 million b/d in October, above the pre-war average of 18.56 million b/d, even as Hormuz-specific flows slipped toward about 10 million b/d by 10 November from 13.4 million at the start of the month, as rising global supply forecasts added to the bearish tone.",
+   "category": "market",
+   "severity": "medium",
+   "coords": null,
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "Rigzone (Reuters) — Oil Falls as Trump Signals Iran Talks",
+     "url": "https://www.rigzone.com/news/wire/oil_falls_as_trump_signals_iran_talks-23-nov-2026-185152-article/",
+     "date": "2026-11-23"
+    },
+    {
+     "name": "Gulf News — Brent Drops to $88, WTI at $79: Why Oil Is Sliding Despite Iran's Tanker Attacks",
+     "url": "https://gulfnews.com/business/energy/brent-drops-to-88-wti-at-79-why-oil-is-sliding-despite-irans-tanker-attacks-1.500758802",
+     "date": "2026-11-24"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-22-houthi-rabigh-refinery-claim",
+   "date": "2026-11-22",
+   "title": "Houthis claim strike on Saudi Arabia's Rabigh refinery",
+   "summary": "Yemen's Houthi movement said on 22 November it struck the Petro Rabigh oil refinery and petrochemical complex in Rabigh, Mecca Province, with unspecified projectiles (Houthi claim, unverified, via a Houthi-affiliated Telegram channel). Saudi authorities and Aramco, which holds the majority stake in the Aramco-Sumitomo Chemical joint venture, made no statement on the claim, and no independent report confirmed damage or an output impact.",
+   "category": "military",
+   "severity": "low",
+   "coords": [
+    22.8,
+    39.03
+   ],
+   "assets": [],
+   "confidence": "unverified",
+   "sources": [
+    {
+     "name": "Critical Threats Project / ISW — Iran Update, November 22, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-november-22-2026",
+     "date": "2026-11-22"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-21-houthi-bab-el-mandeb-fortifications-claim",
+   "date": "2026-11-21",
+   "title": "Houthis reportedly fortifying Bab el-Mandeb coast with radar, launch sites",
+   "summary": "Unnamed military and local sources told Qatari-owned media on 21 November that Yemen's Houthi movement is building tunnels and berms along the Bab el-Mandeb coast, installing radar to detect passing vessels, and may be preparing missile and drone launch sites on Jabal Kahbub overlooking the strait (unverified, sourced to anonymous contacts). Critical Threats Project/ISW, which relayed the report, said it could not independently verify it; if accurate, consolidated Houthi control of the coastal terrain would let the group threaten shipping at closer range.",
+   "category": "military",
+   "severity": "low",
+   "coords": null,
+   "assets": [
+    "bab-el-mandeb"
+   ],
+   "confidence": "unverified",
+   "sources": [
+    {
+     "name": "Critical Threats Project / ISW — Iran Update, November 21, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-november-21-2026",
+     "date": "2026-11-21"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-19-iea-weo-hormuz-oil-losses",
+   "date": "2026-11-19",
+   "title": "IEA: war has cost 2.8 billion barrels of Gulf oil exports since February",
+   "summary": "The International Energy Agency's World Energy Outlook 2026, released 19 November, estimated that disruption through the Strait of Hormuz has cost about 2.8 billion barrels of cumulative Middle East oil export losses since the US-Israel-Iran war began in late February (confirmed, IEA). The IEA said global oil demand is on track to fall by about 2.7 million b/d in 2026 because of high fuel prices and disruption to energy-intensive industries, even as global production rose 2.3 million b/d in October to 105.4 million b/d as Gulf exports partly recovered. Under a conditional \"Low Hormuz\" scenario the agency modeled, not a forecast, shipping needs through the strait could fall to 8.5 million b/d by 2030 and under 2 million b/d by 2035 if the disruption accelerates a shift to electrification and other fuels.",
+   "category": "market",
+   "severity": "medium",
+   "coords": null,
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "International Business Times — IEA: Iran War Is Worst Oil Supply Disruption on Record",
+     "url": "https://www.ibtimes.com/iea-worst-oil-supply-disruption-iran-war-3809973",
+     "date": "2026-11-19"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-18-ukmto-hormuz-transits-fall",
+   "date": "2026-11-18",
+   "title": "Hormuz tanker transits fall 15% week-on-week, UKMTO data shows",
+   "summary": "UKMTO data reported by Al Jazeera on 22 November showed 263 ships transited the Strait of Hormuz in the week of 12-18 November, 15% fewer than the previous week and 20% fewer than the week before that; of those, only 37 were oil tankers, down from 52 the prior week (confirmed, UKMTO). Before the war, about 135 ships a day passed through the strait. Al Jazeera separately reported that UKMTO logged two tankers struck by unidentified projectiles near Oman on 21 November.",
+   "category": "shipping",
+   "severity": "medium",
+   "coords": null,
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "Al Jazeera — What's behind Iran's escalation of attacks in the Gulf?",
+     "url": "https://aljazeera.com/news/2026/11/22/whats-behind-irans-escalation-of-attacks-in-the-gulf",
+     "date": "2026-11-22"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-21-iran-attacks-bahrain-bases-hormuz-tankers",
+   "date": "2026-11-21",
+   "title": "Iran attacks US-linked bases in Bahrain; new tanker attacks hit near Hormuz",
+   "summary": "Iran launched two waves of drone and missile attacks on US-linked bases in Bahrain on 21 November, including Sheikh Isa Air Base; Bahrain's government confirmed the attacks and said its air defenses intercepted them, with a fire reported at a nearby civilian industrial compound and no injuries (confirmed, via Bahrain's government, reported by Euronews). Iran's Revolutionary Guards' claim to have hit Patriot air-defense batteries and a radar system was not confirmed by Bahrain or the US (IRGC claim, unverified). UKMTO separately reported two tankers struck by unidentified projectiles in or near the Strait of Hormuz the same day, and Iran's navy said a further tanker hit a naval mine and caught fire (IRGC claim, unverified). Qatari mediators held further talks with Iranian officials on 20-21 November; Foreign Minister Abbas Araghchi said reopening the strait remains possible if the US ends its naval blockade, lifts sanctions and acknowledges \"past mistakes.\"",
+   "category": "military",
+   "severity": "high",
+   "coords": [
+    25.9183,
+    50.6042
+   ],
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "Euronews — Iran attacks US bases in Bahrain as its tankers get ready to break the US blockade",
+     "url": "https://www.euronews.com/2026/11/21/iran-attacks-us-bases-in-bahrain-as-its-tankers-get-ready-to-break-the-us-blockade",
+     "date": "2026-11-21"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-20-iran-stages-tanker-convoy-kharg-island",
+   "date": "2026-11-20",
+   "title": "Iran stages 14-tanker convoy at Kharg Island to test US blockade",
+   "summary": "Iranian media (Fars News, IRGC-linked, and Tehran municipality outlet Hamshahri) reported on 18-20 November that Iran has loaded and crewed at least 14 tankers at its Kharg Island export terminal to attempt a run through the US naval blockade (Iranian claim, unverified). Independent ship-tracking firm Windward separately counted at least 16 tankers anchored off Kharg as of 17 November and 31 already-laden sanctioned tankers waiting near the blockade line in the Arabian Sea, and tracking group UANI recorded a roughly 200,000-barrel ship-to-ship transfer between the tankers Olym and Hao Fan south of the island the same day (independent tracking, reported by Bloomberg via The Maritime Executive). CENTCOM said any vessel receiving cargo from a blockaded ship is also treated as evading it; TankerTrackers.com, which first flagged the Kharg staging, later said a full convoy breakout was \"wishful thinking.\" Iran's Foreign Minister Abbas Araghchi said the US blockade \"must be broken,\" and Iranian officials warned of a \"fierce military response,\" including strikes on energy infrastructure across the Gulf, if the convoy is intercepted (Iranian claims, unverified).",
+   "category": "shipping",
+   "severity": "medium",
+   "coords": null,
+   "assets": [
+    "kharg-island",
+    "strait-of-hormuz"
+   ],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "The Maritime Executive — Reports Claim Iran Is Preparing Oil Convoy to Test U.S. Blockade",
+     "url": "https://maritime-executive.com/article/reports-claim-iran-is-preparing-oil-convoy-to-test-u-s-blockade",
+     "date": "2026-11-20"
+    },
+    {
+     "name": "Critical Threats Project / ISW — Iran Update, November 20, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-november-20-2026",
+     "date": "2026-11-20"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-20-houthi-shuqaiq-jizan-port-claim-saudi-strikes-houthi-power",
+   "date": "2026-11-20",
+   "title": "Houthis claim strikes on Jizan port, Shuqaiq power plant; Saudi coalition hits Houthi sites near Bab el-Mandeb",
+   "summary": "Houthi military spokesman Yahya Saree said on 20 November the group struck a power plant at al-Shuqaiq and the port at Jizan, Saudi Arabia (Houthi claim, unverified); Saudi Arabia's Energy Ministry reported no energy-facility impact. Separately, the Saudi-led Joint Forces Command said it struck Houthi missile- and drone-related sites in Hudaydah and Sanaa the same day; Houthi media and a Yemen analyst said some of the strikes hit Houthi-held power stations at Qahza and Mokha, near the Bab el-Mandeb chokepoint. CTP-ISW assessed the Saudi strikes likely targeted energy infrastructure but said it could not independently confirm which facilities were hit.",
+   "category": "military",
+   "severity": "low",
+   "coords": null,
+   "assets": [
+    "jazan-refinery",
+    "bab-el-mandeb"
+   ],
+   "confidence": "unverified",
+   "sources": [
+    {
+     "name": "Critical Threats Project / ISW — Iran Update, November 20, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-november-20-2026",
+     "date": "2026-11-20"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-18-centcom-blockade-ship-to-ship-transfers",
+   "date": "2026-11-18",
+   "title": "US expands Iran naval blockade to cover ship-to-ship oil transfers at sea",
+   "summary": "US Central Command's Joint Maritime Information Center (JMIC) issued guidance on 18 November that a vessel receiving cargo via a ship-to-ship transfer from a vessel subject to the blockade can be treated as evading it, even if that vessel never enters Iranian ports or coastal waters; such ships may be stopped, boarded, diverted, seized, or ordered back to the Iranian port the cargo originated from, and noncompliance \"may result in rapid escalation to disabling or destructive fire\" (JMIC guidance, as quoted). The US said it will not interfere with neutral shipping to and from non-Iranian destinations. The move extends blockade enforcement, in force since 14 July, to the ship-to-ship transfer networks that tracking groups say Iran has used to move crude, LPG and jet fuel past the blockade line.",
+   "category": "policy",
+   "severity": "medium",
+   "coords": null,
+   "assets": [
+    "strait-of-hormuz",
+    "kharg-island"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "The Maritime Executive — U.S. Naval Blockade Now Covers Vessels That Load Iranian Cargo at Sea",
+     "url": "https://maritime-executive.com/article/u-s-naval-blockade-now-covers-vessels-that-load-iranian-cargo-at-sea",
+     "date": "2026-11-18"
+    },
+    {
+     "name": "gCaptain — U.S. Targets Ship-to-Ship Transfers in Expanded Iran Maritime Blockade",
+     "url": "https://gcaptain.com/u-s-targets-ship-to-ship-transfers-in-expanded-iran-maritime-blockade/",
+     "date": "2026-11-18"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-19-houthi-jubail-jizan-claims-riyadh-tower",
+   "date": "2026-11-19",
+   "title": "Houthis claim strikes on Jubail petrochemical complex, Jizan; missile hits Riyadh tower",
+   "summary": "Yemen's Houthis said on 18-19 November they struck the Saudi Petrochemical Company (Sadaf) complex in Jubail, Eastern Province, and an unspecified \"sensitive target\" in Jizan province, home to Aramco's Jazan refinery; CTP-ISW said it could not confirm either claim (Houthi claims, unverified). Separately, a missile damaged the Public Investment Fund tower in Riyadh's King Abdullah Financial District on 19 November, Saudi officials and Reuters reported (three sources); the Houthis had claimed missile and drone attacks on Riyadh's airport and financial district that day but did not immediately claim the tower itself. No energy facility was reported hit in the Riyadh strike.",
+   "category": "military",
+   "severity": "low",
+   "coords": null,
+   "assets": [
+    "jubail-industrial-complex",
+    "jazan-refinery"
+   ],
+   "confidence": "unverified",
+   "sources": [
+    {
+     "name": "Critical Threats Project / ISW — Iran Update, November 19, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-november-19-2026",
+     "date": "2026-11-19"
+    },
+    {
+     "name": "The National — Saudi Arabia says Houthi attack hit wealth fund PIF tower in Riyadh",
+     "url": "https://www.thenationalnews.com/news/gulf/2026/11/19/saudi-sovereign-wealth-fund-tower-in-riyadh-damaged-in-houthi-strike/",
+     "date": "2026-11-19"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-18-russia-refinery-processing-down-45pct",
+   "date": "2026-11-18",
+   "title": "Ukrainian drone strikes cut Russian oil refining by about 45% since late October, Reuters reports",
+   "summary": "Industry sources told Reuters that Ukrainian drone attacks have cut Russia's combined crude processing by about 45% since late October, with operations disrupted or halted at 15 of the country's 35 major refineries, up from nine a week earlier. Combined processing fell to roughly 400,000 tonnes a day (about 3 million b/d), from more than 700,000 tonnes a day at the end of October; named plants include refineries at Ryazan, Yaroslavl and Kirishi plus sites in the Volga region. November's monthly average remains above 500,000 tonnes a day, 5-10% below the September-October level. Russia's energy ministry did not respond to Reuters' request for comment.",
+   "category": "infrastructure",
+   "severity": "medium",
+   "coords": null,
+   "assets": [],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "Reuters, via TimesLIVE — Ukraine drone strikes wiped out 45% of Russia's oil refining in November",
+     "url": "https://www.timeslive.co.za/news/world/2026-11-18-ukraine-drone-strikes-wiped-out-45-of-russias-oil-refining-in-november/",
+     "date": "2026-11-18"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-18-irgc-hormuz-mine-claim-kuwait-strikes",
+   "date": "2026-11-18",
+   "title": "Iran strikes Kuwait air base; IRGC claims new Hormuz mine strike",
+   "summary": "Iran's Artesh said its drones targeted Patriot air-defense systems and launchers at Kuwait's Ali al-Salem Air Base on 18 November; Kuwait's Army General Staff said its air defenses intercepted the drones, with no reported damage or casualties. Bahrain's Defense Force separately said it repelled several further Iranian aerial attacks the same day. Iran's IRGC Navy also claimed a vessel struck a naval mine and exploded on an \"unauthorized route\" through the Strait of Hormuz on 18 November, without naming the ship or giving casualty details; CTP-ISW said it has not observed evidence that Iran has successfully re-mined the strait's southern transit route (IRGC claim, unverified).",
+   "category": "military",
+   "severity": "medium",
+   "coords": null,
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "Critical Threats Project / ISW — Iran Update, November 18, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-november-18-2026",
+     "date": "2026-11-18"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-17-us-strikes-qeshm-island-irgc-missile-site",
+   "date": "2026-11-17",
+   "title": "US strikes IRGC missile site on Qeshm Island after Iranian drone attack on Bahrain base",
+   "summary": "Iran's IRGC claimed a drone strike on a US radar system at Sheikh Isa Air Base in Bahrain on 17 November; CENTCOM said the drones were intercepted with no damage to US equipment or personnel (IRGC claim, unverified; interception confirmed by CENTCOM). A US military official said US fighter jets then struck an IRGC missile launch site on Qeshm Island, in the Strait of Hormuz, the same day using precision munitions, describing it as a self-defense response; Iran's semi-official Mehr news agency said the strikes caused no casualties or damage to critical or public-service infrastructure (Iranian claim, unverified).",
+   "category": "military",
+   "severity": "medium",
+   "coords": [
+    26.8,
+    56.27
+   ],
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "The National — US jets strike IRGC missile launch site on Iran's Qeshm Island in 'self-defence'",
+     "url": "https://www.thenationalnews.com/news/us/2026/11/17/us-jets-strike-irgc-missile-launch-site-on-irans-qeshm-island-in-self-defence/",
+     "date": "2026-11-17"
+    },
+    {
+     "name": "Critical Threats Project / ISW — Iran Update, November 17, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-november-17-2026",
+     "date": "2026-11-17"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-16-tanker-on-phoenix-struck-oman",
+   "date": "2026-11-16",
+   "title": "Tanker On Phoenix struck by projectile off Oman near Hormuz exit",
+   "summary": "UKMTO said the Panama-flagged tanker On Phoenix was struck by an unknown projectile about three nautical miles off the Omani coast while exiting the Strait of Hormuz on 16 November, sparking an engine-room fire; the crew was unharmed and the vessel continued its voyage. Iran's Revolutionary Guards separately claimed unrelated tanker mine strikes in the strait around the same time without naming vessels; no independent confirmation was found for those claims.",
+   "category": "shipping",
+   "severity": "medium",
+   "coords": null,
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "SpazioCrypto — Brent Below $92 as Hormuz Attacks Fail to Lift Oil Prices (citing UKMTO advisory 207-26)",
+     "url": "https://en.spaziocrypto.com/macroeconomics/brent-falls-below-92-hormuz-attacks-oil-price/",
+     "date": "2026-11-17"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-15-houthis-retake-bab-el-mandeb-positions",
+   "date": "2026-11-15",
+   "title": "Yemeni forces withdraw from Bab el-Mandeb area; Houthis retake Perim Island positions",
+   "summary": "Yemeni government-aligned Southern Armed Forces announced on 15 November they had withdrawn from Dhubab Airport and the Bab el-Mandeb area to reinforce Aden; CTP-ISW assessed this was a likely response to a Houthi offensive in southeastern Lahij on 12 November that threatened the Mokha-Aden supply route. The pullback let the Houthis reoccupy Ras Menhali peninsula and Perim (Mayyun) Island, which overlook the strait's southern approach, according to satellite-imagery analysis reported by The Maritime Executive — reversing the Yemeni government's early-October claim to have retaken the island during 'Operation Yemen Dawn.' Commercial shipping through the strait has continued without a reported rise in attacks since the handover.",
+   "category": "military",
+   "severity": "high",
+   "coords": [
+    12.6667,
+    43.4167
+   ],
+   "assets": [
+    "bab-el-mandeb"
+   ],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "Critical Threats Project / ISW — Iran Update, November 15, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-november-15-2026-6afa2b8bbe2ed",
+     "date": "2026-11-15"
+    },
+    {
+     "name": "The Maritime Executive — Houthis Recapture Positions Overlooking Bab el Mandeb",
+     "url": "https://maritime-executive.com/article/houthis-recapture-positions-overlooking-the-bab-el-mandeb",
+     "date": "2026-11-15"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-15-houthi-pipeline-two-stations-claim",
+   "date": "2026-11-15",
+   "title": "Houthis claim drone strikes on two more East-West pipeline pumping stations",
+   "summary": "The Houthis said on 15 November they launched drones at two pumping stations on Saudi Arabia's East-West pipeline; CTP-ISW said it could not verify the claim. The Houthis separately claimed missile and drone strikes the same day on King Khalid International Airport and a 'financial center' in Riyadh, which Saudi Joint Forces Command said it intercepted along with drones near Mecca and Medina (Houthi claims, unverified).",
+   "category": "infrastructure",
+   "severity": "low",
+   "coords": null,
+   "assets": [
+    "east-west-pipeline"
+   ],
+   "confidence": "unverified",
+   "sources": [
+    {
+     "name": "Critical Threats Project / ISW — Iran Update, November 15, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-november-15-2026-6afa2b8bbe2ed",
+     "date": "2026-11-15"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-12-houthi-pipeline-yanbu-claim",
+   "date": "2026-11-12",
+   "title": "Houthis claim new strikes on East-West pipeline pumping station and Yanbu facility",
+   "summary": "Yemen's Houthis said they struck a pumping station on Saudi Arabia's East-West pipeline and an oil facility at Yanbu on 12 November; a Houthi military spokesperson separately denied targeting Mecca. Saudi Arabia did not immediately respond, and Reuters found no independent confirmation of damage to either site (Houthi claim, unverified).",
+   "category": "infrastructure",
+   "severity": "low",
+   "coords": null,
+   "assets": [
+    "east-west-pipeline",
+    "yanbu-terminal"
+   ],
+   "confidence": "unverified",
+   "sources": [
+    {
+     "name": "bdnews24 (Reuters) — Houthis claim attacks on Saudi pipeline, Yanbu facility",
+     "url": "https://bdnews24.com/world/middle-east/3owqsboxcw",
+     "date": "2026-11-13"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-09-saudi-pipeline-fire-medina",
+   "date": "2026-11-09",
+   "title": "Saudi Arabia reports limited fire on East-West pipeline in Medina region",
+   "summary": "Saudi Arabia's Energy Ministry said the East-West pipeline was hit in the Medina region on 9 November, causing a brief fire that was extinguished; the Saudi Press Agency reported no injuries or fatalities and said pipeline operations were unaffected. No party was identified as responsible.",
+   "category": "infrastructure",
+   "severity": "low",
+   "coords": null,
+   "assets": [
+    "east-west-pipeline"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "Al Jazeera — Saudi Arabia reports new attack on key East-West pipeline",
+     "url": "https://www.aljazeera.com/news/2026/11/9/saudi-arabia-reports-new-attack-on-key-east-west-pipeline",
+     "date": "2026-11-09"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-14-jones-act-waiver-90-day-extension",
+   "date": "2026-11-14",
+   "title": "Trump extends Jones Act waiver for oil and fertilizer shipping another 90 days",
+   "summary": "The Trump administration extended a Jones Act waiver letting foreign-flagged vessels move crude oil, gasoline, jet fuel, naphtha, LNG, fertilizer and other covered cargoes between US ports, for a further 90 days starting at 12:00am Monday, with no gap after the prior waiver expires. The administration cited high energy costs tied to the Iran war and Russian refinery damage; about 338 waiver voyages and roughly 90 million barrels of mostly refined fuel have moved between US ports since the waiver was first issued in March. Shipbuilders, labor unions and some lawmakers oppose the extension, arguing it undermines US-flag shipping.",
+   "category": "policy",
+   "severity": "low",
+   "coords": null,
+   "assets": [],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "gCaptain (Bloomberg) — Trump To Extend Shipping Waiver For Oil, Fertilizer For 90 Days",
+     "url": "https://gcaptain.com/trump-to-extend-shipping-waiver-for-oil-fertilizer-for-90-days/",
+     "date": "2026-11-14"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-14-irgc-tanker-mine-fire-eastern-hormuz",
+   "date": "2026-11-14",
+   "title": "Iran claims tanker fire after mine strike in eastern Strait of Hormuz; no independent confirmation",
+   "summary": "Iran's navy said an oil tanker caught fire on Nov 14 after hitting a naval mine in the eastern Strait of Hormuz, per Iranian state media (IRGC/navy claim, unverified). Reuters said it could not immediately verify the report; no vessel name, flag or casualty information was given. It follows an IRGC claim the day before that an LNG tanker hit a mine and exploded in the strait.",
+   "category": "military",
+   "severity": "low",
+   "coords": null,
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "unverified",
+   "sources": [
+    {
+     "name": "gCaptain — Oil Tanker On Fire After Hitting Mine In Hormuz",
+     "url": "https://gcaptain.com/oil-tanker-on-fire-after-hitting-mine-in-hormuz/",
+     "date": "2026-11-14"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-13-suez-canal-carriers-resume-transits",
+   "date": "2026-11-13",
+   "title": "Hapag-Lloyd, Maersk resume some Asia-Europe strings through the Suez Canal",
+   "summary": "Hapag-Lloyd and its Gemini alliance partner Maersk have begun shifting some Asia-Europe container strings back through the Suez Canal after months on the Cape of Good Hope diversion, with five Far East-South Europe services, one Far East-North Europe service and two India-Europe connections now routed via Suez; other northern European services still sail via the Cape. The India-Europe ME1/IOS service switched on Nov 2, with its first westbound departure from Salalah on Nov 4 and first eastbound sailing from Tangier around Nov 12-13. Hapag-Lloyd reported Q3 net profit of $999 million (vs. $172 million a year earlier) on freight rates up 28% to $1,808/TEU, and raised its full-year EBITDA guidance to $4.6-5.0 billion, citing tight capacity and elevated rates even as it still warned of geopolitical volatility.",
+   "category": "shipping",
+   "severity": "medium",
+   "coords": null,
+   "assets": [
+    "suez-canal"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "gCaptain — Hapag-Lloyd Profit Surges as Freight Rates Rise, Red Sea Services Return",
+     "url": "https://gcaptain.com/hapag-lloyd-profit-surges-as-freight-rates-rise-red-sea-services-return/",
+     "date": "2026-11-13"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-13-iea-russia-oil-revenue-5-month-high",
+   "date": "2026-11-13",
+   "title": "IEA: Russia's October oil export revenue hits five-month high as Gulf war lifts prices",
+   "summary": "The IEA said Russia's crude and petroleum-product export revenue reached about $21.2 billion in October, up roughly 65% year on year and the highest since May, with crude making up more than 80% of the total as Urals and ESPO blends topped $100/bbl. Crude export volumes held flat month on month at 5.33 million b/d (about 4% above a year earlier); petroleum-product exports rose to 1.49 million b/d, the highest since June but still about a third below year-earlier levels. The IEA linked the higher prices to the Iran war, including near-daily Hormuz tanker attacks and Houthi strikes on Saudi energy infrastructure, which lifted demand for Russian crude that reaches China and India without transiting Hormuz; Ukrainian drone strikes on refineries including Kirishi and Omsk cut Russian refining runs earlier in the month.",
+   "category": "market",
+   "severity": "medium",
+   "coords": null,
+   "assets": [],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "gCaptain (Bloomberg) — Russia Oil Revenues Hit Five-Month High on Crude Rally, IEA Says",
+     "url": "https://gcaptain.com/russia-oil-revenues-hit-five-month-high-on-crude-rally-iea-says/",
+     "date": "2026-11-13"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-13-iea-gulf-exports-82pct-ukmto-transits-down-65pct",
+   "date": "2026-11-13",
+   "title": "IEA: Gulf oil exports recover to 82% of pre-war crude levels in October; UKMTO says Hormuz transits still down 65%",
+   "summary": "The IEA's Oil Market Report said Gulf crude exports excluding Oman rose to about 15 million b/d in October, roughly 82% of pre-war volumes, as total Gulf oil exports reached 18.4 million b/d (about 74% of normal); refined-product and LPG exports stayed near half pre-war levels. The agency said global oil supply should exceed demand by 1.7 million b/d in the fourth quarter, reversing its earlier deficit forecast, as oil-on-water inventories rose 86 million barrels to their highest level since January. UKMTO's latest weekly assessment counted 139 outbound and 169 inbound Hormuz transits — a mix of AIS-tracked movements and unverifiable US-reported \"facilitated\" transits — about 65% below pre-conflict levels, and logged eight maritime security incidents, seven of them tanker attacks (five in the strait, two in the Arabian Gulf, one in the Gulf of Oman); none of the vessels sank.",
+   "category": "market",
+   "severity": "medium",
+   "coords": null,
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "gCaptain — Gulf Oil Exports Recover as Hormuz Shipping Struggles",
+     "url": "https://gcaptain.com/gulf-oil-exports-recover-as-hormuz-shipping-struggles/",
+     "date": "2026-11-13"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-13-irgc-lng-tanker-mine-claim-hormuz",
+   "date": "2026-11-13",
+   "title": "Iran claims LNG tanker hit mine in Hormuz; no independent confirmation",
+   "summary": "Iran's Revolutionary Guards navy said on Nov 13 that a tanker carrying LNG struck a naval mine and exploded in the Strait of Hormuz after using an \"unauthorized and dangerous route,\" per Iranian state media (IRGC claim, unverified; no vessel name, flag or independent confirmation given). It followed an IRGC claim the previous day, Nov 12, that four oil tankers had been hit by explosions in the strait after ignoring warnings to avoid restricted areas (also unverified). Reuters reported at least 10 ships were hit in the first 10 days of November, after a record 37 attacks in October per Washington Institute for Near East Policy data — the highest monthly total since the war began in late February.",
+   "category": "military",
+   "severity": "low",
+   "coords": null,
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "unverified",
+   "sources": [
+    {
+     "name": "gCaptain — Iran Says Tanker Carrying LNG Hit Mine, Suffered Explosion in Hormuz",
+     "url": "https://gcaptain.com/iran-says-tanker-carrying-lng-hit-mine-suffered-explosion-in-hormuz/",
+     "date": "2026-11-13"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-11-dominica-prosperity-tanker-ablaze-uae",
+   "date": "2026-11-11",
+   "title": "Crude tanker set ablaze off UAE in fresh wave of Gulf and Hormuz attacks",
+   "summary": "The Liberia-flagged crude tanker Dominica Prosperity caught fire after an unidentified projectile struck its engine room about 14 nautical miles northwest of Ras Al Khaimah's Mina Saqr port on Nov 11, UKMTO reported; the UAE Coast Guard evacuated all 22 crew, 19 of them Indian nationals, with no casualties, India's shipping minister said. Reuters, citing ship manager MARISKS, named the operator as South Korea's Sinokor Maritime. A JMIC advisory issued Nov 12 grouped the strike with two further attacks in the same window: the tanker Fujairah Energy, hit while eastbound in the Gulf on Nov 10 with several crew injured, and the NCC Fajr, struck transiting the Strait of Hormuz north of Khasab, Oman, on Nov 11, with its crew reported safe. None of the projectiles' origin has been established.",
+   "category": "shipping",
+   "severity": "medium",
+   "coords": [
+    26.05,
+    56.03
+   ],
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "gCaptain — Tanker Ablaze Off UAE as More Attacks Rattle Gulf Shipping",
+     "url": "https://gcaptain.com/tanker-ablaze-off-uae-as-more-attacks-rattle-gulf-shipping/",
+     "date": "2026-11-12"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-11-orlen-terminates-qatarenergy-lng-contract",
+   "date": "2026-11-11",
+   "title": "Poland's Orlen ends long-term LNG contract with QatarEnergy, citing war disruption",
+   "summary": "Polish energy company Orlen said it terminated one of its long-term LNG supply contracts with QatarEnergy, originally set to run to 2034, because QatarEnergy could not deliver the gas due to disruption from the Middle East conflict. Orlen said the deal — worth about €570 million ($637 million) this year — stays in force for a further 60 days and that it keeps a second, separate supply contract with Qatar; it has separately signed new LNG deals with projects in Texas and Louisiana. It is the first such contract annulment by a QatarEnergy customer since the war began.",
+   "category": "market",
+   "severity": "medium",
+   "coords": null,
+   "assets": [
+    "ras-laffan-lng"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "gCaptain (Bloomberg) — Qatar Loses First LNG Customer Since War Disrupted Flows",
+     "url": "https://gcaptain.com/qatar-loses-first-lng-customer-since-war-disrupted-flows/",
+     "date": "2026-11-11"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-11-imo-chief-solas-enforcement-hormuz",
+   "date": "2026-11-11",
+   "title": "IMO chief urges stricter enforcement of shipping-safety rules in the Strait of Hormuz",
+   "summary": "IMO Secretary-General Arsenio Dominguez called on flag, port and coastal states to more strictly enforce international maritime safety rules, including SOLAS, in the Strait of Hormuz, citing substandard ships, vessels hiding their IMO numbers, and ships sailing under fraudulent registrations. He urged shipowners to stop commercial activity that exposes seafarers to unacceptable risk and renewed his call for a political solution. The IMO said it had verified 133 incidents involving merchant vessels as of Nov 10, with 25 seafarers killed, following an IMO Council meeting (Nov 2-6) that condemned attacks on shipping.",
+   "category": "policy",
+   "severity": "low",
+   "coords": null,
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "gCaptain — IMO Chief Calls for Strict Enforcement of SOLAS Rules in Strait of Hormuz",
+     "url": "https://gcaptain.com/imo-chief-calls-for-strict-enforcement-of-solas-rules-in-strait-of-hormuz/",
+     "date": "2026-11-11"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-10-adnoc-vessel-ukmto-tanker-strike-hormuz",
+   "date": "2026-11-10",
+   "title": "ADNOC vessel damaged in Gulf attack as UKMTO reports fresh tanker strike near Hormuz",
+   "summary": "ADNOC Logistics & Services said one of its vessels was damaged in an attack in Gulf waters on the afternoon of Nov 10; the company gave no vessel name or details on the extent of damage. Separately, UKMTO reported a tanker was struck by an unidentified projectile about 19 nautical miles northeast of Limah, Oman, near the Strait of Hormuz, at 1338 UTC; the vessel's master reported all crew safe with no environmental impact. UKMTO did not establish the projectile's origin, and it is unclear whether the two incidents are connected.",
+   "category": "shipping",
+   "severity": "medium",
+   "coords": [
+    26.16,
+    56.67
+   ],
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "gCaptain — ADNOC Vessel Damaged in Gulf Attack as UKMTO Reports Fresh Tanker Strike Near Hormuz",
+     "url": "https://gcaptain.com/adnoc-vessel-damaged-in-gulf-attack-as-ukmto-reports-fresh-tanker-strike-near-hormuz/",
+     "date": "2026-11-10"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-10-russia-refining-capacity-cut-30pct",
+   "date": "2026-11-10",
+   "title": "Reuters: Ukrainian strikes have cut Russia's oil refining capacity by about 30%",
+   "summary": "Reuters reported, citing two industry sources, that Ukrainian drone attacks since late October — when a truce on energy strikes collapsed — have disrupted or caused emergencies at nine of Russia's 35 major refineries, cutting roughly 300,000 tonnes a day (about 2.2 million barrels) of capacity, around 30% of total primary capacity of about 930,000 tonnes a day. Refinery throughput was about 700,000 tonnes a day at the end of October; sources estimated the actual drop in crude processing at up to 200,000 tonnes a day. Named plants include refineries in Ryazan, Yaroslavl and the Volga region; Russia's second-largest refinery, Kirishi, was separately struck and set on fire on Nov 9.",
+   "category": "infrastructure",
+   "severity": "high",
+   "coords": null,
+   "assets": [],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "gCaptain (Reuters) — Recent Ukrainian Attacks Have Reduced Russia's Oil Processing Capacity By 30%, Sources Say",
+     "url": "https://gcaptain.com/recent-ukrainian-attacks-have-reduced-russias-oil-processing-capacity-by-30-sources-say/",
+     "date": "2026-11-10"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-10-qatar-lng-loadings-half-prewar",
+   "date": "2026-11-10",
+   "title": "Qatar's LNG loadings climb to roughly half pre-war pace",
+   "summary": "Bloomberg reported, citing Kpler and Copernicus ship-tracking data, that LNG loadings from Qatar's Ras Laffan terminal have risen to a 10-day moving average of 13-15 cargoes so far in November, up from about 11 in October and roughly half the pre-war pace. Eleven laden Qatari LNG tankers exited the Strait of Hormuz in the 10 days through Nov 8. Both loadings and Hormuz-transit figures rely on ship-tracking data that is hard to verify independently, since many vessels do not transmit their positions.",
+   "category": "market",
+   "severity": "medium",
+   "coords": null,
+   "assets": [
+    "ras-laffan-lng"
+   ],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "gCaptain (Bloomberg) — Qatar LNG Loadings Pick Up to Around Half of Pre-War Levels",
+     "url": "https://gcaptain.com/qatar-lng-loadings-pick-up-to-around-half-of-pre-war-levels/",
+     "date": "2026-11-10"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-10-record-hormuz-tanker-attacks-october",
+   "date": "2026-11-10",
+   "title": "Reuters: record 37 tanker attacks in Strait of Hormuz in October",
+   "summary": "Reuters reported Nov 10, citing Washington Institute for Near East Policy data, that as many as 37 vessels were attacked in the Strait of Hormuz in October, a record for the war. The figure adds to the IMO's separate count of at least 130 commercial-vessel incidents and 25 seafarers killed in the Middle East since the war began, underlining continued risk to shipping even as oil prices eased earlier in the week.",
+   "category": "shipping",
+   "severity": "medium",
+   "coords": [
+    26.5,
+    56.3
+   ],
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "Oilprice.com, via Yahoo Finance — Oil Prices Rise As Iran Peace Optimism Fades",
+     "url": "https://finance.yahoo.com/energy/articles/oil-prices-rise-iran-peace-054500318.html",
+     "date": "2026-11-10"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-09-imo-warns-shipping-attacks",
+   "date": "2026-11-09",
+   "title": "IMO warns of mounting seafarer toll from attacks on shipping near Hormuz, Red Sea, Black Sea",
+   "summary": "The International Maritime Organization said at least 130 incidents involving commercial vessels have been confirmed since the Iran war began, with 25 seafarers killed in the Middle East, most recently aboard the tanker Velos Sapphire. It also condemned Houthi attacks in the Red Sea and Bab al-Mandab and Russian attacks on shipping and ports supporting Ukraine's Black Sea corridor, and called on member states to keep shipping lanes open and avoid unlawful acts endangering vessels and crews.",
+   "category": "policy",
+   "severity": "medium",
+   "coords": null,
+   "assets": [
+    "strait-of-hormuz",
+    "bab-el-mandeb"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "gCaptain — IMO Warns of Mounting Human Toll as Attacks on Commercial Shipping Continue",
+     "url": "https://gcaptain.com/imo-warns-of-mounting-human-toll-as-attacks-on-commercial-shipping-continue/",
+     "date": "2026-11-09"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-09-russia-arctic-lng2-heavy-lift-ships",
+   "date": "2026-11-09",
+   "title": "Russia takes ownership of two Chinese heavy-lift ships that supplied its sanctioned Arctic LNG 2 project",
+   "summary": "The heavy-lift carriers Bright and Glory, previously owned by China's Guangdong Nan Feng Shipping and used to ferry modules for Novatek's sanctioned Arctic LNG 2 project, now show as Russian-flagged and owned by Russia's Eco Shipping LLC on AIS and the Equasis vessel registry. The ships had sailed with transponders off across the Northern Sea Route in September to deliver power-generation modules to the project's Utrenniy terminal; bringing them under Russian ownership gives Moscow more direct control of the project's shipping logistics as it tries to keep LNG trains running under Western sanctions.",
+   "category": "policy",
+   "severity": "low",
+   "coords": [
+    68.97,
+    33.09
+   ],
+   "assets": [],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "gCaptain (Malte Humpert) — Russia Takes Control of Two Chinese Heavy-Lift Ships Used for Arctic LNG 2 Deliveries",
+     "url": "https://gcaptain.com/russia-takes-control-of-two-chinese-heavy-lift-ships-used-for-arctic-lng-2-deliveries/",
+     "date": "2026-11-09"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-08-iraq-us-understandings-hormuz-exports",
+   "date": "2026-11-08",
+   "title": "Iraq says it reached understandings with US to keep oil exports moving through Hormuz",
+   "summary": "Iraqi Foreign Minister Fuad Hussein told Al Jazeera that Baghdad has reached understandings with Washington to keep Iraqi crude moving through the Strait of Hormuz via a shipping lane near Oman. He put Iraq's combined losses from the Iran war and the export disruptions at $60 billion. Iraqi energy officials said exports recovered in October to about 3.5 million barrels a day, up from 2.65 million bpd in September, after a sharp drop the month before. Reuters could not independently confirm the terms of the arrangement.",
+   "category": "policy",
+   "severity": "medium",
+   "coords": null,
+   "assets": [
+    "basra-oil-terminal",
+    "rumaila-oil"
+   ],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "Reuters, via gCaptain — Iraq Has Reached Understandings With US To Allow Oil Exports Through Hormuz",
+     "url": "https://gcaptain.com/iraq-has-reached-understandings-with-us-to-allow-oil-exports-through-hormuz/",
+     "date": "2026-11-08"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-08-egypt-gas-cuts-fertilizer-33pct",
+   "date": "2026-11-08",
+   "title": "Egypt deepens gas cuts to fertilizer plants to 33% as import costs squeeze budget",
+   "summary": "Abu Qir Fertilizers disclosed to the Egyptian Exchange that its natural gas allocation was cut 33%, effective Nov 8, up from a 20% cut announced about a week earlier; KIMA and other producers reported similar reductions. Egypt's government has been diverting gas away from industry to cut costly LNG imports as wartime energy prices strain its budget, alongside a 30% cut to the government's own fuel use and a 20% cut to its electricity use. Misr Fertilizers Production Co. (MOPCO) said its own operations continue uninterrupted.",
+   "category": "policy",
+   "severity": "medium",
+   "coords": null,
+   "assets": [],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "Egypt Oil & Gas — Government Cuts Gas Supplies to Abu Qir Fertilizers by 33%",
+     "url": "https://egyptoil-gas.com/news/government-cuts-gas-supplies-to-abu-qir-fertilizers-by-33/",
+     "date": "2026-11-09"
+    },
+    {
+     "name": "Egypt Oil & Gas — MOPCO Reports Uninterrupted Operations Despite Reported Gas Supply Cuts to Fertilizer Plants",
+     "url": "https://egyptoil-gas.com/news/mopco-reports-uninterrupted-operations-despite-reported-gas-supply-cuts-to-fertilizer-plants/",
+     "date": "2026-11-03"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-08-traders-seek-sanctioned-tanker-licenses",
+   "date": "2026-11-08",
+   "title": "Trafigura, Vitol, Mercuria, ADNOC seek US licenses for sanctioned tankers",
+   "summary": "Bloomberg reported that at least four companies — Trafigura, Vitol, Mercuria and Abu Dhabi National Oil Co. — are in talks with the US Treasury for licenses to buy or lease US-blacklisted tankers, covering about 50 of the roughly 1,600 vessels currently under US sanctions (462 of them crude tankers, as of Nov 4). No decisions have been finalized, and any license would apply only to US sanctions; the EU and UK maintain separate lists. The move follows Energy Secretary Chris Wright's October announcement letting investors refurbish idled sanctioned tankers for legal crude transport, part of the response to a shortage of vessels and record freight rates since the war disrupted shipping.",
+   "category": "market",
+   "severity": "medium",
+   "coords": null,
+   "assets": [],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "Bloomberg, via gCaptain — Oil Traders In Talks With US To Get Sanctioned Ships Back To Sea",
+     "url": "https://gcaptain.com/oil-traders-in-talks-with-us-to-get-sanctioned-ships-back-to-sea/",
+     "date": "2026-11-08"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-08-irgc-mine-claims-blasts-not-us",
+   "date": "2026-11-07",
+   "title": "Iran's Guards claim two more tankers mined near Hormuz; state media suggests blasts weren't US strikes",
+   "summary": "Iran's Revolutionary Guards Navy said two oil tankers caught fire after hitting mines on an \"unauthorized route\" through the Strait of Hormuz on Nov 7, and Fars News later reported a third tanker suffered an explosion and caught fire (IRGC and Fars claims, unverified). Blasts were separately heard across southern Iran that evening, including on Qeshm Island, where Tasnim reported two missile impacts with no official damage assessment; Iranian state television said no missile strikes on Iranian territory had been confirmed and suggested the explosions could be linked to Iran's own military activity in the strait rather than a US attack. Reuters said it could not independently confirm any of the reported strikes. Separately, UKMTO reported an incident involving a bulk carrier and military forces about 18 nautical miles east of Khor Fakkan, UAE, with damage unknown — the same area and day as the US military's disabling of a cargo vessel reported Nov 7, though it is unclear if they are the same incident.",
+   "category": "military",
+   "severity": "low",
+   "coords": null,
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "unverified",
+   "sources": [
+    {
+     "name": "Reuters, via gCaptain — Iran Suggests Blasts Are Not US Attacks As Both Sides Report Ships Hit",
+     "url": "https://gcaptain.com/iran-suggests-blasts-are-not-us-attacks-as-both-sides-report-ships-hit/",
+     "date": "2026-11-08"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-07-us-disables-cargo-vessel-gulf-of-oman",
+   "date": "2026-11-07",
+   "title": "US forces disable cargo ship breaching Iran blockade in Gulf of Oman",
+   "summary": "US Central Command said a US military aircraft fired precision munitions at the stern of a St Kitts-flagged cargo ship in the Gulf of Oman on Nov 7, disabling it after its crew repeatedly ignored warnings not to breach the US naval blockade on Iran; the vessel had called at an Iranian port. CENTCOM reported no casualties and said it is forming a new task force to counter Iran's movement of weapons and other sanctioned materials across its land borders and the Caspian Sea. President Trump has separately threatened a renewed offensive against Iran, which has threatened retaliation against Gulf energy infrastructure.",
+   "category": "military",
+   "severity": "high",
+   "coords": null,
+   "assets": [],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "Reuters, via gCaptain — US Military Says It Disabled Cargo Vessel In Gulf Of Oman",
+     "url": "https://gcaptain.com/us-military-says-it-disabled-cargo-vessel-in-gulf-of-oman/",
+     "date": "2026-11-07"
+    },
+    {
+     "name": "Euronews — US forces strike commercial vessel in Gulf of Oman after crew 'ignored repeated warnings'",
+     "url": "https://www.euronews.com/2026/11/08/us-forces-strike-commercial-vessel-in-gulf-of-oman-after-crew-ignored-repeated-warnings",
+     "date": "2026-11-08"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-06-iran-exports-near-zero-fge",
+   "date": "2026-11-06",
+   "title": "Iranian oil exports near zero under US blockade; FGE sees deal unlikely soon",
+   "summary": "Bloomberg vessel-tracking data showed Iran loaded no crude for export in September or October, the first such gap since the war began in February, as the US naval blockade has throttled flows. The nonprofit United Against Nuclear Iran counted at least 54 tankers carrying Iranian oil and petroleum products idling offshore, plus about 11 LPG carriers that have passed the blockade. FGE Chairman Emeritus Fereidun Fesharaki told Bloomberg TV a near-term deal to end the war is unlikely — \"we are even worse than we were before the June MOU\" — and estimated roughly 200,000-300,000 b/d of Iranian oil still reaches the market via Iraq, an unconfirmed routing he did not detail further.",
+   "category": "market",
+   "severity": "medium",
+   "coords": null,
+   "assets": [],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "Bloomberg TV, via gCaptain — Iran Oil Exports Near Zero But Peace Deal Not Likely, FGE Says",
+     "url": "https://gcaptain.com/iran-oil-exports-near-zero-but-peace-deal-not-likely-fge-says/",
+     "date": "2026-11-06"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-05-velos-sapphire-tanker-attack",
+   "date": "2026-11-05",
+   "title": "Seafarer killed in suspected missile attack on tanker in the Gulf",
+   "summary": "One seafarer was killed when an explosion, believed to have been caused by a missile attack, struck the Marshall Islands-flagged products tanker MT Velos Sapphire as it sailed unladen toward Bahrain in the Gulf on Nov 5, its manager Velos Tankers said. The crew extinguished the resulting fire; no pollution was reported, and the vessel was taken to Khalifa Bin Salman Port in Bahrain for an investigation into the hull damage. No party has claimed responsibility.",
+   "category": "shipping",
+   "severity": "high",
+   "coords": null,
+   "assets": [],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "Reuters, via gCaptain — Seafarer Killed in Suspected Missile Attack on Tanker in Gulf",
+     "url": "https://gcaptain.com/seafarer-killed-in-suspected-missile-attack-on-tanker-in-gulf/",
+     "date": "2026-11-06"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-06-us-strikes-qeshm-air-defense",
+   "date": "2026-11-06",
+   "title": "Trump: US hit Iranian air-defense system on Qeshm Island, calls it 'minor'",
+   "summary": "President Trump said US forces carried out a new, limited strike on Nov 6 targeting an Iranian air-defense system on Qeshm Island in the Strait of Hormuz, distinct from a separate US strike there on Nov 2. Speaking after arriving in West Palm Beach, Florida, Trump called the action \"minor\" and said it knocked out the system in \"about 15 minutes, maybe five.\" Iranian state media reported two explosions in Qeshm's Suza area; no casualties were reported, and the Pentagon did not detail the target. CENTCOM has not ordered a return to major combat, and the strike came as Tehran reviewed a Qatari-mediated proposal on its nuclear program.",
+   "category": "military",
+   "severity": "medium",
+   "coords": [
+    26.75,
+    55.95
+   ],
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "The Associated Press, via NBC News — U.S. military carries out new, targeted strikes on Iran",
+     "url": "https://www.nbcnews.com/news/us-news/us-military-carries-new-targeted-strikes-iran-rcna607969",
+     "date": "2026-11-07"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-06-oil-swings-escalation-risk",
+   "date": "2026-11-06",
+   "title": "Oil swings on escalation risk; Rapidan sees 80% odds of renewed Iran fighting",
+   "summary": "Brent fell almost 9% on Nov 4 after Democrats' midterm win, rebounded 3.9% to a $98.29 settlement on Nov 5, then eased slightly to about $98.19 on Nov 6 (Bloomberg, via Rigzone; Trading Economics). Rapidan Energy Group's Bob McNally told CNBC he sees an 80% probability that US-Iran military fighting resumes, citing the unresolved dispute over Iran's nuclear program, and said both benchmarks could climb back above $100/bbl if tensions flare; Lombard Odier's Samy Chaar and Luca Bindelli were reported to share that view.",
+   "category": "market",
+   "severity": "medium",
+   "coords": null,
+   "assets": [],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "Rigzone (Bloomberg) — Oil Rebounds After Sharp Iran War Selloff",
+     "url": "https://www.rigzone.com/news/wire/oil_rebounds_after_sharp_iran_war_selloff-05-nov-2026-185023-article/",
+     "date": "2026-11-05"
+    },
+    {
+     "name": "CNBC — Oil prices rise as investors weigh renewed U.S.-Iran conflict risks after midterm elections",
+     "url": "https://www.cnbc.com/2026/11/06/oil-price-today-brent-wti.html",
+     "date": "2026-11-06"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-05-iran-nuclear-proposal-qatar",
+   "date": "2026-11-05",
+   "title": "Iran sends nuclear proposal to US via Qatar, Reuters reports",
+   "summary": "A senior Iranian official told Reuters that Iran has sent a new proposal on its nuclear program to Washington through Qatari mediators, per Bloomberg's report of the Reuters account, as markets priced in hopes of easing tensions. The New York Times separately reported Iran is reviewing proposals mediators have presented on the nuclear issue. Qatar's foreign ministry has said both sides remain committed to the mediation process.",
+   "category": "diplomatic",
+   "severity": "medium",
+   "coords": null,
+   "assets": [],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "Rigzone (Bloomberg) — Oil Rebounds After Sharp Iran War Selloff",
+     "url": "https://www.rigzone.com/news/wire/oil_rebounds_after_sharp_iran_war_selloff-05-nov-2026-185023-article/",
+     "date": "2026-11-05"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-05-nyt-us-forces-combat-ready",
+   "date": "2026-11-04",
+   "title": "NYT: thousands of US forces positioned to resume major combat against Iran",
+   "summary": "The New York Times reported on Nov 4, citing unnamed Pentagon officials, that thousands of US air and naval forces are positioned to resume major combat operations against Iran if President Trump orders it. Iranian leaders warned of repercussions if the US or Israel take further military action; Iran's Supreme Leader Mojtaba Khamenei said there should be \"not the slightest inclination toward submission\" to Washington, and IRGC Ground Force commander Brig. Gen. Mohammad Karami said continued Iranian action would bring further \"victories.\"",
+   "category": "military",
+   "severity": "high",
+   "coords": null,
+   "assets": [],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "Al Jazeera — Iran says tankers struck in Hormuz amid fears of new US attack",
+     "url": "https://www.aljazeera.com/news/2026/11/5/iran-says-tankers-struck-in-hormuz-amid-fears-of-new-us-attack",
+     "date": "2026-11-05"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-05-irgc-army-mine-claims-continue",
+   "date": "2026-11-05",
+   "title": "Iran's Guards, army claim more tankers hit mines near Hormuz; tolls diverge again",
+   "summary": "Iran's Revolutionary Guards told Fars News that a tanker struck a mine on an \"illegal passageway\" south of the Strait of Hormuz and caught fire, and that a supertanker and the tugboat that approached to help also caught fire. Iran's army separately told IRNA that one tanker hit a mine early on Nov 5 east of the strait and two more around midday, revising an earlier same-day count of three. Neither account has been independently confirmed, continuing a pattern of inconsistent Iranian tolls.",
+   "category": "military",
+   "severity": "low",
+   "coords": null,
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "unverified",
+   "sources": [
+    {
+     "name": "Al Jazeera — Iran says tankers struck in Hormuz amid fears of new US attack",
+     "url": "https://www.aljazeera.com/news/2026/11/5/iran-says-tankers-struck-in-hormuz-amid-fears-of-new-us-attack",
+     "date": "2026-11-05"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-04-ukmto-tanker-struck-madinat-ash-shamal",
+   "date": "2026-11-04",
+   "title": "UKMTO: tanker struck by projectiles north of Qatar's Madinat ash-Shamal",
+   "summary": "The UK Maritime Trade Operations agency said a tanker was struck by two unidentified projectiles about 50 nautical miles north of Madinat ash-Shamal, Qatar, at 23:20 GMT on Nov 4. UKMTO did not identify the vessel or its flag, and no group claimed responsibility. UKMTO said most ships now decline to report attacks at all, so its count likely understates the true toll.",
+   "category": "shipping",
+   "severity": "medium",
+   "coords": [
+    26.96,
+    51.21
+   ],
+   "assets": [],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "Al Jazeera — Iran says tankers struck in Hormuz amid fears of new US attack",
+     "url": "https://www.aljazeera.com/news/2026/11/5/iran-says-tankers-struck-in-hormuz-amid-fears-of-new-us-attack",
+     "date": "2026-11-05"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-04-midterms-oil-tumbles",
+   "date": "2026-11-04",
+   "title": "Oil tumbles as Democrats win Congress; Trump, Vance link losses to Iran war",
+   "summary": "Democrats won control of both the House and Senate in the Nov 3 midterms. Vice President Vance said \"the reason we lost is the war,\" and President Trump called it \"largely true\" that the Iran war, through higher gasoline prices, cost Republicans votes. Brent crude extended its slide, closing below $100/bbl on Nov 4 for the first time since late September and easing further to about $96/bbl on Nov 5 (Trading Economics), down roughly 16% for the week as traders priced in reduced political pressure to keep the war going. Trump told the Financial Times Washington has no immediate plans for new strikes on Iran.",
+   "category": "policy",
+   "severity": "high",
+   "coords": null,
+   "assets": [],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "CBS News — Live updates: Iran war, US midterms and the Strait of Hormuz",
+     "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-midterms-strait-of-hormuz/",
+     "date": "2026-11-05"
+    },
+    {
+     "name": "Gulf News — Trump warns of 'heavy hit' as Iran says Americans voted no to war",
+     "url": "https://gulfnews.com/world/mena/middle-east-conflict-trump-warns-of-heavy-hit-as-iran-says-americans-voted-no-to-war-1.500735100",
+     "date": "2026-11-05"
+    },
+    {
+     "name": "Trading Economics — Brent Crude Oil",
+     "url": "https://tradingeconomics.com/commodity/brent-crude-oil",
+     "date": "2026-11-05"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-04-irgc-mine-claims-tankers",
+   "date": "2026-11-04",
+   "title": "Iran's Guards claim more tankers mined south of Hormuz; tolls inconsistent",
+   "summary": "Iran's Revolutionary Guards Navy said on Nov 3 that three oil tankers struck naval mines and caught fire after disabling their AIS and using an unauthorized route south of the Strait of Hormuz, per the ISW/CTP Iran Update. Iranian media cited the IRGC a day later saying four tankers had been destroyed by mines in the same area and that two further vessels were detained, a toll that does not match the prior day's claim. Neither version has been independently confirmed by UKMTO or any other independent source.",
+   "category": "military",
+   "severity": "low",
+   "coords": null,
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "unverified",
+   "sources": [
+    {
+     "name": "ISW / Critical Threats Project — Iran Update, November 3, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-november-3-2026",
+     "date": "2026-11-03"
+    },
+    {
+     "name": "Al Jazeera — Iran says US reply to Hormuz plan 'unconvincing'; Trump confirms strikes",
+     "url": "https://www.aljazeera.com/news/2026/11/4/iran-says-us-reply-to-hormuz-plan-unconvincing-trump-confirms-strikes",
+     "date": "2026-11-04"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-03-rezaei-us-reply-unconvincing",
+   "date": "2026-11-03",
+   "title": "Iran's Rezaei calls US reply to Hormuz reopening terms 'unconvincing'",
+   "summary": "Mohsen Rezaei, secretary of Iran's Supreme National Security Council, said in a social media post on Nov 3 that Washington's response to Iran's seven conditions for reopening the Strait of Hormuz fell short, adding the strait would reopen only once the US \"fully and explicitly\" addresses those conditions. Qatar's foreign ministry said mediation continues and both sides remain committed to the process.",
+   "category": "diplomatic",
+   "severity": "medium",
+   "coords": null,
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "Al Jazeera — Iran says US reply to Hormuz plan 'unconvincing'; Trump confirms strikes",
+     "url": "https://www.aljazeera.com/news/2026/11/4/iran-says-us-reply-to-hormuz-plan-unconvincing-trump-confirms-strikes",
+     "date": "2026-11-04"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-03-ukmto-tanker-struck-limah",
+   "date": "2026-11-03",
+   "title": "UKMTO: tanker's engine room hit by two projectiles off Oman's Limah",
+   "summary": "The UK Maritime Trade Operations agency said two unidentified projectiles struck a tanker's engine room on Nov 3 about 14 nautical miles northeast of Limah, Oman, near the Strait of Hormuz. No casualties were reported and no group has claimed responsibility.",
+   "category": "shipping",
+   "severity": "medium",
+   "coords": [
+    26.3,
+    56.4
+   ],
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "Al Jazeera — Iran says US reply to Hormuz plan 'unconvincing'; Trump confirms strikes",
+     "url": "https://www.aljazeera.com/news/2026/11/4/iran-says-us-reply-to-hormuz-plan-unconvincing-trump-confirms-strikes",
+     "date": "2026-11-04"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-03-aramco-explores-pipeline-expansion",
+   "date": "2026-11-03",
+   "title": "Aramco CEO: exploring East-West Pipeline expansion, more storage abroad",
+   "summary": "Saudi Aramco CEO Amin Nasser told Reuters the company is exploring additional export routes and overseas storage capacity, including a possible expansion of the East-West Pipeline, which can carry up to 7 million b/d of crude to Red Sea terminals bypassing the Strait of Hormuz. Nasser said more than 130 attacks on tankers have been reported during the war and that Gulf-to-Asia freight rates have risen more than 15-fold from a year earlier. The comments came as Aramco reported third-quarter net profit up more than a third.",
+   "category": "infrastructure",
+   "severity": "medium",
+   "coords": null,
+   "assets": [
+    "east-west-pipeline"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "Reuters, via BOE Report — Aramco exploring expansion of East-West Pipeline that avoids Hormuz",
+     "url": "https://boereport.com/2026/11/03/aramco-exploring-expansion-of-east-west-pipeline-that-avoids-hormuz/",
+     "date": "2026-11-03"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-02-irgc-sam-us-jet-missile-intercept",
+   "date": "2026-11-02",
+   "title": "IRGC fires on US jet near Qeshm; US intercepts missile aimed at shipping",
+   "summary": "US officials told the Wall Street Journal that Iran's IRGC fired a surface-to-air missile at a US fighter jet near Qeshm Island on Nov 2, and the US aircraft returned fire in self-defense; the jet's model and mission were not disclosed. Separately that day, US forces intercepted an IRGC missile launched from Qeshm Island that was targeting commercial shipping, per the same officials. ISW/CTP said available reporting does not establish whether the launch was linked to earlier unconfirmed reports of US strikes near Jask (29 Oct) and Sirik (22 Oct).",
+   "category": "military",
+   "severity": "high",
+   "coords": [
+    26.75,
+    55.95
+   ],
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "ISW / Critical Threats Project — Iran Update, November 3, 2026 (citing Wall Street Journal)",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-november-3-2026",
+     "date": "2026-11-03"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-03-us-strikes-qeshm-island",
+   "date": "2026-11-03",
+   "title": "US forces strike Iran's Qeshm Island, officials call it defensive",
+   "summary": "A US official confirmed to Reuters that US forces struck Iran's Qeshm Island, the largest island in the Strait of Hormuz, on Nov 3. Officials described it as a defensive response to Iran firing surface-to-air missiles at US assets; the Wall Street Journal reported the US has carried out periodic, unannounced \"limited strikes\" for several weeks to avoid signaling a return to major combat. A senior Iranian official told Reuters the two sides remain far from a deal and that Iran would respond forcefully to further US action; Iran's parliament speaker said Tehran had given Washington a \"strong response\" and the \"ball is in the US court.\" No casualties or specific targets were independently confirmed.",
+   "category": "military",
+   "severity": "high",
+   "coords": [
+    26.75,
+    55.95
+   ],
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "Reuters, via NTD — Oil Prices Rise After Report of US Strike on Iran's Qeshm Island",
+     "url": "https://www.ntd.com/oil-prices-rise-after-report-of-us-strike-on-irans-qeshm-island_1183044.html",
+     "date": "2026-11-03"
+    },
+    {
+     "name": "CNBC — US strikes Iran's Qeshm Island as Vance seeks settlement",
+     "url": "https://www.cnbc.com/2026/11/03/iran-us-vance-trump-strikes.html",
+     "date": "2026-11-03"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-02-trump-diplomacy-pause-midterms",
+   "date": "2026-11-01",
+   "title": "Trump signals more time for Iran diplomacy before US midterms; oil drops 3%+",
+   "summary": "Axios reported, citing sources, that Trump told Israeli PM Netanyahu by phone he wants to give diplomacy with Tehran more time before considering further strikes. Secretary of State Rubio said Oct 31 no decision had been made on new strikes and that Trump prefers a diplomatic resolution; Trump told reporters the US would end the war \"one way or the other.\" Brent and WTI each fell more than 3% on Nov 2, two days before the Nov 3 US midterm elections.",
+   "category": "diplomatic",
+   "severity": "medium",
+   "coords": null,
+   "assets": [],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "The National — Oil prices slide more than 3% as Trump signals more time for Iran diplomacy",
+     "url": "https://www.thenationalnews.com/business/2026/11/02/oil-prices-slide-more-than-3-as-trump-signals-more-time-for-iran-diplomacy/",
+     "date": "2026-11-02"
+    },
+    {
+     "name": "Trading Economics — Brent Crude Oil",
+     "url": "https://tradingeconomics.com/commodity/brent-crude-oil",
+     "date": "2026-11-02"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-01-ukmto-hormuz-projectile-strike",
+   "date": "2026-11-01",
+   "title": "UKMTO reports another vessel struck by unknown projectile in Strait of Hormuz",
+   "summary": "The UK Maritime Trade Operations agency said a vessel was struck by an unknown projectile in the Strait of Hormuz on Nov 1, with the mayday call relayed by the master of a nearby merchant vessel. No casualties, damage extent, or responsible party have been reported.",
+   "category": "shipping",
+   "severity": "medium",
+   "coords": null,
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "Asharq Al-Awsat — UKMTO: Vessel Struck in Strait of Hormuz",
+     "url": "https://english.aawsat.com/world/5336401-ukmto-vessel-struck-strait-hormuz",
+     "date": "2026-11-01"
+    },
+    {
+     "name": "The National — Oil prices slide more than 3% as Trump signals more time for Iran diplomacy",
+     "url": "https://www.thenationalnews.com/business/2026/11/02/oil-prices-slide-more-than-3-as-trump-signals-more-time-for-iran-diplomacy/",
+     "date": "2026-11-02"
+    }
+   ]
+  },
+  {
+   "id": "2026-10-31-qatari-mediation-stalls",
+   "date": "2026-10-31",
+   "title": "Qatari mediation stalls; Iran says no talks unless US accepts its terms",
+   "summary": "Qatari mediators held more than 12 hours of talks with Iranian officials in Tehran on Oct 30 and in Doha on Oct 31 while staying in contact with Washington, per the ISW/CTP Iran Update. A diplomatic source said the US and Iran have not agreed to resume direct talks, and no date has been set for a US delegation to Doha. Iran's foreign minister said Tehran is studying Qatar's proposals but sees no need for talks unless the US accepts Iran's terms.",
+   "category": "diplomatic",
+   "severity": "medium",
+   "coords": null,
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "ISW/CTP — Iran Update, October 31, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-october-31-2026",
+     "date": "2026-10-31"
+    }
+   ]
+  },
+  {
+   "id": "2026-10-31-iran-artesh-mine-claim",
+   "date": "2026-10-31",
+   "title": "Iran's regular navy claims another tanker hit mines east of the strait",
+   "summary": "Iran's Artesh (regular army) Navy said a tanker caught fire on Oct 31 after striking mines east of the Strait of Hormuz. The ISW/CTP Iran Update said the claim could not be matched to UKMTO's logged incidents from Oct 28 and 30, and assessed that Iran's mine claims have often been misleading.",
+   "category": "military",
+   "severity": "low",
+   "coords": null,
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "unverified",
+   "sources": [
+    {
+     "name": "ISW/CTP — Iran Update, October 31, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-october-31-2026",
+     "date": "2026-10-31"
+    }
+   ]
+  },
+  {
+   "id": "2026-10-30-imo-october-attack-toll",
+   "date": "2026-10-30",
+   "title": "IMO: at least 30 ships hit in Hormuz region in October, double September's rate",
+   "summary": "The International Maritime Organization recorded at least 30 vessels, mostly oil tankers, struck in and around the Strait of Hormuz in October through 27 October, injuring at least 16 seafarers, per CNBC's report of IMO figures. That is double the 15 confirmed incidents IMO logged in September and the most of any month since the war began on 28 February (confirmed: IMO data, via CNBC).",
+   "category": "shipping",
+   "severity": "high",
+   "coords": null,
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "CNBC — Tankers defy sharp escalation of Iranian attacks to keep crude oil flowing through Strait of Hormuz",
+     "url": "https://www.cnbc.com/2026/10/30/tanker-attack-strait-hormuz-iran-war-oil.html",
+     "date": "2026-10-30"
+    }
+   ]
+  },
+  {
+   "id": "2026-10-30-oman-rescues-riti",
+   "date": "2026-10-30",
+   "title": "Oman's navy rescues 25 crew from tanker RITI after it was attacked and caught fire",
+   "summary": "Oman's Maritime Security Centre said its navy evacuated 25 crew members from the Panama-flagged tanker RITI after it was targeted and caught fire off Oman's coast on 30 October; the crew received medical care. No casualties were reported and no group has claimed responsibility (confirmed: Oman Maritime Security Centre, via AFP).",
+   "category": "shipping",
+   "severity": "medium",
+   "coords": null,
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "AFP via Eyewitness News (EWN) — Oman rescues 25 from burning ship, Iran halts tankers",
+     "url": "https://ewn.co.za/oman-rescues-25-from-burning-ship-iran-halts-tankers",
+     "date": "2026-10-31"
+    }
+   ]
+  },
+  {
+   "id": "2026-10-30-lavan-island-tanker-fire",
+   "date": "2026-10-30",
+   "title": "Tanker hit by projectile and set on fire off Iran's Lavan Island, UKMTO says",
+   "summary": "UKMTO reported a separate incident on 30 October in which an unknown projectile struck a tanker about 40 nautical miles south of Iran's Lavan Island, sparking a fire; the crew were reported safe. No group claimed responsibility, and the incident is distinct from the RITI attack off Oman the same day (confirmed: UKMTO, via AFP).",
+   "category": "shipping",
+   "severity": "medium",
+   "coords": [
+    26.11,
+    53.32
+   ],
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "AFP via Eyewitness News (EWN) — Oman rescues 25 from burning ship, Iran halts tankers",
+     "url": "https://ewn.co.za/oman-rescues-25-from-burning-ship-iran-halts-tankers",
+     "date": "2026-10-31"
+    }
+   ]
+  },
+  {
+   "id": "2026-10-30-qatari-mediation-revised-proposal",
+   "date": "2026-10-30",
+   "title": "Qatari mediators return to Tehran with revised proposal to end Iran-US war",
+   "summary": "Qatari mediators returned to Tehran on 30 October for a new round of talks aimed at ending the Iran-US war; CBS News, citing a source, reported signs of progress and said Iran was expected to respond to a revised Qatari proposal by the end of the week. Axios reported the sides remain divided over nuclear-site inspections, sanctions relief and the conditions for formally opening negotiations; no agreement has been reached (reported: CBS, Axios, via Euronews).",
+   "category": "diplomatic",
+   "severity": "medium",
+   "coords": null,
+   "assets": [],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "Euronews — Iran's Revolutionary Guard reports tankers on fire in Strait of Hormuz as talks continue",
+     "url": "https://www.euronews.com/2026/10/30/irans-revolutionary-guard-reports-two-tankers-on-fire-in-strait-of-hormuz-as-talks-continu",
+     "date": "2026-10-30"
+    }
+   ]
+  },
+  {
+   "id": "2026-10-30-us-warns-gulf-allies-post-midterm-campaign",
+   "date": "2026-10-30",
+   "title": "Reports: US warned Gulf allies to prepare for intensified campaign against Iran after midterms",
+   "summary": "The Wall Street Journal reported, per CNBC, that Washington told Gulf nations to prepare for a short, intense military campaign against Iran after the 3 November US midterm elections; CNBC said it had not independently confirmed this. Axios and AP, citing diplomats, separately reported a similar warning to regional allies, corroborating the New York Times' 21 October report of US-Israeli strike planning. Officials told AP no final decision had been made (reported: WSJ, Axios, AP, via CNBC/Euronews; plans not yet executed).",
+   "category": "diplomatic",
+   "severity": "medium",
+   "coords": null,
+   "assets": [],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "CNBC — Tankers defy sharp escalation of Iranian attacks to keep crude oil flowing through Strait of Hormuz",
+     "url": "https://www.cnbc.com/2026/10/30/tanker-attack-strait-hormuz-iran-war-oil.html",
+     "date": "2026-10-30"
+    },
+    {
+     "name": "Euronews — Iran's Revolutionary Guard reports tankers on fire in Strait of Hormuz as talks continue",
+     "url": "https://www.euronews.com/2026/10/30/irans-revolutionary-guard-reports-two-tankers-on-fire-in-strait-of-hormuz-as-talks-continu",
+     "date": "2026-10-30"
+    }
+   ]
+  },
+  {
+   "id": "2026-10-29-ukmto-tanker-explosives-khasab",
+   "date": "2026-10-29",
+   "title": "Tanker hit by small-boat explosives in Strait of Hormuz, UKMTO says",
+   "summary": "UKMTO said a small boat came alongside a tanker about 25 nautical miles northeast of Oman's Khasab, in the Strait of Hormuz, and attached two explosive devices to its hull on 29 October. The blasts started a fire in the engine room that briefly disabled the vessel; UKMTO said the fire was extinguished, the crew were safe, there was no environmental impact, and the ship continued to its next port of call (confirmed: UKMTO via Reuters/Arab News). No group claimed responsibility.",
+   "category": "shipping",
+   "severity": "medium",
+   "coords": [
+    26.47,
+    56.58
+   ],
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "Arab News (Reuters) — Fire-hit tanker continues journey after being attacked in Strait of Hormuz, UKMTO says",
+     "url": "https://www.arabnews.com/middle-east/fire-hit-tanker-continues-journey-after-being-attacked-in-strait-of-hormuz-ukmto-says-3008930",
+     "date": "2026-10-30"
+    }
+   ]
+  },
+  {
+   "id": "2026-10-29-iran-fourth-tanker-mine-claim",
+   "date": "2026-10-29",
+   "title": "Iran's Guards and army claim mine strikes on four tankers in and near Hormuz",
+   "summary": "Iran's Revolutionary Guards said three tankers caught fire after striking mines in the Strait of Hormuz on 29 October, and Iran's regular army separately said a fourth vessel struck a mine further east while operating in what it called a \"restricted and dangerous area\" (IRGC and army claims, unverified). Neither claim has been independently confirmed by UKMTO, a tracker or any other independent source.",
+   "category": "military",
+   "severity": "low",
+   "coords": null,
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "unverified",
+   "sources": [
+    {
+     "name": "Arab News (Reuters) — Fire-hit tanker continues journey after being attacked in Strait of Hormuz, UKMTO says",
+     "url": "https://www.arabnews.com/middle-east/fire-hit-tanker-continues-journey-after-being-attacked-in-strait-of-hormuz-ukmto-says-3008930",
+     "date": "2026-10-30"
+    }
+   ]
+  },
+  {
+   "id": "2026-10-27-ras-tanura-fire",
+   "date": "2026-10-27",
+   "title": "Fire breaks out near Saudi Arabia's Ras Tanura export terminal after attack",
+   "summary": "Saudi authorities contained a fire near Ras Tanura, Aramco's largest crude export terminal, after an attack in the area early on 27 October; Bloomberg, citing a person familiar with the matter, said the extent of the damage was not immediately clear and that Aramco and Saudi Arabia's energy ministry did not immediately respond to requests for comment (reported: Bloomberg via Türkiye Today, The Edge Malaysia). The Saudi-led coalition separately said it intercepted three ballistic missiles aimed at the Eastern Province and four drones aimed at southern Saudi Arabia the same day, without linking the intercepts to the Ras Tanura incident; no group had claimed responsibility for the attack itself.",
+   "category": "infrastructure",
+   "severity": "high",
+   "coords": [
+    26.6,
+    50.1
+   ],
+   "assets": [
+    "ras-tanura-terminal"
+   ],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "Türkiye Today (Bloomberg) — Oil prices rise as Saudi Ras Tanura hub catches fire after Houthi attack",
+     "url": "https://www.turkiyetoday.com/business/oil-prices-rise-as-saudi-ras-tanura-hub-catches-fire-after-houthi-attack-3231114",
+     "date": "2026-10-27"
+    },
+    {
+     "name": "The Edge Malaysia (Bloomberg) — Aramco Contains Fire Near Ras Tanura Oil Hub After Attack",
+     "url": "https://theedgemalaysia.com/node/823474",
+     "date": "2026-10-27"
+    }
+   ]
+  },
+  {
+   "id": "2026-10-26-houthi-pipeline-airport-claims",
+   "date": "2026-10-26",
+   "title": "Houthis claim new strikes on East-West pipeline, Riyadh airport hours after reopening",
+   "summary": "Yemen's Houthis said on 26 October they struck pumping stations on Saudi Arabia's East-West pipeline and fired a ballistic missile at Riyadh's King Khalid International Airport, hours after the airport resumed limited flights; Saudi Arabia and Aramco did not confirm either claim (unverified: Houthi claim). The Saudi-led coalition said it intercepted the missile aimed at Riyadh and destroyed Houthi missile launchers near Sanaa. Brent and WTI fell on the day on profit-taking after the previous week's rally, even as the unconfirmed claims kept a geopolitical premium in the market.",
+   "category": "military",
+   "severity": "medium",
+   "coords": null,
+   "assets": [
+    "east-west-pipeline"
+   ],
+   "confidence": "unverified",
+   "sources": [
+    {
+     "name": "Breitbart (Reuters, Anadolu Agency, AFP) — Houthis Claim Attacks on Saudi Oil Pumps and Riyadh Airport",
+     "url": "https://www.breitbart.com/national-security/2026/10/26/houthis-claim-attacks-on-saudi-oil-pumps-and-riyadh-airport/",
+     "date": "2026-10-26"
+    },
+    {
+     "name": "FinanceFeeds — Brent Crude Oil Price $114.60 Monday After Houthi Yanbu Claims",
+     "url": "https://financefeeds.com/brent-crude-oil-price-114-60-monday-after-houthi-yanbu-claims-fed-week-bull-120-bear-108/",
+     "date": "2026-10-26"
+    }
+   ]
+  },
+  {
+   "id": "2026-10-25-jmic-hormuz-transits-fall",
+   "date": "2026-10-25",
+   "title": "JMIC: Hormuz transits fall to about a quarter of normal, ~492 ships now waiting",
+   "summary": "The multinational Joint Maritime Information Center recorded just 101 transits through the Strait of Hormuz over 22-24 October, about a quarter of the roughly 138/day pre-war baseline, and 58 through Bab el-Mandeb over the same period, against a baseline near 61/day. JMIC said about 492 vessels were waiting outside Hormuz as of 25 October — roughly 194 near Fujairah/Khor Fakkan, 178 off Dubai, 55 near Musandam/Sohar and 32 off Bandar Abbas/Qeshm — and expects the backlog to persist. UKMTO separately logged 18,049 anomalous AIS positions in the Gulf in its 23 October weekly overview, and ship-tracker Windward reported 293 vessels affected by GPS jamming on 21 October (confirmed: JMIC, UKMTO, Windward, via Gulf News).",
+   "category": "shipping",
+   "severity": "medium",
+   "coords": null,
+   "assets": [
+    "strait-of-hormuz",
+    "bab-el-mandeb"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "Gulf News — Strait of Hormuz crisis: nearly 500 vessels delayed amid new tanker attack and rising maritime threats",
+     "url": "https://gulfnews.com/world/mena/strait-of-hormuz-crisis-nearly-500-vessels-face-disruption-amid-new-tanker-attack-1.500723273",
+     "date": "2026-10-25"
+    }
+   ]
+  },
+  {
+   "id": "2026-10-25-houthi-barrage-riyadh-yanbu",
+   "date": "2026-10-25",
+   "title": "Houthi missile barrage hits Riyadh and Yanbu area; King Khalid airport reopens",
+   "summary": "Saudi-led coalition air defenses intercepted Houthi ballistic missiles aimed at Taif and the Yanbu area on 24 October, then a ballistic missile and two drones aimed at Riyadh and a cruise missile toward Khamis Mushait air base on 25 October; falling debris from intercepts injured two people and damaged buildings near Khamis Mushait and Ahad Rafidah. King Khalid International Airport in Riyadh, shut since a Houthi strike killed 13 people on 10 October, broadly reopened on 25 October. No damage to Aramco's Yanbu facilities was reported (confirmed: Saudi-led coalition statements via Reuters and AFP).",
+   "category": "military",
+   "severity": "medium",
+   "coords": null,
+   "assets": [
+    "yanbu-terminal"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "RFE/RL — Iran Live Blog (citing Reuters, AFP)",
+     "url": "https://www.rferl.org/a/iran-live-blog-trump-middle-east/33803414.html",
+     "date": "2026-10-26"
+    },
+    {
+     "name": "Gulf News — Middle East war: drone, missile intercepted over Riyadh as King Khalid airport resumes operations",
+     "url": "https://gulfnews.com/world/mena/middle-east-war-drone-missile-intercepted-over-riyadh-as-king-khalid-airport-resumes-operations-1.500722685",
+     "date": "2026-10-25"
+    }
+   ]
+  },
+  {
+   "id": "2026-10-24-uae-coast-oil-spill-beach-closures",
+   "date": "2026-10-24",
+   "title": "Oil leak off UAE coast forces beach closures in three emirates",
+   "summary": "The UAE said it was working to contain oil leaking from an unidentified tanker offshore; Ras Al Khaimah closed all its beaches on 24 October, a day after Umm Al Quwain and Sharjah's Al Hamriyah Beach were closed as precautions, with residents in Ajman and Umm Al Quwain reporting unusual odors. The UAE Ministry of Climate Change and Environment said it was assessing the spill's extent and that the odors pose no health risk; no vessel has been identified as the source, and no link to any specific earlier tanker incident has been confirmed (confirmed: UAE government statements, Reuters).",
+   "category": "shipping",
+   "severity": "medium",
+   "coords": [
+    25.8,
+    55.95
+   ],
+   "assets": [],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "gCaptain (Reuters) — UAE Shuts All Beaches As Neighbors Grapple With Oil Spill",
+     "url": "https://gcaptain.com/uae-shuts-all-beaches-as-neighbors-grapple-with-oil-spill/",
+     "date": "2026-10-24"
+    }
+   ]
+  },
+  {
+   "id": "2026-10-23-tanker-rates-us-asia-exports",
+   "date": "2026-10-23",
+   "title": "Record tanker rates threaten to push US oil exports to Asia to 7-year low",
+   "summary": "Leasing a tanker for the US Gulf Coast-to-China route hit nearly $60 million by late October, after touching a record $79.6 million earlier in the month, up from under $8 million before the war, Baltic Exchange data show. Valero's head of oil trading, Randy Hawkins, said freight, insurance and ship-to-ship transfer costs tied to the Iran war are now the market's main story; Vortexa data showed November US crude orders for Asia down roughly 50% month over month, which, if it holds, would be a seven-year low. Permian export premiums at the Magellan East Houston hub have fallen from more than $3 to 25 cents over benchmark futures as high freight costs erode US crude's competitiveness in Asia (confirmed: Bloomberg reporting; Baltic Exchange, Kpler and Vortexa data).",
+   "category": "market",
+   "severity": "medium",
+   "coords": null,
+   "assets": [],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "gCaptain (Bloomberg) — Record Tanker Rates Threaten to Push U.S. Oil Exports to Asia to Seven-Year Low",
+     "url": "https://gcaptain.com/record-tanker-rates-threaten-to-push-u-s-oil-exports-to-asia-to-seven-year-low/",
+     "date": "2026-10-23"
+    }
+   ]
+  },
+  {
+   "id": "2026-10-22-aramco-seeks-overseas-storage",
+   "date": "2026-10-22",
+   "title": "Aramco seeks overseas storage deals to shore up supply resilience",
+   "summary": "Saudi Aramco CEO Amin Nasser told Al Arabiya the company is negotiating with foreign governments for Aramco to use their strategic oil storage, aiming to double its existing overseas commercial storage in South Korea, Japan, the Netherlands and Egypt's Sidi Kerir hub; he gave no timetable or current capacity figure. Nasser linked the move to continuing Houthi attacks on Saudi energy infrastructure, including the Shaybah oilfield strike that killed two contractors on 21 October, and said Aramco is also studying raising crude flow from the Gulf to the Red Sea from 7 to 10 million b/d (confirmed: Aramco CEO statement, reported by Bloomberg).",
+   "category": "infrastructure",
+   "severity": "medium",
+   "coords": null,
+   "assets": [
+    "east-west-pipeline"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "gCaptain (Bloomberg) — Saudi Arabia Seeks Access to Overseas Oil Storage for Aramco",
+     "url": "https://gcaptain.com/saudi-arabia-seeks-access-to-overseas-oil-storage-for-aramco/",
+     "date": "2026-10-22"
+    }
+   ]
+  },
+  {
+   "id": "2026-10-22-qatarenergy-cheniere-lng-deal",
+   "date": "2026-10-22",
+   "title": "QatarEnergy signs long-term deal for up to 4 mtpa of US LNG from Cheniere",
+   "summary": "QatarEnergy signed two long-term sale-and-purchase agreements with US developer Cheniere Energy for up to 4 million tonnes a year of LNG — 2 mtpa each from Cheniere's Sabine Pass (Louisiana) and Corpus Christi (Texas) terminals — with deliveries running from 2031 through 2054, priced off the Henry Hub benchmark plus a fixed fee. The deal gives QatarEnergy a supply source outside the Gulf after Iranian missile strikes destroyed two LNG trains (12.8 mtpa, about 17% of capacity) at its Ras Laffan complex in March; the company has said repairs could take three to five years and cost roughly $20bn a year in lost revenue. One mtpa of the Sabine Pass volume depends on a final investment decision for an expansion phase there (confirmed).",
+   "category": "market",
+   "severity": "medium",
+   "coords": null,
+   "assets": [
+    "ras-laffan-lng"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "gCaptain (Bloomberg) — QatarEnergy Signs Long-Term Deal to Buy U.S. LNG as Iran War Disrupts Exports",
+     "url": "https://gcaptain.com/qatarenergy-signs-long-term-deal-to-buy-u-s-lng-as-iran-war-disrupts-exports/",
+     "date": "2026-10-22"
+    }
+   ]
+  },
+  {
+   "id": "2026-10-21-iea-gulf-shipping-costs",
+   "date": "2026-10-21",
+   "title": "IEA: Gulf-to-Asia oil shipping costs top $37/bbl, over 5x pre-war",
+   "summary": "The International Energy Agency said freight costs for moving crude from the Middle East Gulf to Asia rose above $37 a barrel by mid-October, more than five times pre-war levels, with a VLCC cargo now costing over $74 million to ship versus under $15 million before the war. The IEA described the improvised network of expanded bypass pipelines, short-haul tanker shuttles and Gulf of Oman ship-to-ship transfers that sustains flows as 'expensive, inefficient and dangerous.' Despite roughly 30 reported attacks on vessels in October, Kpler data cited by the Wall Street Journal put Gulf oil flows, including offshore transfers, at about 82% of pre-war levels, with the share of regional exports bypassing Hormuz entirely rising from about 17% before the war to 40% by September (confirmed: IEA analysis; WSJ/Kpler data).",
+   "category": "market",
+   "severity": "medium",
+   "coords": null,
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "gCaptain — IEA: Gulf Oil Shipping Costs Top $37 Per Barrel, Five Times Pre-War Levels",
+     "url": "https://gcaptain.com/iea-gulf-oil-shipping-costs-top-37-per-barrel-five-times-pre-war-levels/",
+     "date": "2026-10-21"
+    }
+   ]
+  },
+  {
+   "id": "2026-10-21-iran-claims-seven-vessels-hormuz",
+   "date": "2026-10-21",
+   "title": "Iran claims seven vessels struck near Hormuz; Trump calls it faked, JMIC finds no substantiation",
+   "summary": "Iran's Revolutionary Guard Navy said four vessels doing ship-to-ship transfers in the northern Persian Gulf were struck simultaneously on 21 October and that three more hit naval mines west of the Strait of Hormuz, without naming any vessel, owner or casualty. President Trump accused Iran on Truth Social of ‘making up fake hits, mines, and everything else’ to raise oil prices before the 3 November midterms. Neither claim is independently verified: UKMTO has issued no matching incident report, and the Joint Maritime Information Center said on 18 October there was 'no substantiation' for recent Iranian mine claims, while continuing to rate the strait's threat level SEVERE (unverified: claims by parties to the conflict).",
+   "category": "military",
+   "severity": "medium",
+   "coords": null,
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "unverified",
+   "sources": [
+    {
+     "name": "gCaptain — Iran Claims More Ships Struck Near Hormuz as Trump Accuses Tehran of 'Faking Hits'",
+     "url": "https://gcaptain.com/iran-claims-more-ships-struck-near-hormuz-as-trump-accuses-tehran-of-faking-hits/",
+     "date": "2026-10-22"
+    }
+   ]
+  },
+  {
+   "id": "2026-10-21-us-sanctions-iran-shadow-fleet-law-firm",
+   "date": "2026-10-21",
+   "title": "US sanctions Greek law firm, shipping agents and nine vessels in Iran shadow-fleet crackdown",
+   "summary": "The US Treasury sanctioned the Panama- and Greece-based law firm Karnakis and Karnakis and five associates, ship manager Roxette Maritime Shipping and Trading, and shipping agents Amigoz Singapore and Dubai-based Whales Shipping Line, along with nine vessels they operate, for setting up shell structures and providing port and bunkering services that moved Iranian-origin oil, petrochemicals and steel past US sanctions. The action is part of Treasury's 'Operation Economic Outcast,' launched 24 August to cut off Iran's remaining export revenue; Treasury also opened a Financial Crimes Enforcement Network investigation into a Greek bank's possible ties to Iran, issuing its first Bank Secrecy Act subpoena in that probe. Treasury Secretary Scott Bessent said 'if you are supporting the Iranian regime, we will find you and sanction you' (confirmed: US Treasury action, reported independently).",
+   "category": "policy",
+   "severity": "medium",
+   "coords": null,
+   "assets": [],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "gCaptain — U.S. Sanctions Law Firm, Shipping Agents and Nine Vessels in Iran Shadow Fleet Crackdown",
+     "url": "https://gcaptain.com/u-s-sanctions-law-firm-shipping-agents-and-nine-vessels-in-iran-shadow-fleet-crackdown/",
+     "date": "2026-10-21"
+    }
+   ]
+  },
+  {
+   "id": "2026-10-21-nyt-us-israel-plan-iran-strikes-after-midterms",
+   "date": "2026-10-21",
+   "title": "NYT: US, Israel reportedly planning renewed strikes on Iran after Nov 3 midterms",
+   "summary": "The New York Times reported, citing unnamed US officials, that the US and Israeli militaries have drawn up plans for a short, intensive operation against Iran to launch after the 3 November US midterm elections; Defense Secretary Pete Hegseth reportedly discussed the plans with Israeli Prime Minister Netanyahu. Axios had separately reported on 19 October that Israeli jets and refuelling tankers approached the Iranian border before turning back. CENTCOM has not confirmed any new strike plans. President Trump said on 23 October that the US was not negotiating with Tehran and that 'something' would happen 'fairly soon.' Oil benchmarks rose on the reports, with Brent settling at its highest since 29 April (reported: single-outlet report of officials' plans, not yet executed).",
+   "category": "diplomatic",
+   "severity": "medium",
+   "coords": null,
+   "assets": [],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "ISW / Critical Threats Project — Iran Update, October 22, 2026 (citing New York Times, Axios)",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-october-22-2026",
+     "date": "2026-10-22"
+    },
+    {
+     "name": "Rio Times Online — Oil Markets LatAm, Friday, October 23, 2026",
+     "url": "https://www.riotimesonline.com/oil-markets-latam-friday-october-23-2026",
+     "date": "2026-10-23"
+    }
+   ]
+  },
   {
    "id": "2026-10-21-shaybah-drone-strike",
    "date": "2026-10-21",
@@ -10,8 +3147,13 @@
    "summary": "A drone aimed at a processing plant at Saudi Aramco's Shaybah oilfield, in the Eastern Province, was intercepted by Saudi air defences on the night of Oct 21, but its debris struck a contractor's vehicle outside the plant's perimeter and started a fire, Saudi Arabia's Energy Ministry said. A Filipino and a Nepali contractor were killed and a Pakistani and an Indian contractor were injured; the ministry said oilfield operations were unaffected. Arab News and other outlets attributed the strike, and a same-night attack on Dammam's King Fahd International Airport that killed two more people, to the Iran-aligned Houthis, part of a widening campaign against Saudi energy and civilian sites (confirmed).",
    "category": "military",
    "severity": "high",
-   "coords": [22.5, 55.5],
-   "assets": ["shaybah-oil"],
+   "coords": [
+    22.5,
+    55.5
+   ],
+   "assets": [
+    "shaybah-oil"
+   ],
    "confidence": "confirmed",
    "sources": [
     {
@@ -52,7 +3194,10 @@
    "category": "shipping",
    "severity": "medium",
    "coords": null,
-   "assets": ["strait-of-hormuz", "bab-el-mandeb"],
+   "assets": [
+    "strait-of-hormuz",
+    "bab-el-mandeb"
+   ],
    "confidence": "confirmed",
    "sources": [
     {
@@ -70,7 +3215,11 @@
    "category": "market",
    "severity": "medium",
    "coords": null,
-   "assets": ["strait-of-hormuz", "east-west-pipeline", "habshan-fujairah-pipeline"],
+   "assets": [
+    "strait-of-hormuz",
+    "east-west-pipeline",
+    "habshan-fujairah-pipeline"
+   ],
    "confidence": "reported",
    "sources": [
     {
@@ -88,7 +3237,10 @@
    "category": "military",
    "severity": "medium",
    "coords": null,
-   "assets": ["yanbu-terminal", "shaybah-oil"],
+   "assets": [
+    "yanbu-terminal",
+    "shaybah-oil"
+   ],
    "confidence": "unverified",
    "sources": [
     {

@@ -1,34 +1,29 @@
 {
- "as_of": "2026-10-23",
+ "as_of": "2026-12-21",
  "benchmarks": [
   {
    "id": "brent",
    "label": "Brent",
    "unit": "$/bbl",
-   "value": 114.55,
-   "week_ago": 105.91,
+   "value": 86.18,
+   "week_ago": 90.10,
    "pre_crisis": 72.48,
    "peak": {
     "value": 126,
     "date": "2026-04-30",
     "note": "Futures intraday wartime high (Wikipedia chronology). Physical Dated Brent (EIA spot via FRED) peaked at $138.21 on 2026-04-07 and was $114.89 on 2026-09-22."
    },
-   "note": "Rose to about $114.55 on 23 Oct (Trading Economics), up roughly 8.2% w/w, after a Houthi drone strike killed two near Aramco's Shaybah oilfield on 21 Oct and the US ordered non-emergency diplomats out of Saudi Arabia; Reuters reported Thursday's close was Brent's highest settlement since 4 May. Week-ago is this site's 16 Oct reading, exactly 7 days earlier.",
+   "note": "Brent settled at $86.18/bbl on 16 Dec, up $3.01 (3.6%) — its biggest one-day gain since Nov 5 — after the EIA reported a surprise 2.1 million-barrel draw in US crude stocks and after fresh Gulf tanker attacks (a Dec 15 drone strike near Basra, an unverified IRGC claim of tankers on fire in Hormuz). A forecast 2027 supply surplus capped the gain. week_ago is the 9 Dec settle, $90.10. Brent extended the gain into 17 Dec trading, topping $87/bbl intraday, after a Saudi-linked tanker sank off Djibouti and two more tankers were hit by drones near Basra (intraday, not a settlement; Reuters via CNBC and Euronews, 17 Dec).",
    "source": {
-    "name": "Trading Economics — Brent Crude Oil",
-    "url": "https://tradingeconomics.com/commodity/brent-crude-oil",
-    "date": "2026-10-23"
+    "name": "Reuters via Yahoo Finance — Oil prices edge higher after US crude stock draw, Gulf tanker attacks",
+    "url": "https://finance.yahoo.com/energy/articles/oil-prices-edge-higher-us-020410136.html",
+    "date": "2026-12-16"
    },
    "extra_sources": [
     {
-     "name": "Tribune (Reuters) — Oil little changed as supply concern lingers amid Houthi attacks on Saudi Arabia",
-     "url": "https://tribune.com.pk/story/2636462/oil-little-changed-as-supply-concern-lingers-amid-houthi-attacks-on-saudi-arabia",
-     "date": "2026-10-23"
-    },
-    {
-     "name": "The National — Oil tops $110 as Houthi drone strike near Saudi Shaybah field rattles markets",
-     "url": "https://www.thenationalnews.com/business/energy/2026/10/22/oil-tops-110-as-houthi-drone-strike-near-saudi-shaybah-field-rattles-markets/",
-     "date": "2026-10-22"
+     "name": "The Nation (Thailand), via Reuters calculations — Brent and US crude fall 1.9% to four-month lows",
+     "url": "https://www.nationthailand.com/news/world/40074689",
+     "date": "2026-12-15"
     }
    ]
   },
@@ -36,25 +31,25 @@
    "id": "wti",
    "label": "WTI",
    "unit": "$/bbl",
-   "value": 100.85,
-   "week_ago": 97.70,
+   "value": 78.34,
+   "week_ago": 82.35,
    "pre_crisis": 67.02,
    "peak": {
     "value": 114.58,
     "date": "2026-04-07",
     "note": "EIA Cushing spot high via FRED."
    },
-   "note": "Rose to about $100.85 on 23 Oct (Trading Economics), up roughly 3.2% w/w, tracking Brent higher after the Shaybah strike and the US diplomatic pullout from Saudi Arabia. Week-ago is this site's 16 Oct reading, exactly 7 days earlier.",
+   "note": "WTI settled at $78.34/bbl on 16 Dec, up $2.26 (3.0%), on the same surprise crude-draw and Gulf-attack drivers as Brent. week_ago is the 9 Dec settle, $82.35. WTI extended the gain into 17 Dec trading, topping $79.80/bbl intraday, on the same renewed Gulf tanker attacks (intraday, not a settlement; Reuters via CNBC and Euronews, 17 Dec).",
    "source": {
-    "name": "Trading Economics — Crude Oil (WTI)",
-    "url": "https://tradingeconomics.com/commodity/crude-oil",
-    "date": "2026-10-23"
+    "name": "Reuters via Yahoo Finance — Oil prices edge higher after US crude stock draw, Gulf tanker attacks",
+    "url": "https://finance.yahoo.com/energy/articles/oil-prices-edge-higher-us-020410136.html",
+    "date": "2026-12-16"
    },
    "extra_sources": [
     {
-     "name": "Tribune (Reuters) — Oil little changed as supply concern lingers amid Houthi attacks on Saudi Arabia",
-     "url": "https://tribune.com.pk/story/2636462/oil-little-changed-as-supply-concern-lingers-amid-houthi-attacks-on-saudi-arabia",
-     "date": "2026-10-23"
+     "name": "The Nation (Thailand), via Reuters calculations — Brent and US crude fall 1.9% to four-month lows",
+     "url": "https://www.nationthailand.com/news/world/40074689",
+     "date": "2026-12-15"
     }
    ]
   },
@@ -62,30 +57,25 @@
    "id": "ttf",
    "label": "TTF gas",
    "unit": "€/MWh",
-   "value": 93.80,
-   "week_ago": 87.80,
+   "value": 66.8,
+   "week_ago": 70.4,
    "pre_crisis": 32.0,
    "peak": {
-    "value": 93.80,
-    "date": "2026-10-23",
-    "note": "New 2026 high, surpassing the prior 89.56 set 19 Oct (Trading Economics)."
+    "value": 102.89,
+    "date": "2026-10-30",
+    "note": "New 2026 high, the first close above €100/MWh, surpassing the prior 97.93 set 28 Oct (Trading Economics)."
    },
-   "note": "Rose to a fresh 2026 high of about €93.80 on 23 Oct (Trading Economics), up roughly 6.8% w/w, tracking the broader energy-price rally after the Shaybah strike. Week-ago is this site's 16 Oct reading, exactly 7 days earlier. Pre-crisis €32.00 is derived from RTÉ's figure of +€14.52 to €46.52 on 2 March.",
+   "note": "At €66.80/MWh per Trading Economics' Dec 21 reading, down about 6.8% on the day to a three-and-a-half-month low, as record US LNG arrivals and weak Asian demand pull cargoes toward Europe — the fourth straight weekly decline. EU gas storage was just under 56% full as of Dec 20. week_ago is the Dec 15 read, €70.40.",
    "source": {
     "name": "Trading Economics — EU Natural Gas (TTF)",
     "url": "https://tradingeconomics.com/commodity/eu-natural-gas",
-    "date": "2026-10-23"
+    "date": "2026-12-21"
    },
    "extra_sources": [
     {
-     "name": "RTÉ — European gas prices surge by 46% after QatarEnergy move",
-     "url": "https://www.rte.ie/news/business/2026/0302/1561275-gas-prices/",
-     "date": "2026-03-02"
-    },
-    {
-     "name": "AleaSoft — Winter 2026-2027 in Europe: gas at highs and reserves at lows",
-     "url": "https://aleasoft.com/winter-2026-2027-gas-highs-reserves-lows/",
-     "date": "2026-09-16"
+     "name": "Bloomberg via Energy Connects — European gas set for fourth weekly drop as LNG flows near record",
+     "url": "https://www.energyconnects.com/news/utilities/2026/december/european-gas-set-for-fourth-weekly-drop-as-lng-flows-near-record/",
+     "date": "2026-12-11"
     }
    ]
   },
@@ -93,30 +83,25 @@
    "id": "jkm",
    "label": "JKM LNG",
    "unit": "$/MMBtu",
-   "value": 30.63,
-   "week_ago": 26.39,
+   "value": 21.31,
+   "week_ago": 26.62,
    "pre_crisis": 10.75,
    "peak": {
-    "value": 30.63,
-    "date": "2026-10-22",
-    "note": "New 2026 high, surpassing the prior 30.06 set 21 Oct (Trading Economics)."
+    "value": 32.84,
+    "date": "2026-10-30",
+    "note": "New 2026 high, surpassing the prior 32.20 set 26 Oct (Trading Economics)."
    },
-   "note": "Rose to $30.63 as of Trading Economics' 22 Oct print (the site's JKM read lags a day), a new 2026 high, up roughly 16.1% w/w. Week-ago is this site's 15 Oct reading, 7 days before that 22 Oct print. Pre-crisis is the IMF Asia LNG February 2026 monthly average, not a JKM daily print.",
+   "note": "At $21.31/MMBtu on 18 Dec (Trading Economics), up 1.8% on the day but down sharply from early December on mild Asian weather and ample Pacific LNG supply — the same mild-weather, strong-LNG-supply picture pulling down European gas. Single-sourced this run: only Trading Economics gave an exact figure. week_ago is the 10-11 Dec read, $26.62.",
    "source": {
     "name": "Trading Economics — LNG Japan/Korea (JKM)",
     "url": "https://tradingeconomics.com/commodity/liquefied-natural-gas-japan-korea",
-    "date": "2026-10-22"
+    "date": "2026-12-18"
    },
    "extra_sources": [
     {
-     "name": "Global LNG Hub — Natural gas prices weekly update (24 September 2026)",
-     "url": "https://globallnghub.com/natural-gas-prices-weekly-update-jkm-ttf-and-henry-hub-24-september-2026/",
-     "date": "2026-09-24"
-    },
-    {
-     "name": "FRED / IMF — Global price of LNG, Asia, monthly (PNGASJPUSDM)",
-     "url": "https://fred.stlouisfed.org/series/PNGASJPUSDM",
-     "date": "2026-07"
+     "name": "Global LNG Hub — Natural gas prices weekly update (7 December 2026)",
+     "url": "https://globallnghub.com/natural-gas-prices-weekly-update-jkm-ttf-and-henry-hub-7-december-2026/",
+     "date": "2026-12-07"
     }
    ]
   },
@@ -124,40 +109,35 @@
    "id": "henry-hub",
    "label": "Henry Hub",
    "unit": "$/MMBtu",
-   "value": 2.73,
-   "week_ago": 3.18,
+   "value": 3.51,
+   "week_ago": 3.9,
    "pre_crisis": 2.99,
-   "note": "Eased further to about $2.73 on 23 Oct (Trading Economics), down roughly 14.2% w/w; pre-crisis is the EIA spot price on 27 Feb (FRED). US LNG feedgas and exports are near records, but the US price stays largely insulated from the Hormuz and Red Sea turmoil.",
+   "note": "At $3.51/MMBtu per Trading Economics' Dec 21 reading, a two-week low, pressured by record Lower 48 output, storage about 7% above the five-year average, and mild weather into early January; still largely insulated from the Hormuz and Red Sea turmoil, which doesn't affect US domestic gas supply. Prices had touched a 10-month high near $4.00 on Dec 11. week_ago is the Dec 15 read, $3.90.",
    "source": {
     "name": "Trading Economics — US Natural Gas (Henry Hub futures)",
     "url": "https://tradingeconomics.com/commodity/natural-gas",
-    "date": "2026-10-23"
+    "date": "2026-12-21"
    },
    "extra_sources": [
     {
-     "name": "Global LNG Hub — Natural gas prices weekly update (24 September 2026)",
-     "url": "https://globallnghub.com/natural-gas-prices-weekly-update-jkm-ttf-and-henry-hub-24-september-2026/",
-     "date": "2026-09-24"
-    },
-    {
-     "name": "FRED / EIA — Henry Hub spot price (DHHNGSP)",
-     "url": "https://fred.stlouisfed.org/series/DHHNGSP",
-     "date": "2026-09-22"
+     "name": "Global LNG Hub — Natural gas prices weekly update (16 November 2026)",
+     "url": "https://globallnghub.com/?p=20986",
+     "date": "2026-11-16"
     }
    ]
   }
  ],
- "note": "Brent, WTI, TTF and JKM all set fresh highs on 23 October after a Houthi drone strike killed two near Aramco's Shaybah oilfield on 21 October (confirmed, no output impact) and the US ordered non-emergency diplomats out of Saudi Arabia; Reuters said Thursday's close was Brent's highest settlement since 4 May. Henry Hub continued easing, staying largely insulated from the Gulf turmoil.",
+ "note": "Oil benchmarks are unchanged from the 16 Dec settlement (Brent $86.18, WTI $78.34) — no newer Reuters/Bloomberg settlement could be sourced this run. Gas has decoupled from that conflict-risk premium: TTF fell to a three-and-a-half-month low (€66.80, 21 Dec) and JKM is down sharply from its early-December level, both on mild weather and strong LNG supply rather than the Gulf attacks.",
  "note_sources": [
   {
-   "name": "The National — Saudi Aramco's Shaybah oil field: Two killed after drone intercepted as missile strikes escalate",
-   "url": "https://www.thenationalnews.com/news/mena/2026/10/21/saudi-aramco-shaybah-houthi-strike/",
-   "date": "2026-10-21"
+   "name": "Reuters via Yahoo Finance — Oil prices edge higher after US crude stock draw, Gulf tanker attacks",
+   "url": "https://finance.yahoo.com/energy/articles/oil-prices-edge-higher-us-020410136.html",
+   "date": "2026-12-16"
   },
   {
-   "name": "Tribune (Reuters) — Oil little changed as supply concern lingers amid Houthi attacks on Saudi Arabia",
-   "url": "https://tribune.com.pk/story/2636462/oil-little-changed-as-supply-concern-lingers-amid-houthi-attacks-on-saudi-arabia",
-   "date": "2026-10-23"
+   "name": "The Nation (Thailand), via Reuters calculations — Brent and US crude fall 1.9% to four-month lows",
+   "url": "https://www.nationthailand.com/news/world/40074689",
+   "date": "2026-12-15"
   }
  ]
 }

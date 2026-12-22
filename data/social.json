@@ -3223,8 +3223,40 @@
    "reply_to": null
   },
   {
-   "id": "2026-12-21-explainer-rumaila-oil",
-   "created": "2026-12-21",
+   "id": "2026-12-22-digest",
+   "created": "2026-12-22",
+   "type": "digest",
+   "text": "A drone hit tanker SHT2 off Iraq's Basra on Dec 20, debris hitting a second tanker, the third such strike since Dec 15. UKMTO: 174 corroborated Hormuz transits Dec 10-16, ~80% below pre-conflict. Brent/WTI near $86/$78 since Dec 16.",
+   "url": "https://strategicenergymap.org/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Iraq",
+    "Tankers"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-22-explainer-bab-el-mandeb",
+   "created": "2026-12-22",
+   "type": "explainer",
+   "text": "Bab el-Mandeb, the Red Sea-Gulf of Aden gateway, carried ~4.2 million b/d of oil before Houthi attacks forced ships onto the longer Cape route (EIA). Still disrupted: EU forces boarded a flagless tanker nearby this week.",
+   "url": "https://strategicenergymap.org/chokepoints/bab-el-mandeb/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "RedSea",
+    "Maritime"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-22-explainer-rumaila-oil",
+   "created": "2026-12-22",
    "type": "explainer",
    "text": "Iraq's Rumaila field, run by a BP/PetroChina JV, is Iraq's largest producer at ~1.4M b/d, below its 1.7M b/d plateau target. Hormuz disruptions cut wider Basra Oil Co. output to ~900,000 b/d in March, from ~3.3 million.",
    "url": "https://strategicenergymap.org/facilities/rumaila-oil/",

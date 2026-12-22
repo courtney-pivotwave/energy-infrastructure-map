@@ -1,6 +1,17 @@
 {
  "entries": [
   {
+   "date": "2026-12-22",
+   "kind": "data",
+   "headline": "Drone hits two more tankers off Basra; UKMTO says Hormuz traffic still ~80% below normal",
+   "changes": [
+    "A drone struck the tanker SHT2 during a ship-to-ship transfer off Iraq's Basra on Dec 20, knocking its funnel into the sea; debris damaged a second tanker, Ophelia1. No casualties were reported — the third such strike near Basra since Dec 15.",
+    "The EU's Operation Atalanta boarded a flagless, Russia-linked tanker suspected of ties to Russia's sanctioned \"shadow fleet\" in the Gulf of Aden on Dec 16, its second such boarding this month.",
+    "UKMTO's weekly count found 174 corroborated vessel transits through the Strait of Hormuz in the week of Dec 10–16, still about 80% below pre-conflict levels.",
+    "No new large-scale tanker attacks were confirmed inside the strait itself since Dec 16's record wave."
+   ]
+  },
+  {
    "date": "2026-12-21",
    "kind": "data",
    "headline": "Russia's Ryazan refinery hit again; figures updated to its design capacity",

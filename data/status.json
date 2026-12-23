@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "assets": {
   "strait-of-hormuz": {
    "status": "closed",
@@ -818,9 +818,9 @@
   },
   "jazan-refinery": {
    "status": "damaged",
-   "summary": "An attack in late July damaged the refinery's power complex and tank farm, and Aramco shut the plant (Maritime Executive; Bloomberg). A restart planned for Aug 30 followed a fire on Aug 9, and the refinery was struck again on Sep 7–8. It was still shut in early October (Argus, Kpler); no report found after Oct 6. Saudi Joint Forces Command spokesperson Maj. Gen. Turki al-Maliki confirmed on 25 Nov that an unspecified projectile struck Jizan port, causing minor damage (reported, per ISW/CTP citing Saudi officials). A hostile aerial projectile then struck the refinery itself on 26 Nov, killing a Nepalese worker and wounding several others and forcing a temporary halt to some operations; Saudi Arabia's Energy Ministry confirmed the strike and the Saudi-led coalition blamed the Houthis (confirmed; Reuters, via The Jerusalem Post and aNewz).",
+   "summary": "An attack in late July damaged the refinery's power complex and tank farm, and Aramco shut the plant (Maritime Executive; Bloomberg). A restart planned for Aug 30 followed a fire on Aug 9, and the refinery was struck again on Sep 7–8. It was still shut in early October (Argus, Kpler); no report found after Oct 6. Saudi Joint Forces Command spokesperson Maj. Gen. Turki al-Maliki confirmed on 25 Nov that an unspecified projectile struck Jizan port, causing minor damage (reported, per ISW/CTP citing Saudi officials). A hostile aerial projectile then struck the refinery itself on 26 Nov, killing a Nepalese worker and wounding several others and forcing a temporary halt to some operations; Saudi Arabia's Energy Ministry confirmed the strike and the Saudi-led coalition blamed the Houthis (confirmed; Reuters, via The Jerusalem Post and aNewz). A projectile hit a marine berth at the adjoining Jazan City port for Primary and Downstream Industries on 20 Dec, killing a Filipino worker and injuring two others; the Saudi Energy Ministry said port operations were not affected (confirmed; The National, Maritime Executive).",
    "since": "2026-07-25",
-   "updated": "2026-11-26",
+   "updated": "2026-12-23",
    "confidence": "confirmed",
    "sources": [
     {
@@ -862,6 +862,11 @@
      "name": "aNewz (Reuters) — Houthi strike kills Nepalese worker at Saudi Aramco refinery",
      "url": "https://anewz.tv/region/middle-east/27347/houthi-strike-kills-nepalese-worker-at-saudi-aramco-refinery/news",
      "date": "2026-11-27"
+    },
+    {
+     "name": "The National — Filipino worker killed and two others injured in Houthi attack on Saudi port of Jazan",
+     "url": "https://thenationalnews.com/news/mena/2026/12/21/filipino-worker-killed-and-two-others-injured-in-houthi-attack-on-saudi-port-of-jazan",
+     "date": "2026-12-21"
     }
    ]
   },

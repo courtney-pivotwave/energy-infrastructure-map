@@ -3255,8 +3255,56 @@
    "reply_to": null
   },
   {
-   "id": "2026-12-22-explainer-rumaila-oil",
-   "created": "2026-12-22",
+   "id": "2026-12-23-digest",
+   "created": "2026-12-23",
+   "type": "digest",
+   "text": "Iran shut government offices nationwide Dec 22, its third fuel-saving closure this month, amid gas shortages tied to the war and US naval blockade. Brent settled the week of Dec 18 at $90.02/bbl, up 6.2%, as Gulf tanker attacks intensified.",
+   "url": "https://strategicenergymap.org/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Iran",
+    "EnergyCrisis"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-23-event-jazan-port-worker-killed",
+   "created": "2026-12-23",
+   "type": "event",
+   "text": "A Houthi strike killed a Filipino worker and injured two others at Saudi Arabia's Jazan port on Dec 20, the Energy Ministry said. Port operations weren't affected; the Saudi-led coalition blamed the Houthis.",
+   "url": "https://strategicenergymap.org/facilities/jazan-refinery/",
+   "event_id": "2026-12-20-jazan-port-worker-killed",
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "SaudiArabia",
+    "Yemen"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-23-event-hormuz-two-vessels-struck",
+   "created": "2026-12-23",
+   "type": "event",
+   "text": "A bulk carrier and a tanker were struck hours apart late Dec 20 in the Strait of Hormuz, UKMTO and Marisks said, one astern and one on the bow, both catching fire. No casualties; no party claimed responsibility.",
+   "url": "https://strategicenergymap.org/chokepoints/strait-of-hormuz/",
+   "event_id": "2026-12-20-hormuz-two-vessels-struck",
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Hormuz",
+    "MaritimeSecurity"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-23-explainer-rumaila-oil",
+   "created": "2026-12-23",
    "type": "explainer",
    "text": "Iraq's Rumaila field, run by a BP/PetroChina JV, is Iraq's largest producer at ~1.4M b/d, below its 1.7M b/d plateau target. Hormuz disruptions cut wider Basra Oil Co. output to ~900,000 b/d in March, from ~3.3 million.",
    "url": "https://strategicenergymap.org/facilities/rumaila-oil/",

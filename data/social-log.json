@@ -3258,6 +3258,23 @@
     "at": "2026-12-22T17:58:37.796Z",
     "media": "asset-card"
    }
+  },
+  "2026-12-23-digest": {
+   "x": {
+    "id": "2135688396932858136",
+    "at": "2026-12-23T10:46:07.862Z",
+    "media": "daily-board"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5dfabkftv2y",
+    "cid": "bafyreidcla6jwrsjnea2omyimp7o3knkdoclip4hqdddconeuyximbufgy",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5dfabkftv2y",
+     "cid": "bafyreidcla6jwrsjnea2omyimp7o3knkdoclip4hqdddconeuyximbufgy"
+    },
+    "at": "2026-12-23T10:46:10.042Z",
+    "media": "daily-board"
+   }
   }
  }
 }

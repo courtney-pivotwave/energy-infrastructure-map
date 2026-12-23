@@ -3275,6 +3275,23 @@
     "at": "2026-12-23T10:46:10.042Z",
     "media": "daily-board"
    }
+  },
+  "2026-12-23-event-jazan-port-worker-killed": {
+   "x": {
+    "id": "2135796251367178244",
+    "at": "2026-12-23T17:54:42.362Z",
+    "media": "locator-card"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5e56met2r2m",
+    "cid": "bafyreialu3eh4y7n6ztvrcywgom2w5tucreras7f2cuatz53hrq5qoniea",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5e56met2r2m",
+     "cid": "bafyreialu3eh4y7n6ztvrcywgom2w5tucreras7f2cuatz53hrq5qoniea"
+    },
+    "at": "2026-12-23T17:54:44.027Z",
+    "media": "locator-card"
+   }
   }
  }
 }

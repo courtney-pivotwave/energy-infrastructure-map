@@ -3292,6 +3292,23 @@
     "at": "2026-12-23T17:54:44.027Z",
     "media": "locator-card"
    }
+  },
+  "2026-12-23-event-hormuz-two-vessels-struck": {
+   "x": {
+    "id": "2135872519500611688",
+    "at": "2026-12-23T22:57:46.134Z",
+    "media": "locator-card"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5eo4kis722d",
+    "cid": "bafyreihnlzha3pvbfjcu44mstugwe66cpme7gwgew33n3wkzwxj6ajsawa",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5eo4kis722d",
+     "cid": "bafyreihnlzha3pvbfjcu44mstugwe66cpme7gwgew33n3wkzwxj6ajsawa"
+    },
+    "at": "2026-12-23T22:57:48.642Z",
+    "media": "locator-card"
+   }
   }
  }
 }

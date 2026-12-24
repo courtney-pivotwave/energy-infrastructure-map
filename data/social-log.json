@@ -3326,6 +3326,23 @@
     "at": "2026-12-24T10:46:53.247Z",
     "media": "daily-board"
    }
+  },
+  "2026-12-24-event-khor-fakkan-lng-cargo-struck": {
+   "x": {
+    "id": "2136156415177740685",
+    "at": "2026-12-24T17:45:52.116Z",
+    "media": "locator-card"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5gn5qje7727",
+    "cid": "bafyreidnowgtyjvytc2z6n5cmileqsuibk4psqrfnm5t5oqljnh6ynr6gm",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5gn5qje7727",
+     "cid": "bafyreidnowgtyjvytc2z6n5cmileqsuibk4psqrfnm5t5oqljnh6ynr6gm"
+    },
+    "at": "2026-12-24T17:45:54.180Z",
+    "media": "locator-card"
+   }
   }
  }
 }

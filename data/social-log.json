@@ -3343,6 +3343,23 @@
     "at": "2026-12-24T17:45:54.180Z",
     "media": "locator-card"
    }
+  },
+  "2026-12-24-explainer-cpc-pipeline": {
+   "x": {
+    "id": "2136234687647662097",
+    "at": "2026-12-24T22:56:53.717Z",
+    "media": "asset-card"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5h6jvhhmp2d",
+    "cid": "bafyreiasmrwalra75gaj4hjqocz2mnfk5yf2wu2hqbrqvbh4d6pwbopl2a",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5h6jvhhmp2d",
+     "cid": "bafyreiasmrwalra75gaj4hjqocz2mnfk5yf2wu2hqbrqvbh4d6pwbopl2a"
+    },
+    "at": "2026-12-24T22:56:55.660Z",
+    "media": "asset-card"
+   }
   }
  }
 }

@@ -3301,6 +3301,70 @@
     "MaritimeSecurity"
    ],
    "reply_to": null
+  },
+  {
+   "id": "2026-12-24-digest",
+   "created": "2026-12-24",
+   "type": "digest",
+   "text": "A US strike killed a Kataib Hezbollah commander and 3 Iranian advisers in Iraq on Dec 21. New strikes hit at least 4 more tankers off Iraq and the UAE on Dec 21–22. Brent settled at $93.90 on Dec 22, up 13% from its Dec 15 low; WTI closed at $84.34.",
+   "url": "https://strategicenergymap.org/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Iraq",
+    "OOTT"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-24-event-khor-fakkan-lng-cargo-struck",
+   "created": "2026-12-24",
+   "type": "event",
+   "text": "An LNG tanker and a cargo ship were both struck by unknown projectiles off the UAE's Khor Fakkan on Dec 22, about two hours apart, UKMTO said. Both fires were put out; no casualties reported. No party claimed responsibility.",
+   "url": "https://strategicenergymap.org/chokepoints/strait-of-hormuz/",
+   "event_id": "2026-12-22-khor-fakkan-lng-cargo-struck",
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "LNG",
+    "UAE"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-24-explainer-cpc-pipeline",
+   "created": "2026-12-24",
+   "type": "explainer",
+   "text": "Kazakhstan's CPC pipeline runs 1,510 km from Tengiz to Russia's Novorossiysk on the Black Sea, capacity ~1.4 million b/d — its main oil export route, and its biggest vulnerability since it transits Russian territory.",
+   "url": "https://strategicenergymap.org/facilities/cpc-pipeline/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Kazakhstan",
+    "Pipelines"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-24-chart-chokepoints-weekly",
+   "created": "2026-12-24",
+   "type": "chart",
+   "text": "Tanker traffic through energy chokepoints, 7-day average to Dec 20: Strait of Hormuz down 99% to 0.6/day, Bab el-Mandeb down 45% to 6.7/day, Suez Canal down 8% to 14.3/day (IMF PortWatch).",
+   "url": "https://strategicenergymap.org/charts/chokepoint-tanker-traffic/",
+   "event_id": null,
+   "image": "chokepoints-weekly",
+   "alt": "Bar chart of the change in 7-day average daily tanker transits vs the Sep 2025-Feb 2026 baseline for the Strait of Hormuz, Turkish Straits, Bab el-Mandeb, Strait of Malacca, Suez Canal and Panama Canal.",
+   "video": null,
+   "tags": [
+    "DataViz",
+    "Shipping"
+   ],
+   "reply_to": null
   }
  ]
 }

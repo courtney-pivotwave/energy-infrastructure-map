@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "assets": {
   "strait-of-hormuz": {
    "status": "closed",
@@ -1007,9 +1007,9 @@
   },
   "basra-oil-terminal": {
    "status": "reduced",
-   "summary": "Iraq halted its southern terminals around Mar 12 after two tankers were attacked off Basra (Argus), and loadings resumed on Apr 17 (Reuters). Exports recovered from about 0.1 mb/d in May to about 2 mb/d in August, about 2.65 mb/d in September and about 3.5 mb/d in October — close to the 3.3–3.5 mb/d pre-war level — after Iraq said it reached understandings with Washington on 8 November to keep exports moving through the Strait of Hormuz via a shipping lane near Oman (Reuters, citing Iraqi energy officials and Foreign Minister Fuad Hussein). A drone struck the tanker Pure Point while it was loading fuel near the terminal on Dec 15, causing only minor bow damage; Iraq's Oil Ministry confirmed the attack and said loadings continued as normal, with no other damage to the terminal reported. Two more tankers loading petroleum products near the terminal were struck by drones on 16 Dec — one caught fire at the stern, the other was damaged without catching fire, and both crews were evacuated unhurt — and a third tanker carrying Iraqi crude was targeted more than 100 nautical miles offshore the same day. A fourth strike hit the Marshall Islands-flagged tanker SHT2 during a ship-to-ship transfer on Dec 20, knocking its funnel into the sea and damaging the nearby tanker Ophelia1 with debris; no casualties were reported. Iraq's Oil Ministry said it could not yet identify who was responsible for any of these strikes and that loadings continued as normal.",
+   "summary": "Iraq halted its southern terminals around Mar 12 after two tankers were attacked off Basra (Argus), and loadings resumed on Apr 17 (Reuters). Exports recovered from about 0.1 mb/d in May to about 2 mb/d in August, about 2.65 mb/d in September and about 3.5 mb/d in October — close to the 3.3–3.5 mb/d pre-war level — after Iraq said it reached understandings with Washington on 8 November to keep exports moving through the Strait of Hormuz via a shipping lane near Oman (Reuters, citing Iraqi energy officials and Foreign Minister Fuad Hussein). A drone struck the tanker Pure Point while it was loading fuel near the terminal on Dec 15, causing only minor bow damage; Iraq's Oil Ministry confirmed the attack and said loadings continued as normal, with no other damage to the terminal reported. Two more tankers loading petroleum products near the terminal were struck by drones on 16 Dec — one caught fire at the stern, the other was damaged without catching fire, and both crews were evacuated unhurt — and a third tanker carrying Iraqi crude was targeted more than 100 nautical miles offshore the same day. A fourth strike hit the Marshall Islands-flagged tanker SHT2 during a ship-to-ship transfer on Dec 20, knocking its funnel into the sea and damaging the nearby tanker Ophelia1 with debris; no casualties were reported. Iraq's Oil Ministry said it could not yet identify who was responsible for any of these strikes and that loadings continued as normal. Further strikes hit tankers near the terminal on 21-22 Dec: UKMTO reported a tanker hit by two projectiles 32 nautical miles southeast of Al Faw on Dec 21, and a drone struck the tanker Trident 9's bridge off Basra on Dec 22 while the tanker Ophelia I took further damage nearby; authorities suspended ship-to-ship transfers in the area as a precaution. Iraq's Oil Ministry said export loadings continued as normal.",
    "since": "2026-04-17",
-   "updated": "2026-12-22",
+   "updated": "2026-12-24",
    "confidence": "confirmed",
    "sources": [
     {
@@ -1046,6 +1046,11 @@
      "name": "gCaptain (Reuters) — Two oil tankers struck by drone at Iraq's Basra ports",
      "url": "https://gcaptain.com/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports/",
      "date": "2026-12-20"
+    },
+    {
+     "name": "Iraqi News — Two tankers targeted near Basra oil terminal, STS suspended",
+     "url": "https://www.iraqinews.com/iraq/two-tankers-targeted-near-basra-oil-terminal-sts-suspended-december-22-2026/",
+     "date": "2026-12-22"
     }
    ]
   },

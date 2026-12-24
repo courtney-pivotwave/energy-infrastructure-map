@@ -1,8 +1,138 @@
 {
- "updated": "2026-12-23",
- "situation_headline": "Iran ordered a third nationwide government shutdown this month to save fuel on Dec 22. A Houthi strike killed a worker at Saudi Arabia's Jazan port on Dec 20, and tanker attacks continued in the Strait of Hormuz and off Oman through Dec 21.",
+ "updated": "2026-12-24",
+ "situation_headline": "A US strike killed a Kataib Hezbollah commander and 3 Iranian advisers in Iraq on Dec 21, and new drone and projectile strikes hit at least 4 more tankers off Iraq and the UAE on Dec 21–22. Brent settled at $93.90 on Dec 22, up 13% from its Dec 15 low.",
  "situation_summary": "US-Israeli strikes on Iran on 28 February 2026 set off a regional war. Iran closed the Strait of Hormuz, and it has not reopened to normal traffic, cutting off most Gulf oil and LNG exports; the IEA calls it the largest supply disruption in oil-market history. Retaliatory strikes damaged Gulf energy assets: Qatar lost ~17% of its LNG capacity for 3-5 years at Ras Laffan, Israel hit South Pars, and Saudi (Ras Tanura, SAMREF, Abqaiq, Jazan), Emirati (Fujairah, Shah, Habshan) and Kuwaiti (Mina al-Ahmadi) facilities were hit. An 8 April ceasefire and a 17 June US-Iran MoU briefly revived traffic and pushed oil back to pre-war levels, but the truce collapsed on 7-8 July. Since then the US has blockaded Iranian ports (from 14 July), Iran runs a permit-and-toll regime, and tanker attacks continue and have intensified since October, now concentrated on the Gulf of Oman and anchorages off the UAE (Fujairah, Khor Fakkan) rather than the strait itself. The second front is the Red Sea: the Houthis declared a ban on Saudi shipping from 20 July, struck tankers and the Jazan refinery, seized Mocha on 10 September, and in December escalated to strikes on Riyadh towers and a Saudi power station on Farasan Island. Drones from Iraq hit Abqaiq (27 July) and shut the East-West bypass pipeline (10-11 September); it restarted at reduced rates and by early December flows were back to roughly 3.5 mb/d, about half its 7 mb/d capacity. In the Black Sea, Ukrainian strikes on Russian ports and refineries (Baltic ports in March, Novorossiysk/CPC, Tuapse, Moscow) continue intermittently. Policy responses include a record 400 mb IEA stock release (US 172 mb) and the UAE's exit from OPEC (1 May). US LNG exports are at records as new trains start up, and Panama Canal and Trans Mountain flows to Asia have risen. On 10 December Israel's Knesset voted 58-50 to replace Benjamin Netanyahu with former military chief Gadi Eisenkot as prime minister; Eisenkot has said he sees no imminent need to resume strikes on Iran, a shift from Netanyahu's stance, though he has not declared a ceasefire and other fronts remain active. The same day the US House passed, 213-208, a fourth (non-binding) resolution directing the president to withdraw forces from hostilities with Iran absent congressional authorization; it needs Senate passage, which failed in November, and the White House opposes it. Both developments, combined with a forecast 2027 supply surplus, pushed Brent toward $85-86/bbl and WTI toward $77-78/bbl by 11 December, down from roughly $99-100 on 1 October (pre-crisis ~$72.5); TTF fell to around €75/MWh (pre-crisis ~€32).",
  "events": [
+  {
+   "id": "2026-12-22-brent-wti-jump-iraq-us-strike",
+   "date": "2026-12-22",
+   "title": "Brent jumps to $93.90, WTI to $84.34, as Gulf tanker attacks and US-Iran strike escalate",
+   "summary": "Brent crude for February delivery settled up $3.29 (3.63%) at $93.90 a barrel on Dec 22, and WTI rose $2.67 (3.27%) to $84.34, as a wave of drone and projectile strikes hit tankers off Iraq and the UAE and a US strike killed Iranian personnel in Iraq on Dec 21. It was Brent's highest settlement in about three weeks, a roughly 13% gain from the Dec 15 four-month low of $83.17.",
+   "category": "market",
+   "severity": "medium",
+   "coords": null,
+   "assets": [],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "Xinhua, via The Star (Malaysia) — Crude futures settle higher",
+     "url": "https://www.thestar.com.my/news/world/2026/12/23/crude-futures-settle-higher",
+     "date": "2026-12-23"
+    },
+    {
+     "name": "GV Wire (Reuters) — Oil prices fall to four-month low as demand worries outweigh shipping threats",
+     "url": "https://gvwire.com/2026/12/15/oil-prices-fall-to-four-month-low-as-demand-worries-outweigh-shipping-threats/",
+     "date": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-khor-fakkan-lng-cargo-struck",
+   "date": "2026-12-22",
+   "title": "LNG tanker and cargo ship both struck by projectiles off UAE's Khor Fakkan",
+   "summary": "UKMTO reported two separate attacks off Khor Fakkan, UAE, on Dec 22: an LNG tanker was hit on its port side by an unknown projectile about 7 nautical miles southeast of the anchorage, starting a fire that was extinguished with no casualties, and a cargo ship was struck by a projectile about 10 nautical miles east roughly two hours later, with all crew accounted for. The LNG tanker was reportedly engaged in a ship-to-ship transfer with the carrier Diamond at the time, per maritime risk firm Orbital Risk Intelligence. The extent of damage to either vessel was unconfirmed, and no party claimed responsibility.",
+   "category": "shipping",
+   "severity": "medium",
+   "coords": [
+    25.33,
+    56.4
+   ],
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "Arab News — LNG tanker struck by unknown projectile off UAE's Khor Fakkan, UKMTO says",
+     "url": "https://arabnews.com/middle-east/lng-tanker-struck-by-unknown-projectile-off-uaes-khor-fakkan-ukmto-says-3017360",
+     "date": "2026-12-22"
+    },
+    {
+     "name": "Middle East Monitor — 2 vessels struck by unidentified projectiles off UAE coast within 2 hours, UK maritime agency",
+     "url": "https://middleeastmonitor.com/20261222-2-vessels-struck-by-unidentified-projectiles-off-uae-coast-within-2-hours-uk-maritime-agency",
+     "date": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-trident9-ophelia-basra-drone-strike",
+   "date": "2026-12-22",
+   "title": "Drone hits tanker Trident 9's bridge off Basra; Ophelia I damaged again, transfers suspended",
+   "summary": "An unidentified drone struck the bridge of the oil tanker MT Trident 9 in Iraqi territorial waters near Basra around 12:36pm local time (0936 GMT) on Dec 22, leaving a suspected unexploded device on deck; Iraqi officials reported no casualties but material damage. The tanker Ophelia I, already hit by debris on Dec 20, took further damage nearby: Iraqi News reported a direct drone strike that started a fire at the crew accommodation, later extinguished with no injuries, while another outlet described it as debris from a separate strike. Authorities suspended ship-to-ship transfers in the area as a precaution; Iraq's Oil Ministry said export loadings continued as normal. No party claimed responsibility.",
+   "category": "shipping",
+   "severity": "medium",
+   "coords": [
+    29.68,
+    48.81
+   ],
+   "assets": [
+    "basra-oil-terminal"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "Iraqi News — Two tankers targeted near Basra oil terminal, STS suspended",
+     "url": "https://www.iraqinews.com/iraq/two-tankers-targeted-near-basra-oil-terminal-sts-suspended-december-22-2026/",
+     "date": "2026-12-22"
+    },
+    {
+     "name": "The Times of Israel (liveblog) — Several tankers hit off coasts of Iraq and UAE in latest Gulf escalation",
+     "url": "https://www.timesofisrael.com/liveblog_entry/several-tankers-hit-off-coasts-of-iraq-and-uae-in-latest-gulf-escalation/",
+     "date": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-21-al-faw-tanker-double-projectile",
+   "date": "2026-12-21",
+   "title": "Tanker hit by two projectiles 32 nautical miles southeast of Iraq's Al Faw",
+   "summary": "UKMTO reported a time-delayed account of a tanker struck on its starboard side by two unidentified projectiles about 32 nautical miles southeast of Al Faw, Iraq, on Dec 21. A fire that broke out was extinguished, all crew were accounted for, and the extent of damage and any environmental impact were unconfirmed. No party claimed responsibility. It follows a separate UKMTO warning (255-26) on a tanker hit 22.5 nautical miles south of Al Faw on Dec 20.",
+   "category": "shipping",
+   "severity": "low",
+   "coords": [
+    29.6,
+    48.9
+   ],
+   "assets": [
+    "basra-oil-terminal"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "Gulf News — 2 unidentified projectiles hit oil tanker off Iraq, UK maritime agency reports",
+     "url": "https://gulfnews.com/world/mena/2-unidentified-projectiles-hit-oil-tanker-off-iraq-uk-maritime-agency-reports-1.500792294",
+     "date": "2026-12-22"
+    },
+    {
+     "name": "Shafaq News — Tanker hit by two projectiles off Iraq's Al-Faw",
+     "url": "https://shafaq.com/en/World/Tanker-hit-by-two-projectiles-off-Iraq-s-Al-Faw",
+     "date": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-21-us-strike-irgc-kataib-hezbollah-iraq",
+   "date": "2026-12-21",
+   "title": "US drone strike in Iraq kills Kataib Hezbollah commander, 3 Iranian IRGC advisers",
+   "summary": "A drone strike hit a vehicle on a highway in Iraq's Dhi Qar province on Dec 21, killing a commander of the Iran-backed Kataib Hezbollah militia and three Iranian Revolutionary Guard advisers, Iraqi officials and Iran's consul general in Basra said. A senior US official told Axios the US carried out the strike; the White House did not officially claim it and US Central Command declined to comment. It was the first US strike on Iranian personnel or Iran-aligned militias in Iraq in months. Iraqi Prime Minister Ali al-Zaidi's office called it a violation of Iraqi sovereignty; Iran's Foreign Ministry called it a \"terrorist attack,\" and a senior Iranian security official threatened retaliation. It is not established whether the strike is connected to the surge in attacks on oil tankers off Iraq's coast this month.",
+   "category": "military",
+   "severity": "high",
+   "coords": null,
+   "assets": [],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "AP, via ABC7 NY — Iran blames US for rare drone strike in Iraq that killed 3 Iranians and an Iraqi",
+     "url": "https://abc7ny.com/post/iraq-attack-today-iran-blames-usa-rare-drone-strike-dhi-qar-killed-3-iranians-iraqi-amid-ongoing-war/20187954/",
+     "date": "2026-12-22"
+    },
+    {
+     "name": "Axios, via Shafaq News — Axios: US forces carried out deadly Iraq strike",
+     "url": "https://shafaq.com/en/Iraq/Axios-US-forces-carried-out-deadly-Iraq-strike",
+     "date": "2026-12-22"
+    }
+   ]
+  },
   {
    "id": "2026-12-22-iran-government-shutdown-fuel",
    "date": "2026-12-22",

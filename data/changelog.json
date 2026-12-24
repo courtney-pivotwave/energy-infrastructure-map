@@ -1,6 +1,16 @@
 {
  "entries": [
   {
+   "date": "2026-12-24",
+   "kind": "data",
+   "headline": "US strike kills Iranian advisers in Iraq; tanker attacks spread to UAE, Brent jumps to $93.90",
+   "changes": [
+    "A US strike killed a Kataib Hezbollah commander and three Iranian Revolutionary Guard advisers in Iraq on Dec 21, the first US strike on Iranian personnel or Iran-aligned militias there in months.",
+    "Fresh drone and projectile strikes hit at least four more tankers off Iraq's Basra/Al Faw area and the UAE's Khor Fakkan on Dec 21–22, including an LNG tanker; no casualties were reported.",
+    "Brent crude settled at $93.90 a barrel on Dec 22, up 13% from its Dec 15 four-month low, as the attacks escalated; WTI settled at $84.34."
+   ]
+  },
+  {
    "date": "2026-12-23",
    "kind": "data",
    "headline": "Houthi strike kills worker at Saudi Jazan port; Iran shuts offices nationwide to save fuel",

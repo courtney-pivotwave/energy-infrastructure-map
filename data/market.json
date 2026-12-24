@@ -1,34 +1,29 @@
 {
- "as_of": "2026-12-23",
+ "as_of": "2026-12-24",
  "benchmarks": [
   {
    "id": "brent",
    "label": "Brent",
    "unit": "$/bbl",
-   "value": 90.02,
-   "week_ago": 84.77,
+   "value": 93.9,
+   "week_ago": 83.17,
    "pre_crisis": 72.48,
    "peak": {
     "value": 126,
     "date": "2026-04-30",
     "note": "Futures intraday wartime high (Wikipedia chronology). Physical Dated Brent (EIA spot via FRED) peaked at $138.21 on 2026-04-07 and was $114.89 on 2026-09-22."
    },
-   "note": "Brent settled at $89.66/bbl on 17 Dec, up $3.48 (4.0%), after Reuters reported Iran struck at least eight tankers across the Gulf in 24 hours; it extended the gain into 18 Dec, settling the week at $90.02/bbl, up 6.2% w/w. week_ago is the 11 Dec settle, $84.77, then a four-month low. No newer settlement could be sourced this run; Brent was quoted around $90.57 intraday early on 21 Dec after Iran widened strikes on ship-to-ship transfer points and the Houthis hit Jazan port.",
+   "note": "Brent settled at $93.90/bbl on 22 Dec, up $3.29 (3.63%), per Xinhua reporting of the ICE settlement, as drone and projectile strikes hit tankers off Iraq and the UAE and a US strike killed Iranian personnel in Iraq on 21 Dec. week_ago is the 15 Dec settle, $83.17, a four-month low. No newer settlement could be sourced this run.",
    "source": {
-    "name": "The Nation (Thailand), via Reuters reporting — Brent rises 6.2% in week to Dec 18 after tanker attacks",
-    "url": "https://www.nationthailand.com/news/world/40074805",
-    "date": "2026-12-18"
+    "name": "Xinhua, via The Star (Malaysia) — Crude futures settle higher",
+    "url": "https://www.thestar.com.my/news/world/2026/12/23/crude-futures-settle-higher",
+    "date": "2026-12-23"
    },
    "extra_sources": [
     {
-     "name": "BOE Report (Reuters) — Oil heads for 5% weekly gain as Middle East tanker attacks reboot risk premium",
-     "url": "https://boereport.com/2026/12/18/oil-heads-for-5-weekly-gain-as-middle-east-tanker-attacks-reboot-risk-premium/amp/",
-     "date": "2026-12-18"
-    },
-    {
-     "name": "OilMonster, via Reuters — Crude Oil Prices Plunge: Brent Falls 6%, WTI Drops 5.75% on Dec. 11",
-     "url": "https://www.oilmonster.com/article/crude-oil-prices-plunge-brent-falls-6-wti-drops-5.75-on-dec.-11/8899",
-     "date": "2026-12-11"
+     "name": "GV Wire (Reuters) — Oil prices fall to four-month low as demand worries outweigh shipping threats",
+     "url": "https://gvwire.com/2026/12/15/oil-prices-fall-to-four-month-low-as-demand-worries-outweigh-shipping-threats/",
+     "date": "2026-12-15"
     }
    ]
   },
@@ -36,30 +31,25 @@
    "id": "wti",
    "label": "WTI",
    "unit": "$/bbl",
-   "value": 81.25,
-   "week_ago": 77.2,
+   "value": 84.34,
+   "week_ago": 76.08,
    "pre_crisis": 67.02,
    "peak": {
     "value": 114.58,
     "date": "2026-04-07",
     "note": "EIA Cushing spot high via FRED."
    },
-   "note": "WTI settled at $81.51/bbl on 17 Dec, up $3.17 (4.0%), on the same Gulf-attack reporting as Brent; it eased slightly into the 18 Dec weekly settle of $81.25/bbl, up 5.2% w/w. week_ago is the 11 Dec settle, $77.20. No newer settlement could be sourced this run; WTI was quoted around $81.09-81.58 intraday early on 21 Dec.",
+   "note": "WTI settled at $84.34/bbl on 22 Dec, up $2.67 (3.27%), per Xinhua reporting of the NYMEX settlement, on the same Gulf-attack and Iraq-strike reporting as Brent. week_ago is the 15 Dec settle, $76.08. No newer settlement could be sourced this run.",
    "source": {
-    "name": "The Nation (Thailand), via Reuters reporting — Brent rises 6.2% in week to Dec 18 after tanker attacks",
-    "url": "https://www.nationthailand.com/news/world/40074805",
-    "date": "2026-12-18"
+    "name": "Xinhua, via The Star (Malaysia) — Crude futures settle higher",
+    "url": "https://www.thestar.com.my/news/world/2026/12/23/crude-futures-settle-higher",
+    "date": "2026-12-23"
    },
    "extra_sources": [
     {
-     "name": "BOE Report (Reuters) — Oil heads for 5% weekly gain as Middle East tanker attacks reboot risk premium",
-     "url": "https://boereport.com/2026/12/18/oil-heads-for-5-weekly-gain-as-middle-east-tanker-attacks-reboot-risk-premium/amp/",
-     "date": "2026-12-18"
-    },
-    {
-     "name": "OilMonster, via Reuters — Crude Oil Prices Plunge: Brent Falls 6%, WTI Drops 5.75% on Dec. 11",
-     "url": "https://www.oilmonster.com/article/crude-oil-prices-plunge-brent-falls-6-wti-drops-5.75-on-dec.-11/8899",
-     "date": "2026-12-11"
+     "name": "GV Wire (Reuters) — Oil prices fall to four-month low as demand worries outweigh shipping threats",
+     "url": "https://gvwire.com/2026/12/15/oil-prices-fall-to-four-month-low-as-demand-worries-outweigh-shipping-threats/",
+     "date": "2026-12-15"
     }
    ]
   },
@@ -137,17 +127,12 @@
    ]
   }
  ],
- "note": "Oil benchmarks gained through the week to the 18 Dec settlement (Brent $90.02, +6.2% w/w; WTI $81.25, +5.2% w/w) as attacks on Gulf shipping intensified; no newer settlement could be sourced this run. Gas remains decoupled from that risk premium: TTF and JKM are both down sharply from early December on mild weather and strong LNG supply (readings unchanged from 21 Dec; no newer figures found this run).",
+ "note": "Oil benchmarks jumped on 22 Dec (Brent $93.90, +13% from the 15 Dec four-month low; WTI $84.34) as tanker attacks off Iraq and the UAE continued and a US strike killed Iranian personnel in Iraq. Gas readings are unchanged from 21 Dec; no newer figures could be sourced this run.",
  "note_sources": [
   {
-   "name": "The Nation (Thailand), via Reuters reporting — Brent rises 6.2% in week to Dec 18 after tanker attacks",
-   "url": "https://www.nationthailand.com/news/world/40074805",
-   "date": "2026-12-18"
-  },
-  {
-   "name": "The Nation (Thailand), via Reuters reporting — Oil climbs 4% on Dec 17 after Middle East tanker attacks",
-   "url": "https://nationthailand.com/news/world/40074764",
-   "date": "2026-12-18"
+   "name": "Xinhua, via The Star (Malaysia) — Crude futures settle higher",
+   "url": "https://www.thestar.com.my/news/world/2026/12/23/crude-futures-settle-higher",
+   "date": "2026-12-23"
   }
  ]
 }

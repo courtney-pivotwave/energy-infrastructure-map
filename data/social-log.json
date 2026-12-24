@@ -3258,6 +3258,74 @@
     "at": "2026-12-22T17:58:37.796Z",
     "media": "asset-card"
    }
+  },
+  "2026-12-23-digest": {
+   "x": {
+    "id": "2135688396932858136",
+    "at": "2026-12-23T10:46:07.862Z",
+    "media": "daily-board"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5dfabkftv2y",
+    "cid": "bafyreidcla6jwrsjnea2omyimp7o3knkdoclip4hqdddconeuyximbufgy",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5dfabkftv2y",
+     "cid": "bafyreidcla6jwrsjnea2omyimp7o3knkdoclip4hqdddconeuyximbufgy"
+    },
+    "at": "2026-12-23T10:46:10.042Z",
+    "media": "daily-board"
+   }
+  },
+  "2026-12-23-event-jazan-port-worker-killed": {
+   "x": {
+    "id": "2135796251367178244",
+    "at": "2026-12-23T17:54:42.362Z",
+    "media": "locator-card"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5e56met2r2m",
+    "cid": "bafyreialu3eh4y7n6ztvrcywgom2w5tucreras7f2cuatz53hrq5qoniea",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5e56met2r2m",
+     "cid": "bafyreialu3eh4y7n6ztvrcywgom2w5tucreras7f2cuatz53hrq5qoniea"
+    },
+    "at": "2026-12-23T17:54:44.027Z",
+    "media": "locator-card"
+   }
+  },
+  "2026-12-23-event-hormuz-two-vessels-struck": {
+   "x": {
+    "id": "2135872519500611688",
+    "at": "2026-12-23T22:57:46.134Z",
+    "media": "locator-card"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5eo4kis722d",
+    "cid": "bafyreihnlzha3pvbfjcu44mstugwe66cpme7gwgew33n3wkzwxj6ajsawa",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5eo4kis722d",
+     "cid": "bafyreihnlzha3pvbfjcu44mstugwe66cpme7gwgew33n3wkzwxj6ajsawa"
+    },
+    "at": "2026-12-23T22:57:48.642Z",
+    "media": "locator-card"
+   }
+  },
+  "2026-12-24-digest": {
+   "x": {
+    "id": "2136050965249749462",
+    "at": "2026-12-24T10:46:50.903Z",
+    "media": "daily-board"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5fvqia4cm23",
+    "cid": "bafyreibg7kvhbsf5du2lasoewgr2asu4vhlsv4nm4glpijoxneq32dnnoe",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5fvqia4cm23",
+     "cid": "bafyreibg7kvhbsf5du2lasoewgr2asu4vhlsv4nm4glpijoxneq32dnnoe"
+    },
+    "at": "2026-12-24T10:46:53.247Z",
+    "media": "daily-board"
+   }
   }
  }
 }

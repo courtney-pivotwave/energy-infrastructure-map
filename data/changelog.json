@@ -1,6 +1,17 @@
 {
  "entries": [
   {
+   "date": "2026-12-25",
+   "kind": "data",
+   "headline": "Oil eases from 3-week high as Trump rules out imminent Iran strike; more tankers and LNG carriers hit",
+   "changes": [
+    "Brent fell to $90.65 on Dec 23, erasing its jump to $93.90, after Trump said the US has no immediate plan to strike Iran; it held near $90.80 on Dec 24.",
+    "Two more tankers, Floria and MT Wildebeest, were drone-struck off Iraq's Basra on Dec 23; the US says it disabled an 8th blockade-running vessel, the bulk carrier Ken G, off Oman on Dec 22.",
+    "Two LNG carriers were hit in the Gulf on Dec 22 — GasLog Greece near Fujairah and Qatar's Al Shamal — Qatar's fourth LNG carrier damaged this month.",
+    "The Houthis claimed new strikes on Saudi Aramco's Riyadh HQ, the Uthmaniyah gas plant and Jizan port; Saudi Arabia reported intercepting drones and missiles but didn't confirm damage to any site."
+   ]
+  },
+  {
    "date": "2026-12-24",
    "kind": "data",
    "headline": "US strike kills Iranian advisers in Iraq; tanker attacks spread to UAE, Brent jumps to $93.90",

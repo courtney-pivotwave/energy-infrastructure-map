@@ -3367,8 +3367,40 @@
    "reply_to": null
   },
   {
-   "id": "2026-12-24-explainer-rumaila-oil",
-   "created": "2026-12-24",
+   "id": "2026-12-25-digest",
+   "created": "2026-12-25",
+   "type": "digest",
+   "text": "Oil fell to $90.65 on Dec 23, erasing the prior jump to $93.90, after Trump said the US has no immediate plan to strike Iran. It held near $90.80 on Dec 24. The US disabled an 8th blockade-running ship and two LNG carriers were hit near Fujairah.",
+   "url": "https://strategicenergymap.org/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Iran",
+    "OilPrices"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-25-explainer-ras-laffan-lng",
+   "created": "2026-12-25",
+   "type": "explainer",
+   "text": "Qatar's Ras Laffan ships the world's largest LNG volumes, ~77 million tonnes a year, through Hormuz with no pipeline bypass. Two of its 14 trains remain destroyed; a second carrier, Al Shamal, was hit in the Gulf on Dec 22.",
+   "url": "https://strategicenergymap.org/facilities/ras-laffan-lng/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Qatar",
+    "LNG"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-25-explainer-rumaila-oil",
+   "created": "2026-12-25",
    "type": "explainer",
    "text": "Iraq's Rumaila field, run by a BP/PetroChina JV, is Iraq's largest producer at ~1.4M b/d, below its 1.7M b/d plateau target. Hormuz disruptions cut wider Basra Oil Co. output to ~900,000 b/d in March, from ~3.3 million.",
    "url": "https://strategicenergymap.org/facilities/rumaila-oil/",

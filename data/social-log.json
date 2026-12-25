@@ -3326,6 +3326,57 @@
     "at": "2026-12-24T10:46:53.247Z",
     "media": "daily-board"
    }
+  },
+  "2026-12-24-event-khor-fakkan-lng-cargo-struck": {
+   "x": {
+    "id": "2136156415177740685",
+    "at": "2026-12-24T17:45:52.116Z",
+    "media": "locator-card"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5gn5qje7727",
+    "cid": "bafyreidnowgtyjvytc2z6n5cmileqsuibk4psqrfnm5t5oqljnh6ynr6gm",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5gn5qje7727",
+     "cid": "bafyreidnowgtyjvytc2z6n5cmileqsuibk4psqrfnm5t5oqljnh6ynr6gm"
+    },
+    "at": "2026-12-24T17:45:54.180Z",
+    "media": "locator-card"
+   }
+  },
+  "2026-12-24-explainer-cpc-pipeline": {
+   "x": {
+    "id": "2136234687647662097",
+    "at": "2026-12-24T22:56:53.717Z",
+    "media": "asset-card"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5h6jvhhmp2d",
+    "cid": "bafyreiasmrwalra75gaj4hjqocz2mnfk5yf2wu2hqbrqvbh4d6pwbopl2a",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5h6jvhhmp2d",
+     "cid": "bafyreiasmrwalra75gaj4hjqocz2mnfk5yf2wu2hqbrqvbh4d6pwbopl2a"
+    },
+    "at": "2026-12-24T22:56:55.660Z",
+    "media": "asset-card"
+   }
+  },
+  "2026-12-24-chart-chokepoints-weekly": {
+   "x": {
+    "id": "2136414197579927570",
+    "at": "2026-12-25T10:50:12.229Z",
+    "media": "chart"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5igffd5g523",
+    "cid": "bafyreibtydrsjn4rnblwesr4etgkfgfjf2trjmct4y5c7bsa6hjdhyn6oa",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5igffd5g523",
+     "cid": "bafyreibtydrsjn4rnblwesr4etgkfgfjf2trjmct4y5c7bsa6hjdhyn6oa"
+    },
+    "at": "2026-12-25T10:50:14.108Z",
+    "media": "chart"
+   }
   }
  }
 }

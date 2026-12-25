@@ -452,8 +452,8 @@
   {
    "id": "2026-12-18-lilac-tanker-sinks-djibouti",
    "date": "2026-12-16",
-   "title": "Saudi-linked tanker Lilac sinks off Djibouti after projectile strike; crew missing",
-   "summary": "UKMTO said the Dominica-flagged oil/chemical tanker Lilac sank about 33 nautical miles (61 km) northeast of Djibouti on Dec 16 after being hit by an unidentified projectile, with multiple casualties. Djibouti's government said a passing yacht rescued 19 of the 26 people aboard; several crew remained missing. No group has claimed responsibility; maritime-security analysts called a Houthi attack 'likely' but this is not independently confirmed (reported).",
+   "title": "Saudi-linked tanker Lilac hit off Djibouti after projectile strike; crew missing, fate disputed",
+   "summary": "UKMTO said the Dominica-flagged oil/chemical tanker Lilac, linked to Saudi Arabia's Bakri Group, was hit by an unidentified projectile about 33 nautical miles (61 km) northeast of Djibouti on Dec 16, with multiple casualties. UKMTO's first report said the vessel sank; its follow-up Update 001 instead described it as having 'remained on fire,' and the sinking has not been independently confirmed. Djibouti said a passing yacht rescued 19 of the 26 people aboard (23 sailors and three security personnel); the missing count is also disputed, with UKMTO's Update 001 citing four missing and Reuters, citing Djibouti authorities, citing seven. No group has claimed responsibility; maritime-security analysts called a Houthi attack 'likely' but this is not independently confirmed (reported).",
    "category": "shipping",
    "severity": "high",
    "coords": [
@@ -474,6 +474,16 @@
      "name": "Euronews — Oil prices climb for second day as tanker attacks fuel supply fears",
      "url": "https://www.euronews.com/2026/12/17/oil-prices-climb-for-second-day-as-tanker-attacks-fuel-supply-fears",
      "date": "2026-12-17"
+    },
+    {
+     "name": "Al Jazeera — Oil tanker sunk, four crew missing after attack off Djibouti",
+     "url": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti",
+     "date": "2026-12-16"
+    },
+    {
+     "name": "Gulf News (Reuters) — Tanker hit by unidentified projectile off Djibouti — 7 missing as ship remains on fire",
+     "url": "https://gulfnews.com/world/americas/tanker-hit-by-unidentified-projectile-off-djibouti-7-missing-as-ship-remains-on-fire-1.500787999",
+     "date": "2026-12-18"
     }
    ]
   },

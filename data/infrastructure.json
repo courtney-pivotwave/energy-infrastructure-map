@@ -984,7 +984,7 @@
    ],
    "details": "Kazakhstan (Tengiz) to Russia (Novorossiysk, Black Sea). ~1,510 km. Capacity ~1.4 million bpd. Commissioned 2001. Primary export route for Kazakh crude. Consortium includes Chevron, ExxonMobil, Shell, KazMunayGas, and Lukoil.",
    "geo": "Kazakhstan's most important export route — and its biggest strategic vulnerability. The pipeline transits Russia and terminates at a Russian port, giving Moscow potential leverage over Kazakh oil revenues. In 2022, Russian courts briefly ordered CPC operations suspended (officially for environmental reasons), widely interpreted as political pressure on Kazakhstan for insufficient support of Russia's war in Ukraine. Western majors (Chevron holds 15%) have a direct operational stake, creating a complex situation where US corporate interests depend on Russian territorial cooperation. Kazakhstan has accelerated exploration of trans-Caspian export alternatives to reduce this dependency.",
-   "verified": "2026-11-22"
+   "verified": "2026-12-24"
   },
   {
    "id": "trans-mountain",
@@ -1665,7 +1665,7 @@
    "size": 8,
    "details": "Qatar. QatarEnergy LNG. World's largest LNG export complex, ~77 MTPA across 14 trains, expanding to 126 MTPA via the North Field East and South projects (6 new trains). Every cargo must exit through the Strait of Hormuz.",
    "geo": "Qatar's entire LNG export capacity sits behind Hormuz, with no pipeline bypass — unlike Saudi or Emirati crude. That makes Ras Laffan the single largest point of LNG exposure in the world: roughly a fifth of global LNG supply. Long-term contracts with China, India, Japan, Korea, and (since 2022) Germany and other European buyers mean a Hormuz disruption hits Asian and European gas markets at the same time.",
-   "verified": "2026-12-09",
+   "verified": "2026-12-25",
    "capacity": {
     "value": 77,
     "unit": "mtpa",
@@ -2153,7 +2153,7 @@
    ],
    "details": "Connects Red Sea to Gulf of Aden. ~29 km wide. ~4.2 million bpd of oil in the first half of 2025, down from 9.3 million in 2023 (EIA). Gateway to/from Suez Canal from the south. Houthi attacks since late 2023 have forced major rerouting around Cape of Good Hope.",
    "geo": "The Houthi campaign against Red Sea shipping (beginning Nov 2023, citing solidarity with Gaza) has demonstrated how a non-state actor with relatively low-cost anti-ship missiles and drones can disrupt a critical global trade artery. The US-UK Operation Prosperity Guardian has conducted strikes against Houthi positions but has not stopped attacks. Major container lines (Maersk, MSC, Hapag-Lloyd) rerouted around Africa. Insurance premiums for Red Sea transit spiked 10x. Djibouti, on the strait's western shore, hosts military bases from the US, China, France, Japan, and Italy — making it the most concentrated point of great-power military presence globally. The strait's vulnerability has accelerated interest in rail and pipeline alternatives.",
-   "verified": "2026-12-02"
+   "verified": "2026-12-22"
   },
   {
    "id": "strait-of-malacca",

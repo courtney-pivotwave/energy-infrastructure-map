@@ -1,6 +1,49 @@
 {
  "entries": [
   {
+   "date": "2026-12-25",
+   "kind": "data",
+   "headline": "Oil eases from 3-week high as Trump rules out imminent Iran strike; more tankers and LNG carriers hit",
+   "changes": [
+    "Brent fell to $90.65 on Dec 23, erasing its jump to $93.90, after Trump said the US has no immediate plan to strike Iran; it held near $90.80 on Dec 24.",
+    "Two more tankers, Floria and MT Wildebeest, were drone-struck off Iraq's Basra on Dec 23; the US says it disabled an 8th blockade-running vessel, the bulk carrier Ken G, off Oman on Dec 22.",
+    "Two LNG carriers were hit in the Gulf on Dec 22 — GasLog Greece near Fujairah and Qatar's Al Shamal — Qatar's fourth LNG carrier damaged this month.",
+    "The Houthis claimed new strikes on Saudi Aramco's Riyadh HQ, the Uthmaniyah gas plant and Jizan port; Saudi Arabia reported intercepting drones and missiles but didn't confirm damage to any site."
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "data",
+   "headline": "US strike kills Iranian advisers in Iraq; tanker attacks spread to UAE, Brent jumps to $93.90",
+   "changes": [
+    "A US strike killed a Kataib Hezbollah commander and three Iranian Revolutionary Guard advisers in Iraq on Dec 21, the first US strike on Iranian personnel or Iran-aligned militias there in months.",
+    "Fresh drone and projectile strikes hit at least four more tankers off Iraq's Basra/Al Faw area and the UAE's Khor Fakkan on Dec 21–22, including an LNG tanker; no casualties were reported.",
+    "Brent crude settled at $93.90 a barrel on Dec 22, up 13% from its Dec 15 four-month low, as the attacks escalated; WTI settled at $84.34."
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "data",
+   "headline": "Houthi strike kills worker at Saudi Jazan port; Iran shuts offices nationwide to save fuel",
+   "changes": [
+    "A Houthi strike killed a Filipino worker and injured two others at a berth of Saudi Arabia's Jazan port on Dec 20; port operations weren't affected.",
+    "Iran ordered government offices closed nationwide on Dec 22, its third such shutdown this month, citing worsening gas and fuel shortages.",
+    "A bulk carrier and a tanker were both struck hours apart in the Strait of Hormuz late on Dec 20; a tanker identified as ADNOC L&S's Bani Yas was struck off Oman's Sohar on Dec 21. No casualties in either case.",
+    "Brent and WTI settled the week of Dec 18 up 6.2% and 5.2% respectively, at $90.02 and $81.25 a barrel, as Gulf tanker attacks intensified."
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "data",
+   "headline": "Drone hits two more tankers off Basra; UKMTO says Hormuz traffic still ~80% below normal",
+   "changes": [
+    "A drone struck the tanker SHT2 during a ship-to-ship transfer off Iraq's Basra on Dec 20, knocking its funnel into the sea; debris damaged a second tanker, Ophelia1. No casualties were reported — the third such strike near Basra since Dec 15.",
+    "The EU's Operation Atalanta boarded a flagless, Russia-linked tanker suspected of ties to Russia's sanctioned \"shadow fleet\" in the Gulf of Aden on Dec 16, its second such boarding this month.",
+    "UKMTO's weekly count found 174 corroborated vessel transits through the Strait of Hormuz in the week of Dec 10–16, still about 80% below pre-conflict levels.",
+    "No new large-scale tanker attacks were confirmed inside the strait itself since Dec 16's record wave."
+   ]
+  },
+  {
    "date": "2026-12-20",
    "kind": "data",
    "headline": "No new large-scale tanker attacks since Dec 16's record wave; Saudi Arabia confirms Jazan power cut",

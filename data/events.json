@@ -1,26 +1,449 @@
 {
- "updated": "2026-12-21",
- "situation_headline": "No new large-scale tanker attacks confirmed since Dec 16's record wave of strikes across the Gulf and off Fujairah, the war's worst single day. Brent/WTI have held near $86/$78 since, while European and Asian gas prices fell sharply this week on mild weather and strong LNG supply.",
+ "updated": "2026-12-25",
+ "situation_headline": "Oil eased to $90.80 by Dec 24 from a $93.90 peak after Trump ruled out an imminent Iran strike. Gulf attacks continued: the US disabled an 8th blockade-running ship and two LNG carriers were hit near Fujairah and in the Gulf on Dec 22.",
  "situation_summary": "US-Israeli strikes on Iran on 28 February 2026 set off a regional war. Iran closed the Strait of Hormuz, and it has not reopened to normal traffic, cutting off most Gulf oil and LNG exports; the IEA calls it the largest supply disruption in oil-market history. Retaliatory strikes damaged Gulf energy assets: Qatar lost ~17% of its LNG capacity for 3-5 years at Ras Laffan, Israel hit South Pars, and Saudi (Ras Tanura, SAMREF, Abqaiq, Jazan), Emirati (Fujairah, Shah, Habshan) and Kuwaiti (Mina al-Ahmadi) facilities were hit. An 8 April ceasefire and a 17 June US-Iran MoU briefly revived traffic and pushed oil back to pre-war levels, but the truce collapsed on 7-8 July. Since then the US has blockaded Iranian ports (from 14 July), Iran runs a permit-and-toll regime, and tanker attacks continue and have intensified since October, now concentrated on the Gulf of Oman and anchorages off the UAE (Fujairah, Khor Fakkan) rather than the strait itself. The second front is the Red Sea: the Houthis declared a ban on Saudi shipping from 20 July, struck tankers and the Jazan refinery, seized Mocha on 10 September, and in December escalated to strikes on Riyadh towers and a Saudi power station on Farasan Island. Drones from Iraq hit Abqaiq (27 July) and shut the East-West bypass pipeline (10-11 September); it restarted at reduced rates and by early December flows were back to roughly 3.5 mb/d, about half its 7 mb/d capacity. In the Black Sea, Ukrainian strikes on Russian ports and refineries (Baltic ports in March, Novorossiysk/CPC, Tuapse, Moscow) continue intermittently. Policy responses include a record 400 mb IEA stock release (US 172 mb) and the UAE's exit from OPEC (1 May). US LNG exports are at records as new trains start up, and Panama Canal and Trans Mountain flows to Asia have risen. On 10 December Israel's Knesset voted 58-50 to replace Benjamin Netanyahu with former military chief Gadi Eisenkot as prime minister; Eisenkot has said he sees no imminent need to resume strikes on Iran, a shift from Netanyahu's stance, though he has not declared a ceasefire and other fronts remain active. The same day the US House passed, 213-208, a fourth (non-binding) resolution directing the president to withdraw forces from hostilities with Iran absent congressional authorization; it needs Senate passage, which failed in November, and the White House opposes it. Both developments, combined with a forecast 2027 supply surplus, pushed Brent toward $85-86/bbl and WTI toward $77-78/bbl by 11 December, down from roughly $99-100 on 1 October (pre-crisis ~$72.5); TTF fell to around €75/MWh (pre-crisis ~€32).",
  "events": [
+  {
+   "id": "2026-12-23-oil-drops-trump-no-immediate-iran-strike",
+   "date": "2026-12-23",
+   "title": "Oil drops 3.5% after Trump rules out immediate military action against Iran",
+   "summary": "Brent settled at $90.65 a barrel on Dec 23, down $3.25 (3.46%), and WTI at $81.29, down $3.05 (3.62%), erasing the prior session's gains after President Trump said the US had no immediate plan for further action against Iran, following a meeting with Israeli Prime Minister Gadi Eisenkot. A stronger dollar near a 21-month high and an unexpected 828,000-barrel rise in US crude inventories for the week ended Dec 18 (EIA) added to the pressure in thin holiday trading. Analysts said continuing attacks on Gulf shipping and energy infrastructure kept a floor under prices; Brent remained on track for roughly a 48% annual gain, its largest since 2021.",
+   "category": "market",
+   "severity": "medium",
+   "coords": null,
+   "assets": [],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "Reuters, via GV Wire — Oil Prices Settle 3% Lower After Trump Rules Out Immediate Military Action Against Iran",
+     "url": "https://gvwire.com/2026/12/23/oil-prices-settle-3-lower-after-trump-rules-out-immediate-military-action-against-iran/",
+     "date": "2026-12-23"
+    },
+    {
+     "name": "Anadolu Agency — Trump says no urgency to launch new strikes on Iran",
+     "url": "https://www.aa.com.tr/en/americas/trump-says-no-urgency-to-launch-new-strikes-on-iran/4169134",
+     "date": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-floria-wildebeest-basra-drone-strikes",
+   "date": "2026-12-23",
+   "title": "Two more tankers, Floria and MT Wildebeest, struck by drones off Iraq's Basra",
+   "summary": "Iraq's armed forces command said a drone struck the tanker Floria at 1:45pm local time on Dec 23 while it waited in the Bravo anchorage south of Basra oil port, causing only minor material damage and no casualties; the tanker MT Wildebeest came under a similar attack about 75 minutes later while operating in the ship-to-ship loading area. No party claimed responsibility. It is at least the fourth round of drone strikes on tankers in the Basra/Al Faw approach since Dec 15.",
+   "category": "shipping",
+   "severity": "low",
+   "coords": [
+    29.6,
+    48.75
+   ],
+   "assets": [
+    "basra-oil-terminal"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "Shafaq News — Two oil tankers targeted south of Iraq's Basra port",
+     "url": "https://shafaq.com/en/Security/Two-oil-tankers-targeted-south-of-Iraq-s-Basra-port",
+     "date": "2026-12-23"
+    },
+    {
+     "name": "Anadolu Agency — 3rd tanker attacked in Iraqi waters off Basra in a single day",
+     "url": "https://www.aa.com.tr/en/middle-east/3rd-tanker-attacked-in-iraqi-waters-off-basra-in-a-single-day/4169081",
+     "date": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-nakilat-al-shamal-lng-carrier-hit",
+   "date": "2026-12-22",
+   "title": "Qatar's Nakilat confirms second LNG carrier hit in the Gulf the same day",
+   "summary": "Nakilat said its jointly owned Q-Flex LNG carrier Al Shamal was struck by an unidentified object in the Arabian Gulf on Dec 22 and sustained damage, with no crew injuries; the company said it was still assessing the damage and any environmental impact. It was the second LNG carrier reported hit that day, after the GasLog-managed carrier struck near Fujairah anchorage, and Nakilat's fourth LNG carrier damaged this month, following Umm Slal (Dec 6-7) and Al Kharsaah (Dec 14). No party claimed responsibility.",
+   "category": "shipping",
+   "severity": "medium",
+   "coords": null,
+   "assets": [
+    "ras-laffan-lng"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "LNGPrime — Nakilat's LNG carrier damaged in Arabian Gulf",
+     "url": "https://lngprime.com/vessels/nakilats-lng-carrier-damaged-in-arabian-gulf/202065/",
+     "date": "2026-12-23"
+    },
+    {
+     "name": "Riviera Maritime Media — Second LNG carrier struck in Middle East Gulf as Nakilat confirms vessel damage",
+     "url": "https://www.rivieramm.com/news-content-hub/second-lng-carrier-struck-in-middle-east-gulf-as-nakilat-confirms-vessel-damage-90960",
+     "date": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-centcom-disables-ken-g-gulf-of-oman",
+   "date": "2026-12-22",
+   "title": "US says it disabled bulk carrier Ken G off Oman, 8th blockade-enforcement strike",
+   "summary": "CENTCOM said a US aircraft struck the Panama-flagged bulk carrier Ken G with precision munitions in the Gulf of Oman on Dec 22, disabling its propulsion after it left Bandar Abbas and repeatedly evaded US forces enforcing the naval blockade on Iran; CENTCOM reported no crew injuries and said it was the eighth commercial vessel disabled since the blockade resumed in July. UKMTO separately confirmed receiving a report of a bulk-carrier incident near Sohar, Oman, the same day but did not attribute it or describe the damage (CENTCOM claim via its own statement, unverified; UKMTO confirms only that an incident occurred).",
+   "category": "military",
+   "severity": "low",
+   "coords": [
+    24.3,
+    57.1
+   ],
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "unverified",
+   "sources": [
+    {
+     "name": "gCaptain — U.S. Forces Disable Panama-Flagged Ship in Eighth Blockade Enforcement Strike Since July",
+     "url": "https://gcaptain.com/u-s-forces-disable-panama-flagged-ship-in-eighth-blockade-enforcement-strike-since-july/",
+     "date": "2026-12-22"
+    },
+    {
+     "name": "Gulf News — Bulk carrier involved in maritime security incident off Oman, UKMTO says",
+     "url": "https://gulfnews.com/world/mena/bulk-carrier-involved-in-maritime-security-incident-off-oman-ukmto-says-1.500793312",
+     "date": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-houthi-claims-aramco-uthmaniyah-jizan",
+   "date": "2026-12-22",
+   "title": "Houthis claim strikes on Aramco HQ, Uthmaniyah gas plant and Jizan port; Saudi reports interceptions",
+   "summary": "Houthi military spokesperson Yahya Saree claimed strikes on Saudi Aramco's Riyadh headquarters, the Uthmaniyah gas plant in the Eastern Province and Jizan port on Dec 22, saying the Uthmaniyah strike started a large fire and the Jizan hit caused extensive damage. Saudi-led coalition spokesperson Turki al-Maliki said air defenses intercepted two drones over Riyadh and a drone and a ballistic missile over western and eastern Saudi Arabia that day; neither Saudi Arabia nor any independent source confirmed damage to any of the three sites (Houthi claim, unverified).",
+   "category": "military",
+   "severity": "low",
+   "coords": null,
+   "assets": [
+    "jazan-refinery"
+   ],
+   "confidence": "unverified",
+   "sources": [
+    {
+     "name": "Roya News — Houthis claim striking Saudi's Aramco, gas plant, Jizan Port",
+     "url": "https://en.royanews.tv/news/77519/Houthis-claim-striking-Saudi's-Aramco,-gas-plant,-Jizan-Port",
+     "date": "2026-12-22"
+    },
+    {
+     "name": "Critical Threats Project / ISW — Iran Update, December 22, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-22-2026",
+     "date": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-brent-wti-jump-iraq-us-strike",
+   "date": "2026-12-22",
+   "title": "Brent jumps to $93.90, WTI to $84.34, as Gulf tanker attacks and US-Iran strike escalate",
+   "summary": "Brent crude for February delivery settled up $3.29 (3.63%) at $93.90 a barrel on Dec 22, and WTI rose $2.67 (3.27%) to $84.34, as a wave of drone and projectile strikes hit tankers off Iraq and the UAE and a US strike killed Iranian personnel in Iraq on Dec 21. It was Brent's highest settlement in about three weeks, a roughly 13% gain from the Dec 15 four-month low of $83.17.",
+   "category": "market",
+   "severity": "medium",
+   "coords": null,
+   "assets": [],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "Xinhua, via The Star (Malaysia) — Crude futures settle higher",
+     "url": "https://www.thestar.com.my/news/world/2026/12/23/crude-futures-settle-higher",
+     "date": "2026-12-23"
+    },
+    {
+     "name": "GV Wire (Reuters) — Oil prices fall to four-month low as demand worries outweigh shipping threats",
+     "url": "https://gvwire.com/2026/12/15/oil-prices-fall-to-four-month-low-as-demand-worries-outweigh-shipping-threats/",
+     "date": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-khor-fakkan-lng-cargo-struck",
+   "date": "2026-12-22",
+   "title": "LNG tanker and cargo ship both struck by projectiles off UAE's Khor Fakkan",
+   "summary": "UKMTO reported two separate attacks off Khor Fakkan, UAE, on Dec 22: an LNG tanker was hit on its port side by an unknown projectile about 7 nautical miles southeast of the anchorage, starting a fire that was extinguished with no casualties, and a cargo ship was struck by a projectile about 10 nautical miles east roughly two hours later, with all crew accounted for. The LNG tanker was reportedly engaged in a ship-to-ship transfer with the carrier Diamond at the time, per maritime risk firm Orbital Risk Intelligence. The extent of damage to either vessel was unconfirmed, and no party claimed responsibility. GasLog later confirmed the LNG tanker was its managed carrier GasLog Greece, struck near Fujairah Anchorage at about 06:30 UTC while conducting the Diamond transfer; GasLog said the fire was put out with the vessel's own resources and reported no injuries or pollution.",
+   "category": "shipping",
+   "severity": "medium",
+   "coords": [
+    25.33,
+    56.4
+   ],
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "Arab News — LNG tanker struck by unknown projectile off UAE's Khor Fakkan, UKMTO says",
+     "url": "https://arabnews.com/middle-east/lng-tanker-struck-by-unknown-projectile-off-uaes-khor-fakkan-ukmto-says-3017360",
+     "date": "2026-12-22"
+    },
+    {
+     "name": "Middle East Monitor — 2 vessels struck by unidentified projectiles off UAE coast within 2 hours, UK maritime agency",
+     "url": "https://middleeastmonitor.com/20261222-2-vessels-struck-by-unidentified-projectiles-off-uae-coast-within-2-hours-uk-maritime-agency",
+     "date": "2026-12-22"
+    },
+    {
+     "name": "Riviera Maritime Media — LNG carrier reportedly struck and set ablaze off UAE",
+     "url": "https://www.rivieramm.com/news-content-hub/lng-carrier-reportedly-struck-and-set-ablaze-off-uae-90950",
+     "date": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-trident9-ophelia-basra-drone-strike",
+   "date": "2026-12-22",
+   "title": "Drone hits tanker Trident 9's bridge off Basra; Ophelia I damaged again, transfers suspended",
+   "summary": "An unidentified drone struck the bridge of the oil tanker MT Trident 9 in Iraqi territorial waters near Basra around 12:36pm local time (0936 GMT) on Dec 22, leaving a suspected unexploded device on deck; Iraqi officials reported no casualties but material damage. The tanker Ophelia I, already hit by debris on Dec 20, took further damage nearby: Iraqi News reported a direct drone strike that started a fire at the crew accommodation, later extinguished with no injuries, while another outlet described it as debris from a separate strike. Authorities suspended ship-to-ship transfers in the area as a precaution; Iraq's Oil Ministry said export loadings continued as normal. No party claimed responsibility.",
+   "category": "shipping",
+   "severity": "medium",
+   "coords": [
+    29.68,
+    48.81
+   ],
+   "assets": [
+    "basra-oil-terminal"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "Iraqi News — Two tankers targeted near Basra oil terminal, STS suspended",
+     "url": "https://www.iraqinews.com/iraq/two-tankers-targeted-near-basra-oil-terminal-sts-suspended-december-22-2026/",
+     "date": "2026-12-22"
+    },
+    {
+     "name": "The Times of Israel (liveblog) — Several tankers hit off coasts of Iraq and UAE in latest Gulf escalation",
+     "url": "https://www.timesofisrael.com/liveblog_entry/several-tankers-hit-off-coasts-of-iraq-and-uae-in-latest-gulf-escalation/",
+     "date": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-21-al-faw-tanker-double-projectile",
+   "date": "2026-12-21",
+   "title": "Tanker hit by two projectiles 32 nautical miles southeast of Iraq's Al Faw",
+   "summary": "UKMTO reported a time-delayed account of a tanker struck on its starboard side by two unidentified projectiles about 32 nautical miles southeast of Al Faw, Iraq, on Dec 21. A fire that broke out was extinguished, all crew were accounted for, and the extent of damage and any environmental impact were unconfirmed. No party claimed responsibility. It follows a separate UKMTO warning (255-26) on a tanker hit 22.5 nautical miles south of Al Faw on Dec 20.",
+   "category": "shipping",
+   "severity": "low",
+   "coords": [
+    29.6,
+    48.9
+   ],
+   "assets": [
+    "basra-oil-terminal"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "Gulf News — 2 unidentified projectiles hit oil tanker off Iraq, UK maritime agency reports",
+     "url": "https://gulfnews.com/world/mena/2-unidentified-projectiles-hit-oil-tanker-off-iraq-uk-maritime-agency-reports-1.500792294",
+     "date": "2026-12-22"
+    },
+    {
+     "name": "Shafaq News — Tanker hit by two projectiles off Iraq's Al-Faw",
+     "url": "https://shafaq.com/en/World/Tanker-hit-by-two-projectiles-off-Iraq-s-Al-Faw",
+     "date": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-21-us-strike-irgc-kataib-hezbollah-iraq",
+   "date": "2026-12-21",
+   "title": "US drone strike in Iraq kills Kataib Hezbollah commander, 3 Iranian IRGC advisers",
+   "summary": "A drone strike hit a vehicle on a highway in Iraq's Dhi Qar province on Dec 21, killing a commander of the Iran-backed Kataib Hezbollah militia and three Iranian Revolutionary Guard advisers, Iraqi officials and Iran's consul general in Basra said. A senior US official told Axios the US carried out the strike; the White House did not officially claim it and US Central Command declined to comment. It was the first US strike on Iranian personnel or Iran-aligned militias in Iraq in months. Iraqi Prime Minister Ali al-Zaidi's office called it a violation of Iraqi sovereignty; Iran's Foreign Ministry called it a \"terrorist attack,\" and a senior Iranian security official threatened retaliation. It is not established whether the strike is connected to the surge in attacks on oil tankers off Iraq's coast this month. Iran's security council secretary Mohsen Rezaei vowed \"painful revenge,\" and the IRGC threatened a \"decisive and harsh\" response against the US (Iranian officials' statements, unverified).",
+   "category": "military",
+   "severity": "high",
+   "coords": null,
+   "assets": [],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "AP, via ABC7 NY — Iran blames US for rare drone strike in Iraq that killed 3 Iranians and an Iraqi",
+     "url": "https://abc7ny.com/post/iraq-attack-today-iran-blames-usa-rare-drone-strike-dhi-qar-killed-3-iranians-iraqi-amid-ongoing-war/20187954/",
+     "date": "2026-12-22"
+    },
+    {
+     "name": "Axios, via Shafaq News — Axios: US forces carried out deadly Iraq strike",
+     "url": "https://shafaq.com/en/Iraq/Axios-US-forces-carried-out-deadly-Iraq-strike",
+     "date": "2026-12-22"
+    },
+    {
+     "name": "Shafaq News — Iran's Rezaei vows \"painful revenge\" after Iraq strike",
+     "url": "https://shafaq.com/en/World/Iran-s-Rezaei-vows-painful-revenge-after-Iraq-strike",
+     "date": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-iran-government-shutdown-fuel",
+   "date": "2026-12-22",
+   "title": "Iran shuts government offices nationwide for a day, third time this month, to save fuel",
+   "summary": "Iran's cabinet ordered all government offices and state institutions closed on Dec 22, with only designated banks, essential services and law enforcement staying open and schools moving online, government spokesperson Fatemeh Mohajerani said; she cited worsening gas and fuel shortages during the winter heating season. It is the third nationwide government shutdown this month for the same reason. Outlets tie the shortages to the war's damage to Iran's gas infrastructure and the US naval blockade of its ports.",
+   "category": "policy",
+   "severity": "medium",
+   "coords": null,
+   "assets": [],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "Dawn — Iran to close govt offices nationwide to conserve energy",
+     "url": "https://www.dawn.com/news/2052804/iran-to-close-govt-offices-nationwide-to-conserve-energy",
+     "date": "2026-12-21"
+    },
+    {
+     "name": "Türkiye Today — Iran orders nationwide government shutdown to save fuel amid gas shortages",
+     "url": "https://www.turkiyetoday.com/region/iran-orders-nationwide-government-shutdown-to-save-fuel-amid-gas-shortages-3234931",
+     "date": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-21-bani-yas-tanker-sohar-strike",
+   "date": "2026-12-21",
+   "title": "Tanker identified as ADNOC L&S's Bani Yas struck by projectile off Oman's Sohar",
+   "summary": "A tanker was hit by an unknown projectile about 8 nautical miles north of Sohar, Oman, at 09:55 UTC on Dec 21, UKMTO reported; the crew was safe and no environmental impact was reported. Maritime risk firm Vanguard identified the vessel as the Liberia-flagged Bani Yas, managed by Abu Dhabi's ADNOC Logistics & Services; the extent of damage was unconfirmed. It is the latest in a string of attacks on commercial shipping around the Strait of Hormuz since Dec 18.",
+   "category": "shipping",
+   "severity": "low",
+   "coords": [
+    24.48,
+    56.71
+   ],
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "Riviera Maritime News — Attacks on commercial ships again spread across Middle Eastern waters",
+     "url": "https://www.rivieramm.com/news-content-hub/attacks-on-commercial-ships-again-spread-across-middle-eastern-waters-90947",
+     "date": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-20-jazan-port-worker-killed",
+   "date": "2026-12-20",
+   "title": "Houthi strike kills Filipino worker at Saudi Arabia's Jazan port",
+   "summary": "A projectile struck a marine berth at the port of Jazan City for Primary and Downstream Industries on Dec 20, killing a Filipino worker and injuring two others, Saudi Arabia's Energy Ministry said; it caused a limited fire that was brought under control without affecting port operations. The Saudi-led coalition blamed the Houthis. It follows the coalition's strikes on Yemen's Houthi-run Ras Isa fuel port days earlier and a Houthi strike that knocked out power near Jazan on Dec 16.",
+   "category": "military",
+   "severity": "medium",
+   "coords": [
+    16.73,
+    42.6
+   ],
+   "assets": [
+    "jazan-refinery"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "The National — Filipino worker killed and two others injured in Houthi attack on Saudi port of Jazan",
+     "url": "https://thenationalnews.com/news/mena/2026/12/21/filipino-worker-killed-and-two-others-injured-in-houthi-attack-on-saudi-port-of-jazan",
+     "date": "2026-12-21"
+    },
+    {
+     "name": "The Maritime Executive — Houthi Strike Kills One Worker at Saudi Port of Jazan",
+     "url": "https://maritime-executive.com/article/houthi-strike-kills-one-worker-at-saudi-port-of-jazan",
+     "date": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-20-hormuz-two-vessels-struck",
+   "date": "2026-12-20",
+   "title": "Bulk carrier and tanker both struck in Strait of Hormuz hours apart",
+   "summary": "UKMTO and maritime risk firm Marisks reported two separate attacks late on Dec 20 in the Strait of Hormuz: an unidentified bulk carrier was hit on its starboard quarter, causing damage and a fire, and a tanker was struck on the bow and also caught fire before the blaze was put out. No casualties were reported in either case, and neither vessel's identity nor direction of travel was confirmed. No party claimed responsibility.",
+   "category": "shipping",
+   "severity": "medium",
+   "coords": [
+    26.5,
+    56.3
+   ],
+   "assets": [
+    "strait-of-hormuz"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "Riviera Maritime News — Attacks on commercial ships again spread across Middle Eastern waters",
+     "url": "https://www.rivieramm.com/news-content-hub/attacks-on-commercial-ships-again-spread-across-middle-eastern-waters-90947",
+     "date": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-basra-sht2-ophelia1-strike",
+   "date": "2026-12-20",
+   "title": "Drone strikes two tankers during ship-to-ship transfer off Iraq's Basra",
+   "summary": "A drone struck the Marshall Islands-flagged tanker SHT2 in the funnel during a ship-to-ship transfer in Iraqi territorial waters off Basra on Dec 20, knocking the funnel into the sea; debris from the strike damaged the nearby Panama-flagged tanker Ophelia1. Iraq's armed forces media office and port and security sources described the incident to Reuters; UKMTO separately reported an unknown projectile struck a tanker about 22.5 nautical miles south of Al Faw the same day, though it was unclear if this was the same incident. No casualties were reported, and no party was identified as responsible. It is the third drone strike on tankers loading near Basra since Dec 15.",
+   "category": "shipping",
+   "severity": "medium",
+   "coords": [
+    29.68,
+    48.81
+   ],
+   "assets": [
+    "basra-oil-terminal"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "gCaptain (Reuters) — Two oil tankers struck by drone at Iraq's Basra ports",
+     "url": "https://gcaptain.com/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports/",
+     "date": "2026-12-20"
+    },
+    {
+     "name": "Shafaq News — Drone attack targets two tankers off Iraq's Basra",
+     "url": "https://shafaq.com/en/Security/Drone-attack-targets-two-tankers-off-Iraq-s-Basra",
+     "date": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-eu-atalanta-boards-md-miranda",
+   "date": "2026-12-16",
+   "title": "EU naval force boards flagless, Russia-linked tanker in Gulf of Aden",
+   "summary": "The EU's Operation Atalanta boarded the sanctioned tanker MD Miranda, suspected of ties to Russia's \"shadow fleet,\" in the Gulf of Aden on Dec 16 and confirmed it was sailing without a flag; the 23-member crew cooperated, and the ship was allowed to continue toward Oman. It was Atalanta's second flag-verification boarding of a sanctioned tanker this month, after the Soufia 1 on Dec 1 in the Arabian Sea.",
+   "category": "shipping",
+   "severity": "low",
+   "coords": null,
+   "assets": [
+    "bab-el-mandeb"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "The Defense Post — Atalanta boarding in Gulf of Aden confirms sanctioned tanker has no nationality",
+     "url": "https://thedefensepost.com/2026/12/19/atalanta-boarding-in-gulf-of-aden-confirms-sanctioned-tanker-has-no-nationality/",
+     "date": "2026-12-19"
+    },
+    {
+     "name": "gCaptain — EU naval forces board second sanctioned tanker in Gulf of Aden",
+     "url": "https://gcaptain.com/eu-naval-forces-board-second-sanctioned-tanker-in-gulf-of-aden/",
+     "date": "2026-12-18"
+    }
+   ]
+  },
   {
    "id": "2026-12-19-gulf-tanker-attacks-wave",
    "date": "2026-12-16",
    "title": "Record wave of drone and projectile strikes hits at least seven tankers across the Gulf in a day",
-   "summary": "Maritime security firms Orbital Risk Intelligence and Vanguard Tech counted at least seven commercial vessels struck by drones or unidentified projectiles on Dec 16 alone \u2014 the highest single-day total since the war began, per Orbital Risk Intelligence \u2014 on top of the two tankers already reported hit near Basra that day. Off Fujairah, UAE, the Marshall Islands-flagged VLCC Ocean Loyalty was hit by four drones while anchored (one crew member injured), the Liberia-flagged Plata Singapore was struck on the bow by two more drones in the same sequence, and the Antigua and Barbuda-flagged Mooni caught fire after a drone hit it in the Fujairah ship-to-ship transfer area. In the Gulf off Saudi Arabia, the Hong Kong-flagged VLCC Mulberry was hit by projectiles and caught fire in the engine room, with three crew members reported missing. Inside the Strait of Hormuz itself, the Singapore-flagged tanker Navig8 Prestige JKB caught fire after being struck around 20:00 UTC, with all crew reported safe; UKMTO separately confirmed a further projectile strike on a tanker transiting the strait on Dec 17. No group has claimed responsibility for any of the strikes; maritime-security analysts assess Iranian involvement as likely for most, following the IRGC Navy's Dec 16 claim of a 'new phase' of managing the strait (reported).",
+   "summary": "Maritime security firms Orbital Risk Intelligence and Vanguard Tech counted at least seven commercial vessels struck by drones or unidentified projectiles on Dec 16 alone — the highest single-day total since the war began, per Orbital Risk Intelligence — on top of the two tankers already reported hit near Basra that day. Off Fujairah, UAE, the Marshall Islands-flagged VLCC Ocean Loyalty was hit by four drones while anchored (one crew member injured), the Liberia-flagged Plata Singapore was struck on the bow by two more drones in the same sequence, and the Antigua and Barbuda-flagged Mooni caught fire after a drone hit it in the Fujairah ship-to-ship transfer area. In the Gulf off Saudi Arabia, the Hong Kong-flagged VLCC Mulberry was hit by projectiles and caught fire in the engine room, with three crew members reported missing. Inside the Strait of Hormuz itself, the Singapore-flagged tanker Navig8 Prestige JKB caught fire after being struck around 20:00 UTC, with all crew reported safe; UKMTO separately confirmed a further projectile strike on a tanker transiting the strait on Dec 17. No group has claimed responsibility for any of the strikes; maritime-security analysts assess Iranian involvement as likely for most, following the IRGC Navy's Dec 16 claim of a 'new phase' of managing the strait (reported).",
    "category": "shipping",
    "severity": "high",
    "coords": null,
-   "assets": ["strait-of-hormuz", "fujairah", "basra-oil-terminal"],
+   "assets": [
+    "strait-of-hormuz",
+    "fujairah",
+    "basra-oil-terminal"
+   ],
    "confidence": "reported",
    "sources": [
     {
-     "name": "Riviera Maritime Media \u2014 Three missing after tankers hit in wave of attacks across the Middle East Gulf",
+     "name": "Riviera Maritime Media — Three missing after tankers hit in wave of attacks across the Middle East Gulf",
      "url": "https://www.rivieramm.com/news-content-hub/three-missing-after-tankers-hit-in-wave-of-attacks-across-the-middle-east-gulf-90907",
      "date": "2026-12-17"
     },
     {
-     "name": "gCaptain (Reuters) \u2014 Iran Hits At Least Eight Oil Tankers in a Day",
+     "name": "gCaptain (Reuters) — Iran Hits At Least Eight Oil Tankers in a Day",
      "url": "https://gcaptain.com/iran-hits-at-least-eight-oil-tankers-in-a-day/",
      "date": "2026-12-17"
     }
@@ -33,8 +456,13 @@
    "summary": "UKMTO said the Dominica-flagged oil/chemical tanker Lilac sank about 33 nautical miles (61 km) northeast of Djibouti on Dec 16 after being hit by an unidentified projectile, with multiple casualties. Djibouti's government said a passing yacht rescued 19 of the 26 people aboard; several crew remained missing. No group has claimed responsibility; maritime-security analysts called a Houthi attack 'likely' but this is not independently confirmed (reported).",
    "category": "shipping",
    "severity": "high",
-   "coords": [11.96, 43.54],
-   "assets": ["bab-el-mandeb"],
+   "coords": [
+    11.96,
+    43.54
+   ],
+   "assets": [
+    "bab-el-mandeb"
+   ],
    "confidence": "reported",
    "sources": [
     {
@@ -57,7 +485,9 @@
    "category": "shipping",
    "severity": "medium",
    "coords": null,
-   "assets": ["basra-oil-terminal"],
+   "assets": [
+    "basra-oil-terminal"
+   ],
    "confidence": "reported",
    "sources": [
     {
@@ -119,7 +549,10 @@
    "summary": "Saudi Arabia's Energy Ministry said a hostile aerial projectile struck a power generation plant in the Jazan region on Dec 16, cutting electricity to a limited number of customers; no casualties were reported and emergency crews restored power to most affected customers within a day while assessing damage. The Saudi-led coalition said the Houthis fired the projectile and warned of a response; the Houthis had not claimed the strike as of this report (reported).",
    "category": "infrastructure",
    "severity": "medium",
-   "coords": [16.89, 42.57],
+   "coords": [
+    16.89,
+    42.57
+   ],
    "assets": [],
    "confidence": "reported",
    "sources": [
@@ -142,7 +575,10 @@
    "summary": "A drone struck the tanker Pure Point while it was loading fuel near Iraq's Basra oil port on Dec 15, causing minor damage to its bow; all crew were reported safe, and a second drone fell into the sea nearby. Iraq's Oil Ministry confirmed the attack and said crude loadings continued as normal; no one has claimed responsibility (confirmed: Iraqi Oil Ministry and port officials via Reuters).",
    "category": "shipping",
    "severity": "low",
-   "coords": [29.68, 48.81],
+   "coords": [
+    29.68,
+    48.81
+   ],
    "assets": [
     "basra-oil-terminal"
    ],
@@ -162,7 +598,10 @@
    "summary": "UKMTO reported four unauthorized people boarded a westbound bulk carrier about 98 nautical miles south of Nishtun, Yemen, in the Gulf of Aden's transit corridor on Dec 15; the master and crew sheltered in the ship's citadel. Military authorities confirmed the four people aboard and observed a skiff equipped with boarding gear, and UKMTO reclassified the incident as an illegal boarding. No casualties were reported, and the incident has not been described as a hijacking (confirmed: UKMTO).",
    "category": "shipping",
    "severity": "low",
-   "coords": [14.17, 52.18],
+   "coords": [
+    14.17,
+    52.18
+   ],
    "assets": [
     "bab-el-mandeb"
    ],
@@ -248,7 +687,10 @@
    "summary": "UKMTO reported a small boat carrying five armed people opened fire on a tanker about 60 nautical miles southwest of Aden, near the eastern approaches to Bab el-Mandeb; armed guards aboard the tanker returned fire and the attackers left. The vessel and crew were unharmed. UKMTO linked the incident to a wider resurgence of piracy off Yemen and Somalia (48 incidents logged so far this year) rather than to the Houthis or another party to the conflict.",
    "category": "shipping",
    "severity": "low",
-   "coords": [12.2, 44.8],
+   "coords": [
+    12.2,
+    44.8
+   ],
    "assets": [
     "bab-el-mandeb"
    ],

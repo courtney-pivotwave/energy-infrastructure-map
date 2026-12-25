@@ -1,29 +1,29 @@
 {
- "as_of": "2026-12-21",
+ "as_of": "2026-12-24",
  "benchmarks": [
   {
    "id": "brent",
    "label": "Brent",
    "unit": "$/bbl",
-   "value": 86.18,
-   "week_ago": 90.10,
+   "value": 90.8,
+   "week_ago": 89.66,
    "pre_crisis": 72.48,
    "peak": {
     "value": 126,
     "date": "2026-04-30",
     "note": "Futures intraday wartime high (Wikipedia chronology). Physical Dated Brent (EIA spot via FRED) peaked at $138.21 on 2026-04-07 and was $114.89 on 2026-09-22."
    },
-   "note": "Brent settled at $86.18/bbl on 16 Dec, up $3.01 (3.6%) — its biggest one-day gain since Nov 5 — after the EIA reported a surprise 2.1 million-barrel draw in US crude stocks and after fresh Gulf tanker attacks (a Dec 15 drone strike near Basra, an unverified IRGC claim of tankers on fire in Hormuz). A forecast 2027 supply surplus capped the gain. week_ago is the 9 Dec settle, $90.10. Brent extended the gain into 17 Dec trading, topping $87/bbl intraday, after a Saudi-linked tanker sank off Djibouti and two more tankers were hit by drones near Basra (intraday, not a settlement; Reuters via CNBC and Euronews, 17 Dec).",
+   "note": "Brent settled at $90.80/bbl on 24 Dec, up $0.15 (0.17%), after falling $3.25 (3.46%) to $90.65 on 23 Dec when Trump said the US had no immediate plan to strike Iran, erasing the prior jump to $93.90 (22 Dec) that followed the Iraq strike and tanker attacks. week_ago is the 17 Dec settle, $89.66, per Reuters.",
    "source": {
-    "name": "Reuters via Yahoo Finance — Oil prices edge higher after US crude stock draw, Gulf tanker attacks",
-    "url": "https://finance.yahoo.com/energy/articles/oil-prices-edge-higher-us-020410136.html",
-    "date": "2026-12-16"
+    "name": "Reuters, via NewsBreak — Oil steady as Iran fears ease; crude set for 40% annual gain",
+    "url": "https://www.newsbreak.com/reuters-555486/5088336644838-oil-steady-as-iran-fears-ease-crude-set-for-40-annual-gain",
+    "date": "2026-12-24"
    },
    "extra_sources": [
     {
-     "name": "The Nation (Thailand), via Reuters calculations — Brent and US crude fall 1.9% to four-month lows",
-     "url": "https://www.nationthailand.com/news/world/40074689",
-     "date": "2026-12-15"
+     "name": "Reuters, via GV Wire — Oil Prices Settle 3% Lower After Trump Rules Out Immediate Military Action Against Iran",
+     "url": "https://gvwire.com/2026/12/23/oil-prices-settle-3-lower-after-trump-rules-out-immediate-military-action-against-iran/",
+     "date": "2026-12-23"
     }
    ]
   },
@@ -31,25 +31,25 @@
    "id": "wti",
    "label": "WTI",
    "unit": "$/bbl",
-   "value": 78.34,
-   "week_ago": 82.35,
+   "value": 80.93,
+   "week_ago": 81.51,
    "pre_crisis": 67.02,
    "peak": {
     "value": 114.58,
     "date": "2026-04-07",
     "note": "EIA Cushing spot high via FRED."
    },
-   "note": "WTI settled at $78.34/bbl on 16 Dec, up $2.26 (3.0%), on the same surprise crude-draw and Gulf-attack drivers as Brent. week_ago is the 9 Dec settle, $82.35. WTI extended the gain into 17 Dec trading, topping $79.80/bbl intraday, on the same renewed Gulf tanker attacks (intraday, not a settlement; Reuters via CNBC and Euronews, 17 Dec).",
+   "note": "WTI settled at $80.93/bbl on 24 Dec, down $0.36 (0.44%), after falling $3.05 (3.62%) to $81.29 on 23 Dec on the same Trump comments. week_ago is the 17 Dec settle, $81.51, per Reuters.",
    "source": {
-    "name": "Reuters via Yahoo Finance — Oil prices edge higher after US crude stock draw, Gulf tanker attacks",
-    "url": "https://finance.yahoo.com/energy/articles/oil-prices-edge-higher-us-020410136.html",
-    "date": "2026-12-16"
+    "name": "Reuters, via NewsBreak — Oil steady as Iran fears ease; crude set for 40% annual gain",
+    "url": "https://www.newsbreak.com/reuters-555486/5088336644838-oil-steady-as-iran-fears-ease-crude-set-for-40-annual-gain",
+    "date": "2026-12-24"
    },
    "extra_sources": [
     {
-     "name": "The Nation (Thailand), via Reuters calculations — Brent and US crude fall 1.9% to four-month lows",
-     "url": "https://www.nationthailand.com/news/world/40074689",
-     "date": "2026-12-15"
+     "name": "Reuters, via GV Wire — Oil Prices Settle 3% Lower After Trump Rules Out Immediate Military Action Against Iran",
+     "url": "https://gvwire.com/2026/12/23/oil-prices-settle-3-lower-after-trump-rules-out-immediate-military-action-against-iran/",
+     "date": "2026-12-23"
     }
    ]
   },
@@ -127,17 +127,12 @@
    ]
   }
  ],
- "note": "Oil benchmarks are unchanged from the 16 Dec settlement (Brent $86.18, WTI $78.34) — no newer Reuters/Bloomberg settlement could be sourced this run. Gas has decoupled from that conflict-risk premium: TTF fell to a three-and-a-half-month low (€66.80, 21 Dec) and JKM is down sharply from its early-December level, both on mild weather and strong LNG supply rather than the Gulf attacks.",
+ "note": "Oil erased its 22 Dec jump after Trump said on 23 Dec the US had no immediate plan to strike Iran, with Brent settling at $90.65 (-3.46%) and WTI at $81.29 (-3.62%); both held little-changed on 24 Dec ($90.80/$80.93). Brent remains on track for about a 48% annual gain. Gas readings are unchanged from 21 Dec; no newer figures could be sourced this run.",
  "note_sources": [
   {
-   "name": "Reuters via Yahoo Finance — Oil prices edge higher after US crude stock draw, Gulf tanker attacks",
-   "url": "https://finance.yahoo.com/energy/articles/oil-prices-edge-higher-us-020410136.html",
-   "date": "2026-12-16"
-  },
-  {
-   "name": "The Nation (Thailand), via Reuters calculations — Brent and US crude fall 1.9% to four-month lows",
-   "url": "https://www.nationthailand.com/news/world/40074689",
-   "date": "2026-12-15"
+   "name": "Reuters, via NewsBreak — Oil steady as Iran fears ease; crude set for 40% annual gain",
+   "url": "https://www.newsbreak.com/reuters-555486/5088336644838-oil-steady-as-iran-fears-ease-crude-set-for-40-annual-gain",
+   "date": "2026-12-24"
   }
  ]
 }

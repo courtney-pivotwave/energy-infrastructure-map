@@ -3207,6 +3207,176 @@
     "at": "2026-12-21T10:46:43.879Z",
     "media": "daily-board"
    }
+  },
+  "2026-12-21-chart-fuel-weekly": {
+   "x": {
+    "id": "2135106784108986531",
+    "at": "2026-12-21T20:15:00.636Z",
+    "media": "chart"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n57e3npdni2p",
+    "cid": "bafyreihqvx5fo6ewngy5oow5o2s4suo55xggsywe6mehsrhfhp3v5teq2q",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n57e3npdni2p",
+     "cid": "bafyreihqvx5fo6ewngy5oow5o2s4suo55xggsywe6mehsrhfhp3v5teq2q"
+    },
+    "at": "2026-12-21T20:15:02.339Z",
+    "media": "chart"
+   }
+  },
+  "2026-12-22-digest": {
+   "x": {
+    "id": "2135326512689684541",
+    "at": "2026-12-22T10:48:07.949Z",
+    "media": "daily-board"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5auuwabko24",
+    "cid": "bafyreifsrg3yq6dd2h2jnvfsgaui4dbmsqfdgplr2g7zhxhya55f5jiwou",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5auuwabko24",
+     "cid": "bafyreifsrg3yq6dd2h2jnvfsgaui4dbmsqfdgplr2g7zhxhya55f5jiwou"
+    },
+    "at": "2026-12-22T10:48:09.681Z",
+    "media": "daily-board"
+   }
+  },
+  "2026-12-22-explainer-bab-el-mandeb": {
+   "x": {
+    "id": "2135434843643109595",
+    "at": "2026-12-22T17:58:36.123Z",
+    "media": "asset-card"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5bmwnrdwk2d",
+    "cid": "bafyreicz5dapl4xsr4gkcq3riv6phjnvyrtlouqjtzyuhuzt2fiskbmskq",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5bmwnrdwk2d",
+     "cid": "bafyreicz5dapl4xsr4gkcq3riv6phjnvyrtlouqjtzyuhuzt2fiskbmskq"
+    },
+    "at": "2026-12-22T17:58:37.796Z",
+    "media": "asset-card"
+   }
+  },
+  "2026-12-23-digest": {
+   "x": {
+    "id": "2135688396932858136",
+    "at": "2026-12-23T10:46:07.862Z",
+    "media": "daily-board"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5dfabkftv2y",
+    "cid": "bafyreidcla6jwrsjnea2omyimp7o3knkdoclip4hqdddconeuyximbufgy",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5dfabkftv2y",
+     "cid": "bafyreidcla6jwrsjnea2omyimp7o3knkdoclip4hqdddconeuyximbufgy"
+    },
+    "at": "2026-12-23T10:46:10.042Z",
+    "media": "daily-board"
+   }
+  },
+  "2026-12-23-event-jazan-port-worker-killed": {
+   "x": {
+    "id": "2135796251367178244",
+    "at": "2026-12-23T17:54:42.362Z",
+    "media": "locator-card"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5e56met2r2m",
+    "cid": "bafyreialu3eh4y7n6ztvrcywgom2w5tucreras7f2cuatz53hrq5qoniea",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5e56met2r2m",
+     "cid": "bafyreialu3eh4y7n6ztvrcywgom2w5tucreras7f2cuatz53hrq5qoniea"
+    },
+    "at": "2026-12-23T17:54:44.027Z",
+    "media": "locator-card"
+   }
+  },
+  "2026-12-23-event-hormuz-two-vessels-struck": {
+   "x": {
+    "id": "2135872519500611688",
+    "at": "2026-12-23T22:57:46.134Z",
+    "media": "locator-card"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5eo4kis722d",
+    "cid": "bafyreihnlzha3pvbfjcu44mstugwe66cpme7gwgew33n3wkzwxj6ajsawa",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5eo4kis722d",
+     "cid": "bafyreihnlzha3pvbfjcu44mstugwe66cpme7gwgew33n3wkzwxj6ajsawa"
+    },
+    "at": "2026-12-23T22:57:48.642Z",
+    "media": "locator-card"
+   }
+  },
+  "2026-12-24-digest": {
+   "x": {
+    "id": "2136050965249749462",
+    "at": "2026-12-24T10:46:50.903Z",
+    "media": "daily-board"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5fvqia4cm23",
+    "cid": "bafyreibg7kvhbsf5du2lasoewgr2asu4vhlsv4nm4glpijoxneq32dnnoe",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5fvqia4cm23",
+     "cid": "bafyreibg7kvhbsf5du2lasoewgr2asu4vhlsv4nm4glpijoxneq32dnnoe"
+    },
+    "at": "2026-12-24T10:46:53.247Z",
+    "media": "daily-board"
+   }
+  },
+  "2026-12-24-event-khor-fakkan-lng-cargo-struck": {
+   "x": {
+    "id": "2136156415177740685",
+    "at": "2026-12-24T17:45:52.116Z",
+    "media": "locator-card"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5gn5qje7727",
+    "cid": "bafyreidnowgtyjvytc2z6n5cmileqsuibk4psqrfnm5t5oqljnh6ynr6gm",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5gn5qje7727",
+     "cid": "bafyreidnowgtyjvytc2z6n5cmileqsuibk4psqrfnm5t5oqljnh6ynr6gm"
+    },
+    "at": "2026-12-24T17:45:54.180Z",
+    "media": "locator-card"
+   }
+  },
+  "2026-12-24-explainer-cpc-pipeline": {
+   "x": {
+    "id": "2136234687647662097",
+    "at": "2026-12-24T22:56:53.717Z",
+    "media": "asset-card"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5h6jvhhmp2d",
+    "cid": "bafyreiasmrwalra75gaj4hjqocz2mnfk5yf2wu2hqbrqvbh4d6pwbopl2a",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5h6jvhhmp2d",
+     "cid": "bafyreiasmrwalra75gaj4hjqocz2mnfk5yf2wu2hqbrqvbh4d6pwbopl2a"
+    },
+    "at": "2026-12-24T22:56:55.660Z",
+    "media": "asset-card"
+   }
+  },
+  "2026-12-24-chart-chokepoints-weekly": {
+   "x": {
+    "id": "2136414197579927570",
+    "at": "2026-12-25T10:50:12.229Z",
+    "media": "chart"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5igffd5g523",
+    "cid": "bafyreibtydrsjn4rnblwesr4etgkfgfjf2trjmct4y5c7bsa6hjdhyn6oa",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5igffd5g523",
+     "cid": "bafyreibtydrsjn4rnblwesr4etgkfgfjf2trjmct4y5c7bsa6hjdhyn6oa"
+    },
+    "at": "2026-12-25T10:50:14.108Z",
+    "media": "chart"
+   }
   }
  }
 }

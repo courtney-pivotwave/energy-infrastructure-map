@@ -3394,6 +3394,23 @@
     "at": "2026-12-25T17:47:23.036Z",
     "media": "daily-board"
    }
+  },
+  "2026-12-25-explainer-ras-laffan-lng": {
+   "x": {
+    "id": "2136597050355527923",
+    "at": "2026-12-25T22:56:47.743Z",
+    "media": "asset-card"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5joynf6al24",
+    "cid": "bafyreihkwokv5bmihzbgud4q43pw2vncnwva37jgce5qpuhiurkv5mdgme",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5joynf6al24",
+     "cid": "bafyreihkwokv5bmihzbgud4q43pw2vncnwva37jgce5qpuhiurkv5mdgme"
+    },
+    "at": "2026-12-25T22:56:49.819Z",
+    "media": "asset-card"
+   }
   }
  }
 }

@@ -3360,6 +3360,23 @@
     "at": "2026-12-24T22:56:55.660Z",
     "media": "asset-card"
    }
+  },
+  "2026-12-24-chart-chokepoints-weekly": {
+   "x": {
+    "id": "2136414197579927570",
+    "at": "2026-12-25T10:50:12.229Z",
+    "media": "chart"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5igffd5g523",
+    "cid": "bafyreibtydrsjn4rnblwesr4etgkfgfjf2trjmct4y5c7bsa6hjdhyn6oa",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5igffd5g523",
+     "cid": "bafyreibtydrsjn4rnblwesr4etgkfgfjf2trjmct4y5c7bsa6hjdhyn6oa"
+    },
+    "at": "2026-12-25T10:50:14.108Z",
+    "media": "chart"
+   }
   }
  }
 }

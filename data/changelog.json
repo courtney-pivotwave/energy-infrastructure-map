@@ -44,6 +44,15 @@
    ]
   },
   {
+   "date": "2026-12-21",
+   "kind": "data",
+   "headline": "Russia's Ryazan refinery hit again; figures updated to its design capacity",
+   "changes": [
+    "A Dec 17 drone strike damaged two more primary units at Rosneft's Ryazan refinery, which Ukraine's Defence Ministry says has now been attacked at least six times in 2026.",
+    "Updated the refinery's tracked capacity to its 17.1 million tonnes/year design figure and refreshed its status, last checked against the Nov 15 strike that first added it to the map."
+   ]
+  },
+  {
    "date": "2026-12-20",
    "kind": "data",
    "headline": "No new large-scale tanker attacks since Dec 16's record wave; Saudi Arabia confirms Jazan power cut",
@@ -410,6 +419,16 @@
     "The tanker On Phoenix was struck by a projectile off Oman on Nov 16 while exiting the Strait of Hormuz; the crew was unharmed.",
     "Saudi Arabia confirmed a brief fire on its East-West pipeline on Nov 9, and the Houthis made fresh unverified claims of strikes on the pipeline on Nov 12 and 15.",
     "Brent eased to about $92.6/bbl and TTF to about €84/MWh as recovering Gulf exports offset the renewed attacks."
+   ]
+  },
+  {
+   "date": "2026-11-16",
+   "kind": "data",
+   "headline": "Added Russia's Ryazan refinery after a drone strike shut most of its capacity",
+   "changes": [
+    "New tracked facility: Rosneft's Ryazan refinery, about 200 km southeast of Moscow, one of Rosneft's largest plants.",
+    "A Nov 15 drone strike halted its main unit (about 48% of capacity); a second unit has been down since Oct 24, leaving most of the plant shut.",
+    "Reuters reports (via industry sources) the plant may stay idle into December."
    ]
   },
   {

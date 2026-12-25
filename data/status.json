@@ -1165,6 +1165,25 @@
      "date": "2026-10-07"
     }
    ]
+  },
+  "ryazan-refinery": {
+   "status": "damaged",
+   "summary": "Repeatedly struck through 2026 (at least six times, per Ukraine's Defence Ministry); hit again on 17 Dec, damaging the AVT-1 and AVT-4 primary units (AVT-4 had already been disabled by an earlier strike), with repairs expected to take weeks. Reuters reported the plant had been halted since a 6 Sep drone attack, before that strike (reported).",
+   "since": "2026-09-06",
+   "updated": "2026-12-21",
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "Armyinform — AVT-4 again, now together with AVT-1: Defence Forces damage two units at Ryazan oil refinery",
+     "url": "https://armyinform.com.ua/en/2026/12/18/avt-4-again-now-together-with-avt-1-defence-forces-damage-two-units-at-ryazan-oil-refinery/",
+     "date": "2026-12-18"
+    },
+    {
+     "name": "Ukrinform (Reuters) — Ryazan oil refinery suspends operations after drone attack",
+     "url": "https://www.ukrinform.net/rubric-ato/4060389-ryazan-oil-refinery-suspends-operations-after-drone-attack-reuters.html",
+     "date": "2026-11-15"
+    }
+   ]
   }
  }
 }

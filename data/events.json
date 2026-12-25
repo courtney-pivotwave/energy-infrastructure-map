@@ -2593,6 +2593,34 @@
    ]
   },
   {
+   "id": "2026-11-09-kirishi-refinery-fire",
+   "date": "2026-11-09",
+   "title": "Ukrainian drone attack sets fire to Russia's second-largest refinery at Kirishi",
+   "summary": "An overnight drone attack hit the Kirishi refinery (Kirishinefteorgsintez) in Russia's Leningrad region on Nov 9, sparking a fire that regional governor Aleksandr Drozdenko said was extinguished; he said 113 drones were downed over the region. NASA satellite thermal data and the open-source analyst group Astra corroborated a blaze at the site, per Kyiv Independent and Ukrainska Pravda. The refinery processes roughly 7% of Russia's refined oil; a May 2026 strike had damaged three of its four crude distillation units and halted processing for weeks. No output impact from the Nov 9 strike has been independently confirmed.",
+   "category": "military",
+   "severity": "high",
+   "coords": [
+    59.4847,
+    32.0542
+   ],
+   "assets": [
+    "kirishi-refinery"
+   ],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "Kyiv Independent — Ukrainian forces reportedly strike Russia's second-largest oil refinery in overnight drone attack",
+     "url": "https://kyivindependent.com/ukrainian-forces-reportedly-strike-russias-second-largest-oil-refinery-in-overnight-drone-attack/",
+     "date": "2026-11-09"
+    },
+    {
+     "name": "Ukrainska Pravda — Drones attack Russia's second-largest oil refinery, sparking fire",
+     "url": "https://www.pravda.com.ua/eng/news/2026/11/09/8061870/index.amp",
+     "date": "2026-11-09"
+    }
+   ]
+  },
+  {
    "id": "2026-11-10-record-hormuz-tanker-attacks-october",
    "date": "2026-11-10",
    "title": "Reuters: record 37 tanker attacks in Strait of Hormuz in October",

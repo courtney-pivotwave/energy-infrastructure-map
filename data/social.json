@@ -3303,6 +3303,22 @@
    "reply_to": null
   },
   {
+   "id": "2026-12-23-explainer-fujairah",
+   "created": "2026-12-23",
+   "type": "explainer",
+   "text": "Fujairah, on the Gulf of Oman ~70nm from the Strait of Hormuz, holds ~18M cubic meters of oil storage and is the world's 4th-largest bunkering hub, selling 7.4M cubic meters of marine fuel in 2025 (Reuters).",
+   "url": "https://strategicenergymap.org/facilities/fujairah/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "UAE",
+    "EnergySecurity"
+   ],
+   "reply_to": null
+  },
+  {
    "id": "2026-12-24-digest",
    "created": "2026-12-24",
    "type": "digest",

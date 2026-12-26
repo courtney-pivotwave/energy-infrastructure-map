@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-24",
+ "as_of": "2026-12-25",
  "benchmarks": [
   {
    "id": "brent",
@@ -57,19 +57,19 @@
    "id": "ttf",
    "label": "TTF gas",
    "unit": "€/MWh",
-   "value": 66.8,
-   "week_ago": 70.4,
+   "value": 64.75,
+   "week_ago": 66.8,
    "pre_crisis": 32.0,
    "peak": {
     "value": 102.89,
     "date": "2026-10-30",
     "note": "New 2026 high, the first close above €100/MWh, surpassing the prior 97.93 set 28 Oct (Trading Economics)."
    },
-   "note": "At €66.80/MWh per Trading Economics' Dec 21 reading, down about 6.8% on the day to a three-and-a-half-month low, as record US LNG arrivals and weak Asian demand pull cargoes toward Europe — the fourth straight weekly decline. EU gas storage was just under 56% full as of Dec 20. week_ago is the Dec 15 read, €70.40.",
+   "note": "At €64.75/MWh per Trading Economics' Dec 25 reading, up 1.43% on the day but still near the three-and-a-half-month low hit on Dec 21, as record US LNG arrivals and weak Asian demand keep pulling cargoes toward Europe. week_ago is the Dec 21 read, €66.80 (not a full 7 days — no exact Dec 18 figure could be sourced this run).",
    "source": {
     "name": "Trading Economics — EU Natural Gas (TTF)",
     "url": "https://tradingeconomics.com/commodity/eu-natural-gas",
-    "date": "2026-12-21"
+    "date": "2026-12-25"
    },
    "extra_sources": [
     {
@@ -83,19 +83,19 @@
    "id": "jkm",
    "label": "JKM LNG",
    "unit": "$/MMBtu",
-   "value": 21.31,
-   "week_ago": 26.62,
+   "value": 20.74,
+   "week_ago": 21.31,
    "pre_crisis": 10.75,
    "peak": {
     "value": 32.84,
     "date": "2026-10-30",
     "note": "New 2026 high, surpassing the prior 32.20 set 26 Oct (Trading Economics)."
    },
-   "note": "At $21.31/MMBtu on 18 Dec (Trading Economics), up 1.8% on the day but down sharply from early December on mild Asian weather and ample Pacific LNG supply — the same mild-weather, strong-LNG-supply picture pulling down European gas. Single-sourced this run: only Trading Economics gave an exact figure. week_ago is the 10-11 Dec read, $26.62.",
+   "note": "At $20.74/MMBtu, flat on Dec 25 (Trading Economics), down from $21.31 on Dec 18 on mild Asian weather and ample Pacific LNG supply — the same mild-weather, strong-LNG-supply picture pulling down European gas. Single-sourced this run: only Trading Economics gave an exact figure. week_ago is the Dec 18 read, $21.31 (also used last run; no intervening figure could be sourced).",
    "source": {
     "name": "Trading Economics — LNG Japan/Korea (JKM)",
     "url": "https://tradingeconomics.com/commodity/liquefied-natural-gas-japan-korea",
-    "date": "2026-12-18"
+    "date": "2026-12-25"
    },
    "extra_sources": [
     {
@@ -109,14 +109,14 @@
    "id": "henry-hub",
    "label": "Henry Hub",
    "unit": "$/MMBtu",
-   "value": 3.51,
-   "week_ago": 3.9,
+   "value": 3.44,
+   "week_ago": 3.51,
    "pre_crisis": 2.99,
-   "note": "At $3.51/MMBtu per Trading Economics' Dec 21 reading, a two-week low, pressured by record Lower 48 output, storage about 7% above the five-year average, and mild weather into early January; still largely insulated from the Hormuz and Red Sea turmoil, which doesn't affect US domestic gas supply. Prices had touched a 10-month high near $4.00 on Dec 11. week_ago is the Dec 15 read, $3.90.",
+   "note": "At $3.44/MMBtu per Trading Economics' Dec 24 reading, down 2.79% on the day and a fresh two-week low, pressured by record Lower 48 output, storage about 7% above the five-year average, and mild weather into early January; still largely insulated from the Hormuz and Red Sea turmoil, which doesn't affect US domestic gas supply. week_ago is the Dec 21 read, $3.51.",
    "source": {
     "name": "Trading Economics — US Natural Gas (Henry Hub futures)",
     "url": "https://tradingeconomics.com/commodity/natural-gas",
-    "date": "2026-12-21"
+    "date": "2026-12-24"
    },
    "extra_sources": [
     {
@@ -127,7 +127,7 @@
    ]
   }
  ],
- "note": "Oil erased its 22 Dec jump after Trump said on 23 Dec the US had no immediate plan to strike Iran, with Brent settling at $90.65 (-3.46%) and WTI at $81.29 (-3.62%); both held little-changed on 24 Dec ($90.80/$80.93). Brent remains on track for about a 48% annual gain. Gas readings are unchanged from 21 Dec; no newer figures could be sourced this run.",
+ "note": "Oil markets were closed Dec 25 (Christmas) and Dec 26 (weekend); the latest settlement remains Dec 24, when Brent held little-changed at $90.80 and WTI at $80.93 after erasing most of the 22 Dec Iraq-strike jump on Trump's 23 Dec comments ruling out an immediate Iran strike. Brent remains on track for about a 48% annual gain. Gas continued easing into the holiday: TTF $64.75/MWh and JKM $20.74/MMBtu on Dec 25, Henry Hub $3.44/MMBtu on Dec 24.",
  "note_sources": [
   {
    "name": "Reuters, via NewsBreak — Oil steady as Iran fears ease; crude set for 40% annual gain",

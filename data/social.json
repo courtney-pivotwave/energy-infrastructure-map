@@ -3397,6 +3397,38 @@
     "LNG"
    ],
    "reply_to": null
+  },
+  {
+   "id": "2026-12-26-digest",
+   "created": "2026-12-26",
+   "type": "digest",
+   "text": "Oil held near $90.80 (Dec 24 close) as markets closed for Christmas. A 4th tanker in 24 hours, Golden Eagle, was struck off Basra Dec 24, and Houthis claimed fresh hits on Saudi's Shedgum gas plant and a Yanbu refinery tower.",
+   "url": "https://strategicenergymap.org/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "SaudiArabia",
+    "OOTT"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-26-explainer-east-west-pipeline",
+   "created": "2026-12-26",
+   "type": "explainer",
+   "text": "Saudi Arabia's East-West Pipeline moves up to 7M bpd to Red Sea port Yanbu, bypassing Hormuz. It carried 5.8M bpd as of Oct 6. Houthis claimed a fresh strike on a Yanbu refinery tower Dec 23, unconfirmed by Riyadh.",
+   "url": "https://strategicenergymap.org/facilities/east-west-pipeline/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Pipelines",
+    "RedSea"
+   ],
+   "reply_to": null
   }
  ]
 }

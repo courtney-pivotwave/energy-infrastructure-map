@@ -1,6 +1,16 @@
 {
  "entries": [
   {
+   "date": "2026-12-26",
+   "kind": "data",
+   "headline": "Oil holds near $90.80 over Christmas as Gulf tanker attacks and Houthi claims continue",
+   "changes": [
+    "Oil and gas markets were closed Dec 25 (Christmas); Brent's last settlement remains $90.80 on Dec 24, and European and Asian gas benchmarks eased further into the holiday.",
+    "A fourth tanker in 24 hours, the crude carrier Golden Eagle, was struck by a drone near Iraq's Basra port on Dec 24; no party has claimed any of the recent Basra strikes.",
+    "The Houthis claimed new strikes on Saudi Arabia's Riyadh oil refinery, a Riyadh gas plant and a Yanbu refinery tower (Dec 23), then on the Shedgum gas plant (Dec 24); Saudi forces reported intercepting drones and a missile but did not confirm damage to any site."
+   ]
+  },
+  {
    "date": "2026-12-25",
    "kind": "data",
    "headline": "Oil eases from 3-week high as Trump rules out imminent Iran strike; more tankers and LNG carriers hit",

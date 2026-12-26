@@ -1,8 +1,77 @@
 {
- "updated": "2026-12-25",
- "situation_headline": "Oil eased to $90.80 by Dec 24 from a $93.90 peak after Trump ruled out an imminent Iran strike. Gulf attacks continued: the US disabled an 8th blockade-running ship and two LNG carriers were hit near Fujairah and in the Gulf on Dec 22.",
+ "updated": "2026-12-26",
+ "situation_headline": "Oil held near $90.80 as markets closed for Christmas. A 4th tanker in 24 hours, Golden Eagle, was struck off Basra (Dec 24); Houthis claimed new strikes on Shedgum gas plant and Riyadh/Yanbu facilities (Dec 23-24), unconfirmed by Saudi Arabia.",
  "situation_summary": "US-Israeli strikes on Iran on 28 February 2026 set off a regional war. Iran closed the Strait of Hormuz, and it has not reopened to normal traffic, cutting off most Gulf oil and LNG exports; the IEA calls it the largest supply disruption in oil-market history. Retaliatory strikes damaged Gulf energy assets: Qatar lost ~17% of its LNG capacity for 3-5 years at Ras Laffan, Israel hit South Pars, and Saudi (Ras Tanura, SAMREF, Abqaiq, Jazan), Emirati (Fujairah, Shah, Habshan) and Kuwaiti (Mina al-Ahmadi) facilities were hit. An 8 April ceasefire and a 17 June US-Iran MoU briefly revived traffic and pushed oil back to pre-war levels, but the truce collapsed on 7-8 July. Since then the US has blockaded Iranian ports (from 14 July), Iran runs a permit-and-toll regime, and tanker attacks continue and have intensified since October, now concentrated on the Gulf of Oman and anchorages off the UAE (Fujairah, Khor Fakkan) rather than the strait itself. The second front is the Red Sea: the Houthis declared a ban on Saudi shipping from 20 July, struck tankers and the Jazan refinery, seized Mocha on 10 September, and in December escalated to strikes on Riyadh towers and a Saudi power station on Farasan Island. Drones from Iraq hit Abqaiq (27 July) and shut the East-West bypass pipeline (10-11 September); it restarted at reduced rates and by early December flows were back to roughly 3.5 mb/d, about half its 7 mb/d capacity. In the Black Sea, Ukrainian strikes on Russian ports and refineries (Baltic ports in March, Novorossiysk/CPC, Tuapse, Moscow) continue intermittently. Policy responses include a record 400 mb IEA stock release (US 172 mb) and the UAE's exit from OPEC (1 May). US LNG exports are at records as new trains start up, and Panama Canal and Trans Mountain flows to Asia have risen. On 10 December Israel's Knesset voted 58-50 to replace Benjamin Netanyahu with former military chief Gadi Eisenkot as prime minister; Eisenkot has said he sees no imminent need to resume strikes on Iran, a shift from Netanyahu's stance, though he has not declared a ceasefire and other fronts remain active. The same day the US House passed, 213-208, a fourth (non-binding) resolution directing the president to withdraw forces from hostilities with Iran absent congressional authorization; it needs Senate passage, which failed in November, and the White House opposes it. Both developments, combined with a forecast 2027 supply surplus, pushed Brent toward $85-86/bbl and WTI toward $77-78/bbl by 11 December, down from roughly $99-100 on 1 October (pre-crisis ~$72.5); TTF fell to around €75/MWh (pre-crisis ~€32).",
  "events": [
+  {
+   "id": "2026-12-24-golden-eagle-tanker-basra-strike",
+   "date": "2026-12-24",
+   "title": "Drone strikes tanker Golden Eagle near Iraq's Basra port, a fourth vessel hit in 24 hours",
+   "summary": "An Iraqi security source identified the oil tanker Golden Eagle, carrying a large quantity of crude, as the latest vessel struck by an unidentified drone while anchored in Iraqi territorial waters near Basra port on Dec 24, a day after the Floria and MT Wildebeest were hit nearby. No party claimed the attack; the drone's origin and the extent of any damage or casualties were not immediately known. Iraq's deputy oil minister for gas affairs warned of economic consequences without naming a culprit. It was at least the ninth reported tanker incident off Basra since Dec 15 (reported).",
+   "category": "shipping",
+   "severity": "low",
+   "coords": [29.6, 48.75],
+   "assets": ["basra-oil-terminal"],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "Kurdistan24 — Drone Attack Targets Oil Tanker in Iraqi Waters off Basra Port",
+     "url": "https://www.kurdistan24.net/en/story/962468",
+     "date": "2026-12-24"
+    },
+    {
+     "name": "Bursa Hakimiyet — Irak'ta bir petrol tankeri daha hedef alındı",
+     "url": "https://www.bursahakimiyet.com.tr/dunya/irak-ta-bir-petrol-tankeri-daha-hedef-alindi-1780781",
+     "date": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-houthi-claims-shedgum-saudi-intercepts-missile",
+   "date": "2026-12-24",
+   "title": "Houthis claim repeat strike on Shedgum gas plant; Saudi coalition intercepts missile over Eastern Province",
+   "summary": "Houthi military spokesperson Yahya Saree claimed a strike on Saudi Aramco's Shedgum gas plant in the Eastern Province on Dec 24, saying it caused large fires; the Houthis made the same claim against Shedgum on Nov 29. The Saudi-led coalition said separately that it intercepted and destroyed a ballistic missile fired toward eastern Saudi Arabia the same day, with falling shrapnel causing no injuries; neither Saudi Arabia nor Aramco confirmed damage at Shedgum (Houthi claim, unverified).",
+   "category": "military",
+   "severity": "low",
+   "coords": null,
+   "assets": [],
+   "confidence": "unverified",
+   "sources": [
+    {
+     "name": "Critical Threats Project / ISW — Iran Update, December 24, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-24-2026",
+     "date": "2026-12-24"
+    },
+    {
+     "name": "The Times of Israel — Saudi-led coalition intercepts Houthi missile as Iran-backed group claims attacks",
+     "url": "https://www.timesofisrael.com/saudi-led-coalition-intercepts-houthi-missile-as-iran-backed-group-claims-attacks/",
+     "date": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-houthi-claims-riyadh-refinery-yanbu-tower",
+   "date": "2026-12-23",
+   "title": "Houthis claim new strikes on Riyadh oil refinery, a Riyadh gas plant and a Yanbu refinery tower",
+   "summary": "Houthi spokesperson Yahya Saree claimed strikes on the Riyadh Oil Refinery, a gas-fired power plant in Riyadh, and a distillation tower at the Yanbu refinery on Dec 23, per Houthi Telegram and social-media channels cited by CTP-ISW. Saudi Arabia's Joint Forces Command separately said air defenses intercepted four drones over Riyadh and a ballistic missile over eastern Saudi Arabia that day; no independent source has confirmed damage to the refinery, power plant or Yanbu tower (Houthi claim, unverified).",
+   "category": "military",
+   "severity": "low",
+   "coords": null,
+   "assets": ["riyadh-refinery"],
+   "confidence": "unverified",
+   "sources": [
+    {
+     "name": "Critical Threats Project / ISW — Iran Update, December 23, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-23-2026",
+     "date": "2026-12-23"
+    },
+    {
+     "name": "The Times of Israel — Saudi-led coalition intercepts Houthi missile as Iran-backed group claims attacks",
+     "url": "https://www.timesofisrael.com/saudi-led-coalition-intercepts-houthi-missile-as-iran-backed-group-claims-attacks/",
+     "date": "2026-12-24"
+    }
+   ]
+  },
   {
    "id": "2026-12-23-oil-drops-trump-no-immediate-iran-strike",
    "date": "2026-12-23",

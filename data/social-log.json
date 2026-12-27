@@ -3479,6 +3479,23 @@
     "at": "2026-12-27T17:23:29.978Z",
     "media": "locator-card"
    }
+  },
+  "2026-12-27-explainer-habshan-fujairah-pipeline": {
+   "x": {
+    "id": "2137311932415983965",
+    "at": "2026-12-27T22:17:28.891Z",
+    "media": "asset-card"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5onq6r7uc24",
+    "cid": "bafyreifdm4is6vmb32pbrkqww53jco2nq5wvk56lx4llxv6bclfgjazn2q",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5onq6r7uc24",
+     "cid": "bafyreifdm4is6vmb32pbrkqww53jco2nq5wvk56lx4llxv6bclfgjazn2q"
+    },
+    "at": "2026-12-27T22:17:30.984Z",
+    "media": "asset-card"
+   }
   }
  }
 }

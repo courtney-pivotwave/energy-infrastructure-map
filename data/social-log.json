@@ -3462,6 +3462,23 @@
     "at": "2026-12-27T10:42:40.735Z",
     "media": "daily-board"
    }
+  },
+  "2026-12-27-event-al-tarf-tanker-oman": {
+   "x": {
+    "id": "2137237942309429729",
+    "at": "2026-12-27T17:23:28.342Z",
+    "media": "locator-card"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5o5cgwyyd24",
+    "cid": "bafyreicioon3jot62dnv76mexlqhealzgda3zt53f7yrdsqtjidtup3wxa",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5o5cgwyyd24",
+     "cid": "bafyreicioon3jot62dnv76mexlqhealzgda3zt53f7yrdsqtjidtup3wxa"
+    },
+    "at": "2026-12-27T17:23:29.978Z",
+    "media": "locator-card"
+   }
   }
  }
 }

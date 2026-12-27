@@ -3431,8 +3431,56 @@
    "reply_to": null
   },
   {
-   "id": "2026-12-26-explainer-rumaila-oil",
-   "created": "2026-12-26",
+   "id": "2026-12-27-digest",
+   "created": "2026-12-27",
+   "type": "digest",
+   "text": "Oil markets shut Dec 25-26; Brent last settled $90.80 on Dec 24, back Dec 28. Hormuz traffic averaged 11.9M b/d, about 70% of prewar, in the week to Dec 22 (Kpler); 2 Indian crew remain missing after a Dec 24 strike on tanker Al Tarf off Oman.",
+   "url": "https://strategicenergymap.org/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Oman",
+    "OOTT"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-27-event-al-tarf-tanker-oman",
+   "created": "2026-12-27",
+   "type": "event",
+   "text": "A Dec 24 strike on tanker MT Al Tarf off Oman left 2 of 13 Indian crew missing, 3 injured, India said. Iran's navy claimed tankers nearby hit mines; AFP says experts blame drones and missiles instead.",
+   "url": "https://strategicenergymap.org/chokepoints/strait-of-hormuz/",
+   "event_id": "2026-12-24-al-tarf-tanker-oman-crew-missing",
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Tankers",
+    "MaritimeSecurity"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-27-explainer-habshan-fujairah-pipeline",
+   "created": "2026-12-27",
+   "type": "explainer",
+   "text": "The UAE's Habshan-Fujairah pipeline moves crude 370 km from Abu Dhabi to Fujairah, skipping the Strait of Hormuz entirely. Nameplate capacity is 1.5M bpd; it has run at 1.7-1.8M bpd since the blockade began.",
+   "url": "https://strategicenergymap.org/facilities/habshan-fujairah-pipeline/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "UAE",
+    "Pipelines"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-27-explainer-rumaila-oil",
+   "created": "2026-12-27",
    "type": "explainer",
    "text": "Iraq's Rumaila field, run by a BP/PetroChina JV, is Iraq's largest producer at ~1.4M b/d, below its 1.7M b/d plateau target. Hormuz disruptions cut wider Basra Oil Co. output to ~900,000 b/d in March, from ~3.3 million.",
    "url": "https://strategicenergymap.org/facilities/rumaila-oil/",

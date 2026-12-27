@@ -1,8 +1,36 @@
 {
- "updated": "2026-12-26",
- "situation_headline": "Oil held near $90.80 as markets closed for Christmas. A 4th tanker in 24 hours, Golden Eagle, was struck off Basra (Dec 24); Houthis claimed new strikes on Shedgum gas plant and Riyadh/Yanbu facilities (Dec 23-24), unconfirmed by Saudi Arabia.",
+ "updated": "2026-12-27",
+ "situation_headline": "Oil markets stayed shut Dec 25-26 for Christmas and the weekend, last settling at $90.80 (Dec 24). Two of 13 Indian crew remain missing after a Dec 24 strike on the tanker MT Al Tarf off Oman's Shinas; Iran's navy claimed separately that three tankers hit mines nearby.",
  "situation_summary": "US-Israeli strikes on Iran on 28 February 2026 set off a regional war. Iran closed the Strait of Hormuz, and it has not reopened to normal traffic, cutting off most Gulf oil and LNG exports; the IEA calls it the largest supply disruption in oil-market history. Retaliatory strikes damaged Gulf energy assets: Qatar lost ~17% of its LNG capacity for 3-5 years at Ras Laffan, Israel hit South Pars, and Saudi (Ras Tanura, SAMREF, Abqaiq, Jazan), Emirati (Fujairah, Shah, Habshan) and Kuwaiti (Mina al-Ahmadi) facilities were hit. An 8 April ceasefire and a 17 June US-Iran MoU briefly revived traffic and pushed oil back to pre-war levels, but the truce collapsed on 7-8 July. Since then the US has blockaded Iranian ports (from 14 July), Iran runs a permit-and-toll regime, and tanker attacks continue and have intensified since October, now concentrated on the Gulf of Oman and anchorages off the UAE (Fujairah, Khor Fakkan) rather than the strait itself. The second front is the Red Sea: the Houthis declared a ban on Saudi shipping from 20 July, struck tankers and the Jazan refinery, seized Mocha on 10 September, and in December escalated to strikes on Riyadh towers and a Saudi power station on Farasan Island. Drones from Iraq hit Abqaiq (27 July) and shut the East-West bypass pipeline (10-11 September); it restarted at reduced rates and by early December flows were back to roughly 3.5 mb/d, about half its 7 mb/d capacity. In the Black Sea, Ukrainian strikes on Russian ports and refineries (Baltic ports in March, Novorossiysk/CPC, Tuapse, Moscow) continue intermittently. Policy responses include a record 400 mb IEA stock release (US 172 mb) and the UAE's exit from OPEC (1 May). US LNG exports are at records as new trains start up, and Panama Canal and Trans Mountain flows to Asia have risen. On 10 December Israel's Knesset voted 58-50 to replace Benjamin Netanyahu with former military chief Gadi Eisenkot as prime minister; Eisenkot has said he sees no imminent need to resume strikes on Iran, a shift from Netanyahu's stance, though he has not declared a ceasefire and other fronts remain active. The same day the US House passed, 213-208, a fourth (non-binding) resolution directing the president to withdraw forces from hostilities with Iran absent congressional authorization; it needs Senate passage, which failed in November, and the White House opposes it. Both developments, combined with a forecast 2027 supply surplus, pushed Brent toward $85-86/bbl and WTI toward $77-78/bbl by 11 December, down from roughly $99-100 on 1 October (pre-crisis ~$72.5); TTF fell to around €75/MWh (pre-crisis ~€32).",
  "events": [
+  {
+   "id": "2026-12-24-al-tarf-tanker-oman-crew-missing",
+   "date": "2026-12-24",
+   "title": "Tanker MT Al Tarf struck off Oman's Shinas; 2 of 13 Indian crew missing",
+   "summary": "A projectile of unknown origin struck the Nicaragua-flagged tanker MT Al Tarf (UKMTO later said the impact was sustained by a tug alongside it) at anchor off Shinas, Oman, on Dec 24. India's shipping ministry and its embassy in Muscat said 8 of the vessel's 13 Indian crew were evacuated ashore, 3 were injured and hospitalized in Sohar and Shinas, and 2 remain missing, with Oman's Coast Guard searching for them (confirmed: Indian government statements via AFP, Al Jazeera, Times of Oman). Iran's IRGC navy separately claimed three tankers hit naval mines on unauthorized Hormuz routes the same day; AFP said industry sources and experts instead attribute the wave of strikes to drones and missiles (unverified).",
+   "category": "shipping",
+   "severity": "medium",
+   "coords": [24.73, 56.47],
+   "assets": ["strait-of-hormuz"],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "Arab News (AFP) — 2 Indian sailors missing after tanker struck off Oman: minister",
+     "url": "https://www.arabnews.com/middle-east/2-indian-sailors-missing-after-tanker-struck-off-oman-minister-3017709",
+     "date": "2026-12-24"
+    },
+    {
+     "name": "Al Jazeera — Two Indian crew missing after tankers struck off Oman coast",
+     "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast",
+     "date": "2026-12-24"
+    },
+    {
+     "name": "Times of Oman — Two Indian crew members missing after vessel incident near Shinas",
+     "url": "https://timesofoman.com/article/180790-two-indian-crew-members-missing-after-vessel-incident-near-shinas",
+     "date": "2026-12-24"
+    }
+   ]
+  },
   {
    "id": "2026-12-24-golden-eagle-tanker-basra-strike",
    "date": "2026-12-24",

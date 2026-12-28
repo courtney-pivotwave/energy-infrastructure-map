@@ -1,8 +1,44 @@
 {
- "updated": "2026-12-27",
- "situation_headline": "Oil markets stayed shut Dec 25-26 for Christmas and the weekend, last settling at $90.80 (Dec 24). Two of 13 Indian crew remain missing after a Dec 24 strike on the tanker MT Al Tarf off Oman's Shinas; Iran's navy claimed separately that three tankers hit mines nearby.",
+ "updated": "2026-12-28",
+ "situation_headline": "Two tankers were struck off Saudi Arabia's Jubail coast this weekend (Dec 25, Dec 26); UKMTO says both fires were put out and crews stayed safe. Markets reopen today after the Dec 25–26 close; Brent's last settlement remains $90.80 (Dec 24).",
  "situation_summary": "US-Israeli strikes on Iran on 28 February 2026 set off a regional war. Iran closed the Strait of Hormuz, and it has not reopened to normal traffic, cutting off most Gulf oil and LNG exports; the IEA calls it the largest supply disruption in oil-market history. Retaliatory strikes damaged Gulf energy assets: Qatar lost ~17% of its LNG capacity for 3-5 years at Ras Laffan, Israel hit South Pars, and Saudi (Ras Tanura, SAMREF, Abqaiq, Jazan), Emirati (Fujairah, Shah, Habshan) and Kuwaiti (Mina al-Ahmadi) facilities were hit. An 8 April ceasefire and a 17 June US-Iran MoU briefly revived traffic and pushed oil back to pre-war levels, but the truce collapsed on 7-8 July. Since then the US has blockaded Iranian ports (from 14 July), Iran runs a permit-and-toll regime, and tanker attacks continue and have intensified since October, now concentrated on the Gulf of Oman and anchorages off the UAE (Fujairah, Khor Fakkan) rather than the strait itself. The second front is the Red Sea: the Houthis declared a ban on Saudi shipping from 20 July, struck tankers and the Jazan refinery, seized Mocha on 10 September, and in December escalated to strikes on Riyadh towers and a Saudi power station on Farasan Island. Drones from Iraq hit Abqaiq (27 July) and shut the East-West bypass pipeline (10-11 September); it restarted at reduced rates and by early December flows were back to roughly 3.5 mb/d, about half its 7 mb/d capacity. In the Black Sea, Ukrainian strikes on Russian ports and refineries (Baltic ports in March, Novorossiysk/CPC, Tuapse, Moscow) continue intermittently. Policy responses include a record 400 mb IEA stock release (US 172 mb) and the UAE's exit from OPEC (1 May). US LNG exports are at records as new trains start up, and Panama Canal and Trans Mountain flows to Asia have risen. On 10 December Israel's Knesset voted 58-50 to replace Benjamin Netanyahu with former military chief Gadi Eisenkot as prime minister; Eisenkot has said he sees no imminent need to resume strikes on Iran, a shift from Netanyahu's stance, though he has not declared a ceasefire and other fronts remain active. The same day the US House passed, 213-208, a fourth (non-binding) resolution directing the president to withdraw forces from hostilities with Iran absent congressional authorization; it needs Senate passage, which failed in November, and the White House opposes it. Both developments, combined with a forecast 2027 supply surplus, pushed Brent toward $85-86/bbl and WTI toward $77-78/bbl by 11 December, down from roughly $99-100 on 1 October (pre-crisis ~$72.5); TTF fell to around €75/MWh (pre-crisis ~€32).",
  "events": [
+  {
+   "id": "2026-12-26-jubail-tanker-engine-room-fire",
+   "date": "2026-12-26",
+   "title": "Second tanker hit off Saudi Arabia's Jubail in two days; projectile strikes engine room",
+   "summary": "UKMTO said an unidentified projectile struck a tanker's engine room about 69 nautical miles northeast of Jubail, Saudi Arabia late on Dec 26 (22:45 GMT), sparking a fire on the upper deck; the crew was unharmed and no environmental impact was reported. It was the second tanker struck off Jubail in as many days; UKMTO did not identify either vessel or say who was responsible (reported).",
+   "category": "shipping",
+   "severity": "medium",
+   "coords": [27.82, 50.58],
+   "assets": [],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "Anadolu Agency, via UA.news — Tanker catches fire near Jubail after projectile strike",
+     "url": "https://ua.news/en/dovkolo-svitu/bilia-dzhubailia-tanker-zagorivsia-pislia-vluchannia-snariada-anadolu-agency",
+     "date": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-jubail-tanker-projectile-strike",
+   "date": "2026-12-25",
+   "title": "Tanker struck by projectile off Saudi Arabia's Jubail; fire extinguished, crew safe",
+   "summary": "UKMTO said an unidentified projectile struck a tanker about 66 nautical miles northeast of Jubail, Saudi Arabia on Dec 25, starting a fire that was extinguished with no injuries. The agency did not identify the vessel, its cargo, or who fired the projectile (reported).",
+   "category": "shipping",
+   "severity": "medium",
+   "coords": [27.78, 50.54],
+   "assets": [],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "Reuters, via Devdiscourse — Projectile hits tanker off Al Jubail, Saudi Arabia, UKMTO says",
+     "url": "https://www.devdiscourse.com/article/international/4025904-projectile-hits-tanker-off-al-jubail-saudi-arabia-ukmto-says",
+     "date": "2026-12-25"
+    }
+   ]
+  },
   {
    "id": "2026-12-24-al-tarf-tanker-oman-crew-missing",
    "date": "2026-12-24",

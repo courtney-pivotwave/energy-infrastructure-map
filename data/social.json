@@ -3479,8 +3479,40 @@
    "reply_to": null
   },
   {
-   "id": "2026-12-27-explainer-rumaila-oil",
-   "created": "2026-12-27",
+   "id": "2026-12-28-digest",
+   "created": "2026-12-28",
+   "type": "digest",
+   "text": "Two tankers were struck off Saudi Arabia's Jubail coast this weekend (Dec 25, Dec 26); UKMTO says both fires were put out and crews stayed safe. Markets reopen today after the holiday close; Brent's last settlement remains $90.80 (Dec 24).",
+   "url": "https://strategicenergymap.org/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Tankers",
+    "SaudiArabia"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-28-chart-fuel-weekly",
+   "created": "2026-12-28",
+   "type": "chart",
+   "text": "Diesel prices since the Strait of Hormuz closed: US +32%, EU average +18%, UK +28% (week of Dec 21 vs week of Feb 23).",
+   "url": "https://strategicenergymap.org/fuel-prices/",
+   "event_id": null,
+   "image": "fuel-weekly",
+   "alt": "Bar chart of the change in diesel prices since the week of Feb 23, 2026 for the US, UK, EU average, Germany, France, Italy, Spain, the Netherlands and Poland.",
+   "video": null,
+   "tags": [
+    "Diesel",
+    "DataViz"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-28-explainer-rumaila-oil",
+   "created": "2026-12-28",
    "type": "explainer",
    "text": "Iraq's Rumaila field, run by a BP/PetroChina JV, is Iraq's largest producer at ~1.4M b/d, below its 1.7M b/d plateau target. Hormuz disruptions cut wider Basra Oil Co. output to ~900,000 b/d in March, from ~3.3 million.",
    "url": "https://strategicenergymap.org/facilities/rumaila-oil/",

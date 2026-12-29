@@ -1,6 +1,18 @@
 {
  "entries": [
   {
+   "date": "2026-12-29",
+   "kind": "data",
+   "headline": "Gulf tanker-attack tally passes 250 as new strikes hit Hormuz, a Yemen fuel terminal and a Saudi power substation",
+   "changes": [
+    "New tanker strikes near the Strait of Hormuz on Dec 25, 27 and 28 pushed JMIC's confirmed count of Gulf maritime incidents since March past 250, with the threat level held at 'severe'.",
+    "Saudi-led airstrikes damaged four fuel tankers at Yemen's Ras Isa terminal, a key entry point for fuel into Houthi-controlled territory.",
+    "A Houthi drone strike hit a power-transmission transformer in Jeddah; Saudi Arabia's coalition confirmed the attack.",
+    "Iran reiterated its seven preconditions for resuming talks with the US, including ending the naval blockade of its ports.",
+    "The US Strategic Petroleum Reserve fell to 255.7 million barrels, its lowest level in records dating to 1982."
+   ]
+  },
+  {
    "date": "2026-12-28",
    "kind": "data",
    "headline": "Two more tankers struck off Saudi Arabia's Jubail coast over the holiday weekend",

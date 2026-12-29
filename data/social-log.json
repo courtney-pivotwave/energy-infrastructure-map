@@ -3547,6 +3547,23 @@
     "at": "2026-12-29T10:49:51.080Z",
     "media": "daily-board"
    }
+  },
+  "2026-12-29-event-ras-isa-tankers": {
+   "x": {
+    "id": "2137984665403170857",
+    "at": "2026-12-29T18:50:40.943Z",
+    "media": "locator-card"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5td4aaj4r2k",
+    "cid": "bafyreifpy4wocalzhokklytcbxpgztyzbwxbcjqwnr47ckrbabsshpfuse",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5td4aaj4r2k",
+     "cid": "bafyreifpy4wocalzhokklytcbxpgztyzbwxbcjqwnr47ckrbabsshpfuse"
+    },
+    "at": "2026-12-29T18:50:42.764Z",
+    "media": "locator-card"
+   }
   }
  }
 }

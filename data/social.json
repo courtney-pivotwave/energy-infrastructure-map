@@ -3511,8 +3511,72 @@
    "reply_to": null
   },
   {
-   "id": "2026-12-28-explainer-rumaila-oil",
-   "created": "2026-12-28",
+   "id": "2026-12-29-digest",
+   "created": "2026-12-29",
+   "type": "digest",
+   "text": "JMIC's confirmed Gulf tanker-attack count passed 250 after new Hormuz-area strikes on Dec 25, 27 and 28; threat level stays 'severe'. Brent near $91/bbl Tuesday; US Strategic Petroleum Reserve fell to 255.7M barrels, lowest on record.",
+   "url": "https://strategicenergymap.org/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "MaritimeSecurity",
+    "SPR"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-29-event-ras-isa-tankers",
+   "created": "2026-12-29",
+   "type": "event",
+   "text": "Saudi-led airstrikes damaged four fuel tankers at Yemen's Ras Isa terminal on Dec 25-26; Houthi media say 2 crew died. The coalition said it targeted vessels smuggling fuel into Houthi territory (reported).",
+   "url": "https://strategicenergymap.org/chokepoints/bab-el-mandeb/",
+   "event_id": "2026-12-26-ras-isa-tanker-strikes",
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Yemen",
+    "RedSea"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-29-event-jeddah-power-substation",
+   "created": "2026-12-29",
+   "type": "event",
+   "text": "A Houthi drone hit a power-transmission transformer in Jeddah on Dec 27; the Saudi-led coalition confirmed the attack, with no word yet on damage or power-supply impact (confirmed).",
+   "url": "https://strategicenergymap.org/events/#2026-12-27-jeddah-power-substation-strike",
+   "event_id": "2026-12-27-jeddah-power-substation-strike",
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "SaudiArabia",
+    "Geopolitics"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-29-explainer-jazan-refinery",
+   "created": "2026-12-29",
+   "type": "explainer",
+   "text": "Aramco's Jazan refinery on Saudi Arabia's Red Sea coast near Yemen runs at a nameplate 400,000 bpd. A repeated Houthi target since July, it remains damaged after a Dec 20 strike on an adjoining port berth.",
+   "url": "https://strategicenergymap.org/facilities/jazan-refinery/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Refining",
+    "MiddleEast"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-29-explainer-rumaila-oil",
+   "created": "2026-12-29",
    "type": "explainer",
    "text": "Iraq's Rumaila field, run by a BP/PetroChina JV, is Iraq's largest producer at ~1.4M b/d, below its 1.7M b/d plateau target. Hormuz disruptions cut wider Basra Oil Co. output to ~900,000 b/d in March, from ~3.3 million.",
    "url": "https://strategicenergymap.org/facilities/rumaila-oil/",

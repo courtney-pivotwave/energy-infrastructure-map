@@ -3513,6 +3513,40 @@
     "at": "2026-12-28T10:44:52.964Z",
     "media": "daily-board"
    }
+  },
+  "2026-12-28-chart-fuel-weekly": {
+   "x": {
+    "id": "2137662587617845551",
+    "at": "2026-12-28T21:30:51.588Z",
+    "media": "chart"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5r3lq6zbp2m",
+    "cid": "bafyreibfrzxa2ubhzgmrjdu5zlhhdm3riu7f274bulnb4zwethvo66pcrq",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5r3lq6zbp2m",
+     "cid": "bafyreibfrzxa2ubhzgmrjdu5zlhhdm3riu7f274bulnb4zwethvo66pcrq"
+    },
+    "at": "2026-12-28T21:30:53.448Z",
+    "media": "chart"
+   }
+  },
+  "2026-12-29-digest": {
+   "x": {
+    "id": "2137863653130965324",
+    "at": "2026-12-29T10:49:49.403Z",
+    "media": "daily-board"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5siaf7dia2p",
+    "cid": "bafyreic54vfsfz2nckdnvnt6zm3tggausw3unksfs6r3erftv5y3fgsqme",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5siaf7dia2p",
+     "cid": "bafyreic54vfsfz2nckdnvnt6zm3tggausw3unksfs6r3erftv5y3fgsqme"
+    },
+    "at": "2026-12-29T10:49:51.080Z",
+    "media": "daily-board"
+   }
   }
  }
 }

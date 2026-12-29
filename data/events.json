@@ -1,8 +1,100 @@
 {
- "updated": "2026-12-28",
- "situation_headline": "Two tankers were struck off Saudi Arabia's Jubail coast this weekend (Dec 25, Dec 26); UKMTO says both fires were put out and crews stayed safe. Markets reopen today after the Dec 25–26 close; Brent's last settlement remains $90.80 (Dec 24).",
+ "updated": "2026-12-29",
+ "situation_headline": "UKMTO and JMIC logged new tanker strikes near Hormuz and off Oman on Dec 25, 27 and 28, pushing confirmed Gulf maritime incidents since March past 250. Saudi strikes damaged four fuel tankers at Yemen's Ras Isa terminal, and a Houthi drone hit a Jeddah power transformer; Brent held near $90-91/bbl.",
  "situation_summary": "US-Israeli strikes on Iran on 28 February 2026 set off a regional war. Iran closed the Strait of Hormuz, and it has not reopened to normal traffic, cutting off most Gulf oil and LNG exports; the IEA calls it the largest supply disruption in oil-market history. Retaliatory strikes damaged Gulf energy assets: Qatar lost ~17% of its LNG capacity for 3-5 years at Ras Laffan, Israel hit South Pars, and Saudi (Ras Tanura, SAMREF, Abqaiq, Jazan), Emirati (Fujairah, Shah, Habshan) and Kuwaiti (Mina al-Ahmadi) facilities were hit. An 8 April ceasefire and a 17 June US-Iran MoU briefly revived traffic and pushed oil back to pre-war levels, but the truce collapsed on 7-8 July. Since then the US has blockaded Iranian ports (from 14 July), Iran runs a permit-and-toll regime, and tanker attacks continue and have intensified since October, now concentrated on the Gulf of Oman and anchorages off the UAE (Fujairah, Khor Fakkan) rather than the strait itself. The second front is the Red Sea: the Houthis declared a ban on Saudi shipping from 20 July, struck tankers and the Jazan refinery, seized Mocha on 10 September, and in December escalated to strikes on Riyadh towers and a Saudi power station on Farasan Island. Drones from Iraq hit Abqaiq (27 July) and shut the East-West bypass pipeline (10-11 September); it restarted at reduced rates and by early December flows were back to roughly 3.5 mb/d, about half its 7 mb/d capacity. In the Black Sea, Ukrainian strikes on Russian ports and refineries (Baltic ports in March, Novorossiysk/CPC, Tuapse, Moscow) continue intermittently. Policy responses include a record 400 mb IEA stock release (US 172 mb) and the UAE's exit from OPEC (1 May). US LNG exports are at records as new trains start up, and Panama Canal and Trans Mountain flows to Asia have risen. On 10 December Israel's Knesset voted 58-50 to replace Benjamin Netanyahu with former military chief Gadi Eisenkot as prime minister; Eisenkot has said he sees no imminent need to resume strikes on Iran, a shift from Netanyahu's stance, though he has not declared a ceasefire and other fronts remain active. The same day the US House passed, 213-208, a fourth (non-binding) resolution directing the president to withdraw forces from hostilities with Iran absent congressional authorization; it needs Senate passage, which failed in November, and the White House opposes it. Both developments, combined with a forecast 2027 supply surplus, pushed Brent toward $85-86/bbl and WTI toward $77-78/bbl by 11 December, down from roughly $99-100 on 1 October (pre-crisis ~$72.5); TTF fell to around €75/MWh (pre-crisis ~€32).",
  "events": [
+  {
+   "id": "2026-12-28-hormuz-tanker-strikes-251-incidents",
+   "date": "2026-12-28",
+   "title": "New tanker strikes near Hormuz push confirmed Gulf incidents past 250",
+   "summary": "UKMTO recorded a projectile strike on an inbound tanker in the Strait of Hormuz on Dec 25 (crew safe, voyage continued) and a strike on a tanker about 18 nautical miles northeast of Khasab, Oman on Dec 27; Reuters reported two more tankers were struck near Oman on Dec 28 while transiting the strait. JMIC's Dec 27 advisory put confirmed Gulf maritime incidents since March 1 at 251 after six attacks in 79 hours, keeping its Strait of Hormuz threat assessment at 'severe' (reported). The US military separately said it destroyed an Iranian sea drone attempting to lay mines in the strait on Dec 28, a claim with no independent confirmation (US military statement, unverified).",
+   "category": "shipping",
+   "severity": "medium",
+   "coords": null,
+   "assets": ["strait-of-hormuz"],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "UKMTO Warning 272-26, via DEFCON Level — Tanker Reports Projectile Strike in Strait of Hormuz",
+     "url": "https://www.defconlevel.com/alert/2026-12-27-united-kingdom-maritime-trade-operations-tanker-reports-projectile-strike-in-strait-of-hormuz",
+     "date": "2026-12-27"
+    },
+    {
+     "name": "Gulf News — 251 maritime incidents: JMIC warns of more attacks on tankers in Strait of Hormuz",
+     "url": "https://gulfnews.com/world/mena/251-maritime-incidents-jmic-warns-of-more-attacks-on-tankers-in-strait-of-hormuz-1.500797724",
+     "date": "2026-12-27"
+    },
+    {
+     "name": "Reuters, via Yahoo Finance — Oil edges up as Hormuz attacks stoke supply concern",
+     "url": "https://finance.yahoo.com/energy/articles/oil-edges-hormuz-attacks-stoke-014404443.html",
+     "date": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-iran-reiterates-preconditions",
+   "date": "2026-12-28",
+   "title": "Iran repeats seven preconditions for US talks, including ending Hormuz blockade",
+   "summary": "Iran responded to a Dec 5 letter from US Vice President JD Vance and Treasury Secretary Scott Bessent proposing direct talks by reiterating seven preconditions for negotiations, including an end to the US naval blockade of Iranian ports and the release of frozen Iranian assets, Iranian state TV and Axios reported. The US letter had ruled out immediate sanctions relief or an end to the blockade, leaving the preconditions unmet (reported).",
+   "category": "diplomatic",
+   "severity": "medium",
+   "coords": null,
+   "assets": ["strait-of-hormuz"],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "Critical Threats Project / ISW — Iran Update, December 28, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-28-2026",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-jeddah-power-substation-strike",
+   "date": "2026-12-27",
+   "title": "Houthi drone strike damages power-transmission transformer in Jeddah",
+   "summary": "Yemen's Houthis claimed a drone attack on an electricity transmission station in Jeddah on Dec 27; Saudi-led coalition spokesperson Maj. Gen. Turki al-Malki confirmed a transformer was hit, with no report yet on the extent of damage or any power-supply impact. The Houthis separately claimed strikes on power plants and oil facilities in Riyadh and Jeddah the same weekend; Saudi authorities did not confirm those additional claims (Houthi claim, unverified).",
+   "category": "infrastructure",
+   "severity": "medium",
+   "coords": [21.49, 39.19],
+   "assets": [],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "Voice of Emirates — Saudi Arabia announces that the Houthis targeted an electrical transformer at a power transmission station in Jeddah",
+     "url": "https://www.voiceofemirates.com/en/news/2026/12/27/saudi-arabia-announces-that-the-houthis-targeted-an-electrical-transformer-at-a-power-transmission-station-in-jeddah/",
+     "date": "2026-12-27"
+    },
+    {
+     "name": "Gulf News — Saudi Arabia vows firm response after Houthi attack on Jeddah power station",
+     "url": "https://gulfnews.com/world/gulf/saudi/saudi-arabia-vows-firm-response-after-houthi-attack-on-jeddah-power-station-1.500797487",
+     "date": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-ras-isa-tanker-strikes",
+   "date": "2026-12-26",
+   "title": "Saudi airstrikes damage four fuel tankers at Yemen's Ras Isa terminal",
+   "summary": "Satellite imagery reviewed by Windward showed damage to three tankers at Yemen's Ras Isa fuel terminal after Saudi-led coalition airstrikes on Dec 25-26; Houthi-affiliated media said two crew were killed. The coalition said it had acted against vessels it accused of smuggling fuel supplies into Houthi-controlled territory (reported). Ras Isa, on the Red Sea coast near Salif, is a main entry point for fuel imports into Houthi-held Yemen.",
+   "category": "shipping",
+   "severity": "medium",
+   "coords": [15.15, 42.64],
+   "assets": ["bab-el-mandeb"],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "Al Jazeera — Air attack kills two at Yemen fuel port",
+     "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port",
+     "date": "2026-12-25"
+    },
+    {
+     "name": "Maritime Executive — Saudi Forces Hit Four More Tankers at Ras Isa",
+     "url": "https://maritime-executive.com/article/saudi-forces-hit-four-more-tankers-at-ras-isa",
+     "date": "2026-12-26"
+    }
+   ]
+  },
   {
    "id": "2026-12-26-jubail-tanker-engine-room-fire",
    "date": "2026-12-26",

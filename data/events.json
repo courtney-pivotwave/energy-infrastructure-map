@@ -134,10 +134,10 @@
   {
    "id": "2026-12-24-al-tarf-tanker-oman-crew-missing",
    "date": "2026-12-24",
-   "title": "Tanker MT Al Tarf struck off Oman's Shinas; 2 of 13 Indian crew missing",
-   "summary": "A projectile of unknown origin struck the Nicaragua-flagged tanker MT Al Tarf (UKMTO later said the impact was sustained by a tug alongside it) at anchor off Shinas, Oman, on Dec 24. India's shipping ministry and its embassy in Muscat said 8 of the vessel's 13 Indian crew were evacuated ashore, 3 were injured and hospitalized in Sohar and Shinas, and 2 remain missing, with Oman's Coast Guard searching for them (confirmed: Indian government statements via AFP, Al Jazeera, Times of Oman). Iran's IRGC navy separately claimed three tankers hit naval mines on unauthorized Hormuz routes the same day; AFP said industry sources and experts instead attribute the wave of strikes to drones and missiles (unverified).",
+   "title": "Tanker MT Al Tarf struck off Oman's Shinas; IMO confirms 2 Indian crew killed, 3 injured",
+   "summary": "A projectile of unknown origin struck the Nicaragua-flagged tanker MT Al Tarf (UKMTO later said the impact was sustained by a tug alongside it) at anchor off Shinas, Oman, on Dec 24. India's shipping ministry initially said 8 of the vessel's 13 Indian crew were evacuated ashore, 3 were injured, and 2 were missing, with Oman's Coast Guard searching for them (confirmed: Indian government statements via AFP, Al Jazeera, Times of Oman). The International Maritime Organization subsequently confirmed the 2 missing crew were killed, with 3 others injured, revising the earlier missing-persons report (confirmed: IMO, via gCaptain and UKMTO's Dec 27 advisory). Iran's IRGC navy separately claimed three tankers hit naval mines on unauthorized Hormuz routes the same day; AFP said industry sources and experts instead attribute the wave of strikes to drones and missiles (unverified).",
    "category": "shipping",
-   "severity": "medium",
+   "severity": "high",
    "coords": [24.73, 56.47],
    "assets": ["strait-of-hormuz"],
    "confidence": "confirmed",
@@ -156,6 +156,16 @@
      "name": "Times of Oman — Two Indian crew members missing after vessel incident near Shinas",
      "url": "https://timesofoman.com/article/180790-two-indian-crew-members-missing-after-vessel-incident-near-shinas",
      "date": "2026-12-24"
+    },
+    {
+     "name": "gCaptain — Deadly Christmas Attacks on Shipping Push Gulf Maritime Crisis Past 250 Incidents",
+     "url": "https://gcaptain.com/deadly-christmas-attacks-on-shipping-push-gulf-maritime-crisis-past-250-incidents/",
+     "date": "2026-12-26"
+    },
+    {
+     "name": "Gulf News — 251 maritime incidents: JMIC warns of more attacks on tankers in Strait of Hormuz",
+     "url": "https://gulfnews.com/world/mena/251-maritime-incidents-jmic-warns-of-more-attacks-on-tankers-in-strait-of-hormuz-1.500797724",
+     "date": "2026-12-27"
     }
    ]
   },

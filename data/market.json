@@ -1,29 +1,29 @@
 {
- "as_of": "2026-12-21",
+ "as_of": "2026-12-29",
  "benchmarks": [
   {
    "id": "brent",
    "label": "Brent",
    "unit": "$/bbl",
-   "value": 86.18,
-   "week_ago": 90.10,
+   "value": 90.95,
+   "week_ago": 90.8,
    "pre_crisis": 72.48,
    "peak": {
     "value": 126,
     "date": "2026-04-30",
     "note": "Futures intraday wartime high (Wikipedia chronology). Physical Dated Brent (EIA spot via FRED) peaked at $138.21 on 2026-04-07 and was $114.89 on 2026-09-22."
    },
-   "note": "Brent settled at $86.18/bbl on 16 Dec, up $3.01 (3.6%) — its biggest one-day gain since Nov 5 — after the EIA reported a surprise 2.1 million-barrel draw in US crude stocks and after fresh Gulf tanker attacks (a Dec 15 drone strike near Basra, an unverified IRGC claim of tankers on fire in Hormuz). A forecast 2027 supply surplus capped the gain. week_ago is the 9 Dec settle, $90.10. Brent extended the gain into 17 Dec trading, topping $87/bbl intraday, after a Saudi-linked tanker sank off Djibouti and two more tankers were hit by drones near Basra (intraday, not a settlement; Reuters via CNBC and Euronews, 17 Dec).",
+   "note": "Brent traded at $90.95/bbl (+0.9%) at 0901 GMT on 29 Dec, per Reuters — an intraday level, not a settlement; no precise Brent settlement for 28 Dec could be sourced this run, though WTI settled just below $80 that day per the same Reuters coverage. week_ago is the 24 Dec settle, $90.80 (not a full 7 days; no clean ~22 Dec settlement figure could be sourced this run, given the Dec 22 spike and holiday-shortened trading week).",
    "source": {
-    "name": "Reuters via Yahoo Finance — Oil prices edge higher after US crude stock draw, Gulf tanker attacks",
-    "url": "https://finance.yahoo.com/energy/articles/oil-prices-edge-higher-us-020410136.html",
-    "date": "2026-12-16"
+    "name": "Reuters, via Yahoo Finance — Oil edges up as Hormuz attacks stoke supply concern",
+    "url": "https://finance.yahoo.com/energy/articles/oil-edges-hormuz-attacks-stoke-014404443.html",
+    "date": "2026-12-29"
    },
    "extra_sources": [
     {
-     "name": "The Nation (Thailand), via Reuters calculations — Brent and US crude fall 1.9% to four-month lows",
-     "url": "https://www.nationthailand.com/news/world/40074689",
-     "date": "2026-12-15"
+     "name": "Reuters, via InvestingLive — Oil edges up on Hormuz attacks as US emergency crude falls to lowest on record",
+     "url": "https://investinglive.com/commodities/oil-edges-up-on-hormuz-attacks-as-us-emergency-crude-falls-to-lowest-on-record/",
+     "date": "2026-12-29"
     }
    ]
   },
@@ -31,25 +31,25 @@
    "id": "wti",
    "label": "WTI",
    "unit": "$/bbl",
-   "value": 78.34,
-   "week_ago": 82.35,
+   "value": 81.07,
+   "week_ago": 80.93,
    "pre_crisis": 67.02,
    "peak": {
     "value": 114.58,
     "date": "2026-04-07",
     "note": "EIA Cushing spot high via FRED."
    },
-   "note": "WTI settled at $78.34/bbl on 16 Dec, up $2.26 (3.0%), on the same surprise crude-draw and Gulf-attack drivers as Brent. week_ago is the 9 Dec settle, $82.35. WTI extended the gain into 17 Dec trading, topping $79.80/bbl intraday, on the same renewed Gulf tanker attacks (intraday, not a settlement; Reuters via CNBC and Euronews, 17 Dec).",
+   "note": "WTI traded at $81.07/bbl (+1.5%) at 0901 GMT on 29 Dec, per Reuters — an intraday level, not a settlement; WTI had settled just below $80/bbl on 28 Dec per the same Reuters coverage, though no exact figure was given. week_ago is the 24 Dec settle, $80.93 (not a full 7 days; no clean ~22 Dec settlement figure could be sourced this run).",
    "source": {
-    "name": "Reuters via Yahoo Finance — Oil prices edge higher after US crude stock draw, Gulf tanker attacks",
-    "url": "https://finance.yahoo.com/energy/articles/oil-prices-edge-higher-us-020410136.html",
-    "date": "2026-12-16"
+    "name": "Reuters, via Yahoo Finance — Oil edges up as Hormuz attacks stoke supply concern",
+    "url": "https://finance.yahoo.com/energy/articles/oil-edges-hormuz-attacks-stoke-014404443.html",
+    "date": "2026-12-29"
    },
    "extra_sources": [
     {
-     "name": "The Nation (Thailand), via Reuters calculations — Brent and US crude fall 1.9% to four-month lows",
-     "url": "https://www.nationthailand.com/news/world/40074689",
-     "date": "2026-12-15"
+     "name": "Reuters, via InvestingLive — Oil edges up on Hormuz attacks as US emergency crude falls to lowest on record",
+     "url": "https://investinglive.com/commodities/oil-edges-up-on-hormuz-attacks-as-us-emergency-crude-falls-to-lowest-on-record/",
+     "date": "2026-12-29"
     }
    ]
   },
@@ -57,19 +57,19 @@
    "id": "ttf",
    "label": "TTF gas",
    "unit": "€/MWh",
-   "value": 66.8,
-   "week_ago": 70.4,
+   "value": 64.75,
+   "week_ago": 66.8,
    "pre_crisis": 32.0,
    "peak": {
     "value": 102.89,
     "date": "2026-10-30",
     "note": "New 2026 high, the first close above €100/MWh, surpassing the prior 97.93 set 28 Oct (Trading Economics)."
    },
-   "note": "At €66.80/MWh per Trading Economics' Dec 21 reading, down about 6.8% on the day to a three-and-a-half-month low, as record US LNG arrivals and weak Asian demand pull cargoes toward Europe — the fourth straight weekly decline. EU gas storage was just under 56% full as of Dec 20. week_ago is the Dec 15 read, €70.40.",
+   "note": "At €64.75/MWh per Trading Economics' Dec 25 reading, up 1.43% on the day but still near the three-and-a-half-month low hit on Dec 21, as record US LNG arrivals and weak Asian demand keep pulling cargoes toward Europe. week_ago is the Dec 21 read, €66.80 (not a full 7 days — no exact Dec 18 figure could be sourced this run).",
    "source": {
     "name": "Trading Economics — EU Natural Gas (TTF)",
     "url": "https://tradingeconomics.com/commodity/eu-natural-gas",
-    "date": "2026-12-21"
+    "date": "2026-12-25"
    },
    "extra_sources": [
     {
@@ -83,19 +83,19 @@
    "id": "jkm",
    "label": "JKM LNG",
    "unit": "$/MMBtu",
-   "value": 21.31,
-   "week_ago": 26.62,
+   "value": 20.74,
+   "week_ago": 21.31,
    "pre_crisis": 10.75,
    "peak": {
     "value": 32.84,
     "date": "2026-10-30",
     "note": "New 2026 high, surpassing the prior 32.20 set 26 Oct (Trading Economics)."
    },
-   "note": "At $21.31/MMBtu on 18 Dec (Trading Economics), up 1.8% on the day but down sharply from early December on mild Asian weather and ample Pacific LNG supply — the same mild-weather, strong-LNG-supply picture pulling down European gas. Single-sourced this run: only Trading Economics gave an exact figure. week_ago is the 10-11 Dec read, $26.62.",
+   "note": "At $20.74/MMBtu, flat on Dec 25 (Trading Economics), down from $21.31 on Dec 18 on mild Asian weather and ample Pacific LNG supply — the same mild-weather, strong-LNG-supply picture pulling down European gas. Single-sourced this run: only Trading Economics gave an exact figure. week_ago is the Dec 18 read, $21.31 (also used last run; no intervening figure could be sourced).",
    "source": {
     "name": "Trading Economics — LNG Japan/Korea (JKM)",
     "url": "https://tradingeconomics.com/commodity/liquefied-natural-gas-japan-korea",
-    "date": "2026-12-18"
+    "date": "2026-12-25"
    },
    "extra_sources": [
     {
@@ -109,14 +109,14 @@
    "id": "henry-hub",
    "label": "Henry Hub",
    "unit": "$/MMBtu",
-   "value": 3.51,
-   "week_ago": 3.9,
+   "value": 3.44,
+   "week_ago": 3.51,
    "pre_crisis": 2.99,
-   "note": "At $3.51/MMBtu per Trading Economics' Dec 21 reading, a two-week low, pressured by record Lower 48 output, storage about 7% above the five-year average, and mild weather into early January; still largely insulated from the Hormuz and Red Sea turmoil, which doesn't affect US domestic gas supply. Prices had touched a 10-month high near $4.00 on Dec 11. week_ago is the Dec 15 read, $3.90.",
+   "note": "At $3.44/MMBtu per Trading Economics' Dec 24 reading, down 2.79% on the day and a fresh two-week low, pressured by record Lower 48 output, storage about 7% above the five-year average, and mild weather into early January; still largely insulated from the Hormuz and Red Sea turmoil, which doesn't affect US domestic gas supply. week_ago is the Dec 21 read, $3.51.",
    "source": {
     "name": "Trading Economics — US Natural Gas (Henry Hub futures)",
     "url": "https://tradingeconomics.com/commodity/natural-gas",
-    "date": "2026-12-21"
+    "date": "2026-12-24"
    },
    "extra_sources": [
     {
@@ -127,17 +127,17 @@
    ]
   }
  ],
- "note": "Oil benchmarks are unchanged from the 16 Dec settlement (Brent $86.18, WTI $78.34) — no newer Reuters/Bloomberg settlement could be sourced this run. Gas has decoupled from that conflict-risk premium: TTF fell to a three-and-a-half-month low (€66.80, 21 Dec) and JKM is down sharply from its early-December level, both on mild weather and strong LNG supply rather than the Gulf attacks.",
+ "note": "WTI settled just below $80/bbl on 28 Dec; Brent and WTI traded at $90.95 and $81.07 at 0901 GMT on 29 Dec (intraday, not settlements), as new tanker strikes near Hormuz and stalled US-Iran talks kept supply risk in focus. Brent remains on track for about a 48% annual gain. The US Strategic Petroleum Reserve fell to 255.7 million barrels last week, its lowest level in records dating to 1982. Gas readings are unchanged from 24-25 Dec; no newer figures could be sourced this run.",
  "note_sources": [
   {
-   "name": "Reuters via Yahoo Finance — Oil prices edge higher after US crude stock draw, Gulf tanker attacks",
-   "url": "https://finance.yahoo.com/energy/articles/oil-prices-edge-higher-us-020410136.html",
-   "date": "2026-12-16"
+   "name": "Reuters, via Yahoo Finance — Oil edges up as Hormuz attacks stoke supply concern",
+   "url": "https://finance.yahoo.com/energy/articles/oil-edges-hormuz-attacks-stoke-014404443.html",
+   "date": "2026-12-29"
   },
   {
-   "name": "The Nation (Thailand), via Reuters calculations — Brent and US crude fall 1.9% to four-month lows",
-   "url": "https://www.nationthailand.com/news/world/40074689",
-   "date": "2026-12-15"
+   "name": "Reuters, via InvestingLive — Oil edges up on Hormuz attacks as US emergency crude falls to lowest on record",
+   "url": "https://investinglive.com/commodities/oil-edges-up-on-hormuz-attacks-as-us-emergency-crude-falls-to-lowest-on-record/",
+   "date": "2026-12-29"
   }
  ]
 }

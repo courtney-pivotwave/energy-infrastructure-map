@@ -3564,6 +3564,23 @@
     "at": "2026-12-29T18:50:42.764Z",
     "media": "locator-card"
    }
+  },
+  "2026-12-29-event-jeddah-power-substation": {
+   "x": {
+    "id": "2138225295995892128",
+    "at": "2026-12-30T10:46:51.747Z",
+    "media": "locator-card"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5uyjznjep24",
+    "cid": "bafyreifwvkxifyiwomkvfh5n7ykswr3x2zu7nm5yrr6vn6zicyqill6ws4",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5uyjznjep24",
+     "cid": "bafyreifwvkxifyiwomkvfh5n7ykswr3x2zu7nm5yrr6vn6zicyqill6ws4"
+    },
+    "at": "2026-12-30T10:46:53.899Z",
+    "media": "locator-card"
+   }
   }
  }
 }

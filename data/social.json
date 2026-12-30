@@ -3573,6 +3573,38 @@
     "MiddleEast"
    ],
    "reply_to": null
+  },
+  {
+   "id": "2026-12-30-digest",
+   "created": "2026-12-30",
+   "type": "digest",
+   "text": "Quiet day in the Gulf. Brent settled at $89.37/bbl on Dec 29 (down 0.9%) and WTI at $78.93, trimming the week's Hormuz-driven gains. Iran repeated its 7 preconditions for resuming US talks on Dec 28, including ending the naval blockade.",
+   "url": "https://strategicenergymap.org/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Hormuz",
+    "OOTT"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-30-explainer-samref-refinery",
+   "created": "2026-12-30",
+   "type": "explainer",
+   "text": "Saudi Arabia's SAMREF refinery at Yanbu runs more than 400,000 b/d, fed by the East-West pipeline, per Aramco. Yanbu became the kingdom's main Hormuz bypass outlet, making the refinery a target in the Red Sea campaign.",
+   "url": "https://strategicenergymap.org/facilities/samref-refinery/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Refining",
+    "RedSea"
+   ],
+   "reply_to": null
   }
  ]
 }

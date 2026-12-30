@@ -1874,16 +1874,16 @@
     "unit": "kb/d",
     "basis": "nameplate",
     "source": {
-     "name": "Industrial Info Resources — Saudi Oil Loaded from Port at Yanbu after Pipeline Attack",
-     "url": "https://www.industrialinfo.com/news/article/saudi-oil-loaded-from-port-at-yanbu-after-pipeline-attack--362883",
-     "date": "2026-09-24"
+     "name": "Saudi Aramco — SAMREF refinery upgrade (news release)",
+     "url": "https://www.aramco.com/en/news-media/news/2025/samref-refinery-upgrade",
+     "date": "2025-12-08"
     },
-    "as_of": "2026-09-24",
-    "note": "Design capacity"
+    "as_of": "2025-12-08",
+    "note": "Design capacity; Aramco's own release describes current capacity as 'more than 400,000 bpd'."
    },
    "details": "Saudi Arabia (Yanbu). Aramco–ExxonMobil joint venture. ~400,000 bpd. Refinery on the Red Sea coast.",
    "geo": "Yanbu became the main outlet for Saudi crude once Hormuz closed. SAMREF takes its crude from the East-West pipeline, so an attack on the pipeline cuts the refinery's runs as well as exports.",
-   "verified": "2026-11-23"
+   "verified": "2026-12-30"
   },
   {
    "id": "ras-al-juaymah-terminal",

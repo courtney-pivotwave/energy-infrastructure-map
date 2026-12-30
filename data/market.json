@@ -1,29 +1,29 @@
 {
- "as_of": "2026-12-29",
+ "as_of": "2026-12-30",
  "benchmarks": [
   {
    "id": "brent",
    "label": "Brent",
    "unit": "$/bbl",
-   "value": 90.95,
-   "week_ago": 90.8,
+   "value": 89.37,
+   "week_ago": 93.9,
    "pre_crisis": 72.48,
    "peak": {
     "value": 126,
     "date": "2026-04-30",
     "note": "Futures intraday wartime high (Wikipedia chronology). Physical Dated Brent (EIA spot via FRED) peaked at $138.21 on 2026-04-07 and was $114.89 on 2026-09-22."
    },
-   "note": "Brent traded at $90.95/bbl (+0.9%) at 0901 GMT on 29 Dec, per Reuters — an intraday level, not a settlement; no precise Brent settlement for 28 Dec could be sourced this run, though WTI settled just below $80 that day per the same Reuters coverage. week_ago is the 24 Dec settle, $90.80 (not a full 7 days; no clean ~22 Dec settlement figure could be sourced this run, given the Dec 22 spike and holiday-shortened trading week).",
+   "note": "Brent settled at $89.37/bbl on Dec 29, down 78 cents (0.87%), giving back an earlier intraday gain of more than 1% on fresh Hormuz tanker-strike headlines. week_ago is the Dec 22 settle, $93.90 (+3.6%), driven up by Houthi strikes claimed on Saudi energy sites.",
    "source": {
-    "name": "Reuters, via Yahoo Finance — Oil edges up as Hormuz attacks stoke supply concern",
-    "url": "https://finance.yahoo.com/energy/articles/oil-edges-hormuz-attacks-stoke-014404443.html",
+    "name": "The Nation (Thailand) — Brent ends below US$90 on Dec 29 despite Gulf tanker attacks",
+    "url": "https://www.nationthailand.com/news/world/40075221",
     "date": "2026-12-29"
    },
    "extra_sources": [
     {
-     "name": "Reuters, via InvestingLive — Oil edges up on Hormuz attacks as US emergency crude falls to lowest on record",
-     "url": "https://investinglive.com/commodities/oil-edges-up-on-hormuz-attacks-as-us-emergency-crude-falls-to-lowest-on-record/",
-     "date": "2026-12-29"
+     "name": "The Star (Xinhua) — Crude futures settle higher",
+     "url": "https://www.thestar.com.my/news/world/2026/12/23/crude-futures-settle-higher",
+     "date": "2026-12-23"
     }
    ]
   },
@@ -31,25 +31,25 @@
    "id": "wti",
    "label": "WTI",
    "unit": "$/bbl",
-   "value": 81.07,
-   "week_ago": 80.93,
+   "value": 78.93,
+   "week_ago": 84.34,
    "pre_crisis": 67.02,
    "peak": {
     "value": 114.58,
     "date": "2026-04-07",
     "note": "EIA Cushing spot high via FRED."
    },
-   "note": "WTI traded at $81.07/bbl (+1.5%) at 0901 GMT on 29 Dec, per Reuters — an intraday level, not a settlement; WTI had settled just below $80/bbl on 28 Dec per the same Reuters coverage, though no exact figure was given. week_ago is the 24 Dec settle, $80.93 (not a full 7 days; no clean ~22 Dec settlement figure could be sourced this run).",
+   "note": "WTI settled at $78.93/bbl on Dec 29, down 96 cents (1.2%), after a similar intraday reversal to Brent's. week_ago is the Dec 22 settle, $84.34 (+3.27%).",
    "source": {
-    "name": "Reuters, via Yahoo Finance — Oil edges up as Hormuz attacks stoke supply concern",
-    "url": "https://finance.yahoo.com/energy/articles/oil-edges-hormuz-attacks-stoke-014404443.html",
+    "name": "The Nation (Thailand) — Brent ends below US$90 on Dec 29 despite Gulf tanker attacks",
+    "url": "https://www.nationthailand.com/news/world/40075221",
     "date": "2026-12-29"
    },
    "extra_sources": [
     {
-     "name": "Reuters, via InvestingLive — Oil edges up on Hormuz attacks as US emergency crude falls to lowest on record",
-     "url": "https://investinglive.com/commodities/oil-edges-up-on-hormuz-attacks-as-us-emergency-crude-falls-to-lowest-on-record/",
-     "date": "2026-12-29"
+     "name": "The Star (Xinhua) — Crude futures settle higher",
+     "url": "https://www.thestar.com.my/news/world/2026/12/23/crude-futures-settle-higher",
+     "date": "2026-12-23"
     }
    ]
   },

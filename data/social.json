@@ -3605,6 +3605,38 @@
     "RedSea"
    ],
    "reply_to": null
+  },
+  {
+   "id": "2026-12-31-digest",
+   "created": "2026-12-31",
+   "type": "digest",
+   "text": "Oil jumped up to 4% early Dec 31 on reports (NYT, Axios) that Trump is weighing new strikes on Iran, after a 2.6% Brent drop to $87.03 on Dec 30 on a surprise US crude stock build; WTI settled $76.36, down 3.3%.",
+   "url": "https://strategicenergymap.org/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "OOTT",
+    "Geopolitics"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-31-chart-chokepoints-weekly",
+   "created": "2026-12-31",
+   "type": "chart",
+   "text": "Tanker traffic through energy chokepoints, 7-day average to Dec 27: Strait of Hormuz down 99% to 0.6/day, Bab el-Mandeb down 25% to 9.1/day, Suez Canal down 6% to 14.7/day (IMF PortWatch).",
+   "url": "https://strategicenergymap.org/charts/chokepoint-tanker-traffic/",
+   "event_id": null,
+   "image": "chokepoints-weekly",
+   "alt": "Bar chart of the change in 7-day average daily tanker transits vs the Sep 2025-Feb 2026 baseline for the Strait of Hormuz, Turkish Straits, Bab el-Mandeb, Strait of Malacca, Suez Canal and Panama Canal.",
+   "video": null,
+   "tags": [
+    "Tankers",
+    "DataViz"
+   ],
+   "reply_to": null
   }
  ]
 }

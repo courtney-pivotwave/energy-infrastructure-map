@@ -5,25 +5,30 @@
    "id": "brent",
    "label": "Brent",
    "unit": "$/bbl",
-   "value": 89.37,
-   "week_ago": 93.9,
+   "value": 87.03,
+   "week_ago": 90.65,
    "pre_crisis": 72.48,
    "peak": {
     "value": 126,
     "date": "2026-04-30",
     "note": "Futures intraday wartime high (Wikipedia chronology). Physical Dated Brent (EIA spot via FRED) peaked at $138.21 on 2026-04-07 and was $114.89 on 2026-09-22."
    },
-   "note": "Brent settled at $89.37/bbl on Dec 29, down 78 cents (0.87%), giving back an earlier intraday gain of more than 1% on fresh Hormuz tanker-strike headlines. week_ago is the Dec 22 settle, $93.90 (+3.6%), driven up by Houthi strikes claimed on Saudi energy sites.",
+   "note": "Brent settled at $87.03/bbl on Dec 30, down 2.6%, as a surprise 5-million-barrel US crude-stock build outweighed Houthi claims of strikes on Saudi energy sites. week_ago is the Dec 23 settle, $90.65 (-3.46%). Intraday Dec 31, Brent rose to about $87.87/bbl (+4.5%, 07:30 GMT) on reports the Trump administration is weighing new Iran strikes; not yet a settlement.",
    "source": {
-    "name": "The Nation (Thailand) — Brent ends below US$90 on Dec 29 despite Gulf tanker attacks",
-    "url": "https://www.nationthailand.com/news/world/40075221",
-    "date": "2026-12-29"
+    "name": "InvestingLive — Oil falls 3% with Brent near $87 as US crude stocks jump by 5 million barrels",
+    "url": "https://investinglive.com/commodities/oil-falls-3-with-brent-near-87-as-us-crude-stocks-jump-by-5-million-barrels",
+    "date": "2026-12-30"
    },
    "extra_sources": [
     {
-     "name": "The Star (Xinhua) — Crude futures settle higher",
-     "url": "https://www.thestar.com.my/news/world/2026/12/23/crude-futures-settle-higher",
-     "date": "2026-12-23"
+     "name": "BBN Times — Oil Price Today: Brent Falls 2.6% to $87 as US Stockpiles Jump, Despite Attacks on Saudi Energy Sites",
+     "url": "https://www.bbntimes.com/financial/oil-price-today-brent-87-us-stockpiles-saudi-attacks",
+     "date": "2026-12-30"
+    },
+    {
+     "name": "Al Jazeera — Oil prices spike after reports Trump considering new strikes on Iran",
+     "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran",
+     "date": "2026-12-31"
     }
    ]
   },
@@ -31,25 +36,25 @@
    "id": "wti",
    "label": "WTI",
    "unit": "$/bbl",
-   "value": 78.93,
-   "week_ago": 84.34,
+   "value": 76.36,
+   "week_ago": 81.29,
    "pre_crisis": 67.02,
    "peak": {
     "value": 114.58,
     "date": "2026-04-07",
     "note": "EIA Cushing spot high via FRED."
    },
-   "note": "WTI settled at $78.93/bbl on Dec 29, down 96 cents (1.2%), after a similar intraday reversal to Brent's. week_ago is the Dec 22 settle, $84.34 (+3.27%).",
+   "note": "WTI settled at $76.36/bbl on Dec 30, down 3.3%, on the same crude-stock build. week_ago is the Dec 23 settle, $81.29 (-3.62%). Intraday Dec 31, WTI rose by a similar margin to Brent's on the Iran-strike reports; not yet a settlement.",
    "source": {
-    "name": "The Nation (Thailand) — Brent ends below US$90 on Dec 29 despite Gulf tanker attacks",
-    "url": "https://www.nationthailand.com/news/world/40075221",
-    "date": "2026-12-29"
+    "name": "InvestingLive — Oil falls 3% with Brent near $87 as US crude stocks jump by 5 million barrels",
+    "url": "https://investinglive.com/commodities/oil-falls-3-with-brent-near-87-as-us-crude-stocks-jump-by-5-million-barrels",
+    "date": "2026-12-30"
    },
    "extra_sources": [
     {
-     "name": "The Star (Xinhua) — Crude futures settle higher",
-     "url": "https://www.thestar.com.my/news/world/2026/12/23/crude-futures-settle-higher",
-     "date": "2026-12-23"
+     "name": "BBN Times — Oil Price Today: Brent Falls 2.6% to $87 as US Stockpiles Jump, Despite Attacks on Saudi Energy Sites",
+     "url": "https://www.bbntimes.com/financial/oil-price-today-brent-87-us-stockpiles-saudi-attacks",
+     "date": "2026-12-30"
     }
    ]
   },
@@ -127,17 +132,22 @@
    ]
   }
  ],
- "note": "WTI settled just below $80/bbl on 28 Dec; Brent and WTI traded at $90.95 and $81.07 at 0901 GMT on 29 Dec (intraday, not settlements), as new tanker strikes near Hormuz and stalled US-Iran talks kept supply risk in focus. Brent remains on track for about a 48% annual gain. The US Strategic Petroleum Reserve fell to 255.7 million barrels last week, its lowest level in records dating to 1982. Gas readings are unchanged from 24-25 Dec; no newer figures could be sourced this run.",
+ "note": "Brent and WTI settled down 2.6% and 3.3% on Dec 30 on a surprise 5-million-barrel US crude-stock build, then rose back about 4-5% intraday on Dec 31 on reports the Trump administration is weighing new strikes on Iran; neither move is yet a settlement figure beyond Dec 30. Brent remains on track for roughly a 40% annual gain, its largest since 2021. Gas readings are unchanged from 24-25 Dec; no newer figures could be sourced this run.",
  "note_sources": [
   {
-   "name": "Reuters, via Yahoo Finance — Oil edges up as Hormuz attacks stoke supply concern",
-   "url": "https://finance.yahoo.com/energy/articles/oil-edges-hormuz-attacks-stoke-014404443.html",
-   "date": "2026-12-29"
+   "name": "InvestingLive — Oil falls 3% with Brent near $87 as US crude stocks jump by 5 million barrels",
+   "url": "https://investinglive.com/commodities/oil-falls-3-with-brent-near-87-as-us-crude-stocks-jump-by-5-million-barrels",
+   "date": "2026-12-30"
   },
   {
-   "name": "Reuters, via InvestingLive — Oil edges up on Hormuz attacks as US emergency crude falls to lowest on record",
-   "url": "https://investinglive.com/commodities/oil-edges-up-on-hormuz-attacks-as-us-emergency-crude-falls-to-lowest-on-record/",
-   "date": "2026-12-29"
+   "name": "BBN Times — Oil Price Today: Brent Falls 2.6% to $87 as US Stockpiles Jump, Despite Attacks on Saudi Energy Sites",
+   "url": "https://www.bbntimes.com/financial/oil-price-today-brent-87-us-stockpiles-saudi-attacks",
+   "date": "2026-12-30"
+  },
+  {
+   "name": "Al Jazeera — Oil prices spike after reports Trump considering new strikes on Iran",
+   "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran",
+   "date": "2026-12-31"
   }
  ]
 }

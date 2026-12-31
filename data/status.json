@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-31",
  "assets": {
   "strait-of-hormuz": {
    "status": "closed",
@@ -903,9 +903,9 @@
   },
   "jazan-refinery": {
    "status": "damaged",
-   "summary": "An attack in late July damaged the refinery's power complex and tank farm, and Aramco shut the plant (Maritime Executive; Bloomberg). A restart planned for Aug 30 followed a fire on Aug 9, and the refinery was struck again on Sep 7–8. It was still shut in early October (Argus, Kpler); no report found after Oct 6. Saudi Joint Forces Command spokesperson Maj. Gen. Turki al-Maliki confirmed on 25 Nov that an unspecified projectile struck Jizan port, causing minor damage (reported, per ISW/CTP citing Saudi officials). A hostile aerial projectile then struck the refinery itself on 26 Nov, killing a Nepalese worker and wounding several others and forcing a temporary halt to some operations; Saudi Arabia's Energy Ministry confirmed the strike and the Saudi-led coalition blamed the Houthis (confirmed; Reuters, via The Jerusalem Post and aNewz). A projectile hit a marine berth at the adjoining Jazan City port for Primary and Downstream Industries on 20 Dec, killing a Filipino worker and injuring two others; the Saudi Energy Ministry said port operations were not affected (confirmed; The National, Maritime Executive). The Houthis claimed further strikes on Aramco's Riyadh headquarters, the Uthmaniyah gas plant and Jizan port on 22 Dec; Saudi officials reported intercepting drones and missiles over Riyadh and the Eastern Province that day but did not confirm damage to any of the three sites (Houthi claim, unverified).",
+   "summary": "An attack in late July damaged the refinery's power complex and tank farm, and Aramco shut the plant (Maritime Executive; Bloomberg). A restart planned for Aug 30 followed a fire on Aug 9, and the refinery was struck again on Sep 7–8. It was still shut in early October (Argus, Kpler); no report found after Oct 6. Saudi Joint Forces Command spokesperson Maj. Gen. Turki al-Maliki confirmed on 25 Nov that an unspecified projectile struck Jizan port, causing minor damage (reported, per ISW/CTP citing Saudi officials). A hostile aerial projectile then struck the refinery itself on 26 Nov, killing a Nepalese worker and wounding several others and forcing a temporary halt to some operations; Saudi Arabia's Energy Ministry confirmed the strike and the Saudi-led coalition blamed the Houthis (confirmed; Reuters, via The Jerusalem Post and aNewz). A projectile hit a marine berth at the adjoining Jazan City port for Primary and Downstream Industries on 20 Dec, killing a Filipino worker and injuring two others; the Saudi Energy Ministry said port operations were not affected (confirmed; The National, Maritime Executive). The Houthis claimed further strikes on Aramco's Riyadh headquarters, the Uthmaniyah gas plant and Jizan port on 22 Dec; Saudi officials reported intercepting drones and missiles over Riyadh and the Eastern Province that day but did not confirm damage to any of the three sites (Houthi claim, unverified). A tanker was struck at the refinery early on 30 Dec; UKMTO said the crew was safe and found no environmental damage (confirmed, UKMTO). The Houthis also claimed strikes on energy sites in Najran and an Aramco pumping station east of Yanbu around the same time; Saudi Arabia did not confirm the claims (Houthi claim, unverified).",
    "since": "2026-07-25",
-   "updated": "2026-12-25",
+   "updated": "2026-12-30",
    "confidence": "confirmed",
    "sources": [
     {
@@ -957,6 +957,16 @@
      "name": "Roya News — Houthis claim striking Saudi's Aramco, gas plant, Jizan Port",
      "url": "https://en.royanews.tv/news/77519/Houthis-claim-striking-Saudi's-Aramco,-gas-plant,-Jizan-Port",
      "date": "2026-12-22"
+    },
+    {
+     "name": "InvestingLive — Oil falls 3% with Brent near $87 as US crude stocks jump by 5 million barrels",
+     "url": "https://investinglive.com/commodities/oil-falls-3-with-brent-near-87-as-us-crude-stocks-jump-by-5-million-barrels",
+     "date": "2026-12-30"
+    },
+    {
+     "name": "BBN Times — Oil Price Today: Brent Falls 2.6% to $87 as US Stockpiles Jump, Despite Attacks on Saudi Energy Sites",
+     "url": "https://www.bbntimes.com/financial/oil-price-today-brent-87-us-stockpiles-saudi-attacks",
+     "date": "2026-12-30"
     }
    ]
   },

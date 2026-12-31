@@ -3564,6 +3564,57 @@
     "at": "2026-12-29T18:50:42.764Z",
     "media": "locator-card"
    }
+  },
+  "2026-12-29-event-jeddah-power-substation": {
+   "x": {
+    "id": "2138225295995892128",
+    "at": "2026-12-30T10:46:51.747Z",
+    "media": "locator-card"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5uyjznjep24",
+    "cid": "bafyreifwvkxifyiwomkvfh5n7ykswr3x2zu7nm5yrr6vn6zicyqill6ws4",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5uyjznjep24",
+     "cid": "bafyreifwvkxifyiwomkvfh5n7ykswr3x2zu7nm5yrr6vn6zicyqill6ws4"
+    },
+    "at": "2026-12-30T10:46:53.899Z",
+    "media": "locator-card"
+   }
+  },
+  "2026-12-29-explainer-jazan-refinery": {
+   "x": {
+    "id": "2138341394788102647",
+    "at": "2026-12-30T18:28:11.843Z",
+    "media": "asset-card"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5vscxstz427",
+    "cid": "bafyreibnaioeqtx5uungk5m4lvy7z6jqo5z7zh55jf3ndj2kham7ap474u",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5vscxstz427",
+     "cid": "bafyreibnaioeqtx5uungk5m4lvy7z6jqo5z7zh55jf3ndj2kham7ap474u"
+    },
+    "at": "2026-12-30T18:28:14.480Z",
+    "media": "asset-card"
+   }
+  },
+  "2026-12-30-digest": {
+   "x": {
+    "id": "2138587449697722736",
+    "at": "2026-12-31T10:45:55.913Z",
+    "media": "daily-board"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5xixbbq2i26",
+    "cid": "bafyreibk3rqyrzinez37n3icuqavln6a3iabkscjcgb7w6cjm5zemjlvey",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5xixbbq2i26",
+     "cid": "bafyreibk3rqyrzinez37n3icuqavln6a3iabkscjcgb7w6cjm5zemjlvey"
+    },
+    "at": "2026-12-31T10:45:57.384Z",
+    "media": "daily-board"
+   }
   }
  }
 }

@@ -1,8 +1,54 @@
 {
- "updated": "2026-12-30",
- "situation_headline": "Iran reiterated its seven preconditions for US talks on Dec 28, including ending the naval blockade of its ports, as tanker strikes near Hormuz and off Oman continued. Brent crude eased to a $89.37/bbl settle on Dec 29 (WTI $78.93), giving back part of the week's gains.",
+ "updated": "2026-12-31",
+ "situation_headline": "Oil swung sharply through Dec 29-31: Brent and WTI fell on a surprise US crude-stock build, then jumped back above $87-88 on Dec 31 on reports the Trump administration is weighing new strikes on Iran.",
  "situation_summary": "US-Israeli strikes on Iran on 28 February 2026 set off a regional war. Iran closed the Strait of Hormuz, and it has not reopened to normal traffic, cutting off most Gulf oil and LNG exports; the IEA calls it the largest supply disruption in oil-market history. Retaliatory strikes damaged Gulf energy assets: Qatar lost ~17% of its LNG capacity for 3-5 years at Ras Laffan, Israel hit South Pars, and Saudi (Ras Tanura, SAMREF, Abqaiq, Jazan), Emirati (Fujairah, Shah, Habshan) and Kuwaiti (Mina al-Ahmadi) facilities were hit. An 8 April ceasefire and a 17 June US-Iran MoU briefly revived traffic and pushed oil back to pre-war levels, but the truce collapsed on 7-8 July. Since then the US has blockaded Iranian ports (from 14 July), Iran runs a permit-and-toll regime, and tanker attacks continue and have intensified since October, now concentrated on the Gulf of Oman and anchorages off the UAE (Fujairah, Khor Fakkan) rather than the strait itself. The second front is the Red Sea: the Houthis declared a ban on Saudi shipping from 20 July, struck tankers and the Jazan refinery, seized Mocha on 10 September, and in December escalated to strikes on Riyadh towers and a Saudi power station on Farasan Island. Drones from Iraq hit Abqaiq (27 July) and shut the East-West bypass pipeline (10-11 September); it restarted at reduced rates and by early December flows were back to roughly 3.5 mb/d, about half its 7 mb/d capacity. In the Black Sea, Ukrainian strikes on Russian ports and refineries (Baltic ports in March, Novorossiysk/CPC, Tuapse, Moscow) continue intermittently. Policy responses include a record 400 mb IEA stock release (US 172 mb) and the UAE's exit from OPEC (1 May). US LNG exports are at records as new trains start up, and Panama Canal and Trans Mountain flows to Asia have risen. On 10 December Israel's Knesset voted 58-50 to replace Benjamin Netanyahu with former military chief Gadi Eisenkot as prime minister; Eisenkot has said he sees no imminent need to resume strikes on Iran, a shift from Netanyahu's stance, though he has not declared a ceasefire and other fronts remain active. The same day the US House passed, 213-208, a fourth (non-binding) resolution directing the president to withdraw forces from hostilities with Iran absent congressional authorization; it needs Senate passage, which failed in November, and the White House opposes it. Both developments, combined with a forecast 2027 supply surplus, pushed Brent toward $85-86/bbl and WTI toward $77-78/bbl by 11 December, down from roughly $99-100 on 1 October (pre-crisis ~$72.5); TTF fell to around €75/MWh (pre-crisis ~€32).",
  "events": [
+  {
+   "id": "2026-12-31-oil-jumps-trump-weighs-iran-strikes",
+   "date": "2026-12-31",
+   "title": "Oil jumps as reports say Trump is weighing new strikes on Iran",
+   "summary": "Brent rose as much as 4.5% to $87.87/bbl as of 07:30 GMT and WTI rose by a similar margin in early Dec 31 trading, after the New York Times and Axios reported — citing unnamed US and Israeli officials — that the Trump administration is seriously weighing a return to major strikes on Iran, with no final decision made (reported). Iran's military separately said seven tankers struck naval mines near the Strait of Hormuz overnight, putting its claimed two-day total at 13 vessels struck by mines; the claim has no independent confirmation (Iranian military statement, unverified).",
+   "category": "market",
+   "severity": "high",
+   "coords": null,
+   "assets": ["strait-of-hormuz"],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "Al Jazeera — Oil prices spike after reports Trump considering new strikes on Iran",
+     "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran",
+     "date": "2026-12-31"
+    },
+    {
+     "name": "Khaleej Times — Oil prices up nearly 4% following report that US is weighing new Iran strikes",
+     "url": "https://www.khaleejtimes.com/business/oil-prices-up-nearly-4-following-report-that-us-is-weighing-new-iran-strikes",
+     "date": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-30-brent-wti-drop-crude-stock-build",
+   "date": "2026-12-30",
+   "title": "Brent, WTI settle down 2.6%, 3.3% on biggest crude stock build since August",
+   "summary": "Brent settled at $87.03/bbl and WTI at $76.36/bbl on Dec 30, down 2.6% and 3.3%, after the EIA reported US crude stocks rose 5 million barrels to 428.3 million in the week to Dec 25 — about half of it oil arriving by ship from Alaska — against a Reuters poll that had expected a 2.1-million-barrel draw; distillate stocks also rose about 4.4 million barrels. A tanker was struck at Aramco's Jazan refinery on Saudi Arabia's Red Sea coast early the same day; UKMTO said the crew was safe and found no environmental damage. The Houthis separately claimed strikes on energy sites in Najran and Jazan and on an Aramco pumping station east of Yanbu; Saudi Arabia did not confirm the claims (Houthi statement, unverified).",
+   "category": "market",
+   "severity": "medium",
+   "coords": null,
+   "assets": ["jazan-refinery"],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "InvestingLive — Oil falls 3% with Brent near $87 as US crude stocks jump by 5 million barrels",
+     "url": "https://investinglive.com/commodities/oil-falls-3-with-brent-near-87-as-us-crude-stocks-jump-by-5-million-barrels",
+     "date": "2026-12-30"
+    },
+    {
+     "name": "BBN Times — Oil Price Today: Brent Falls 2.6% to $87 as US Stockpiles Jump, Despite Attacks on Saudi Energy Sites",
+     "url": "https://www.bbntimes.com/financial/oil-price-today-brent-87-us-stockpiles-saudi-attacks",
+     "date": "2026-12-30"
+    }
+   ]
+  },
   {
    "id": "2026-12-28-hormuz-tanker-strikes-251-incidents",
    "date": "2026-12-28",

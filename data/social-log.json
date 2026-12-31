@@ -3615,6 +3615,23 @@
     "at": "2026-12-31T10:45:57.384Z",
     "media": "daily-board"
    }
+  },
+  "2026-12-30-explainer-samref-refinery": {
+   "x": {
+    "id": "2138708660427591830",
+    "at": "2026-12-31T18:47:34.802Z",
+    "media": "asset-card"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5ydujzwam2a",
+    "cid": "bafyreiac3g74w5mw2rmajrhs4yvy2fd3vbjdlqafrz5habjq3rdyjxcqjm",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n5ydujzwam2a",
+     "cid": "bafyreiac3g74w5mw2rmajrhs4yvy2fd3vbjdlqafrz5habjq3rdyjxcqjm"
+    },
+    "at": "2026-12-31T18:47:36.984Z",
+    "media": "asset-card"
+   }
   }
  }
 }

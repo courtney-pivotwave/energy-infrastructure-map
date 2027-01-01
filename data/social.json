@@ -3637,6 +3637,70 @@
     "DataViz"
    ],
    "reply_to": null
+  },
+  {
+   "id": "2027-01-01-digest",
+   "created": "2027-01-01",
+   "type": "digest",
+   "text": "Brent settled up 7.1% to $90.33 and WTI up 5.9% to $80.87 on Dec 31 as Trump weighs new Iran strikes. A tanker was hit in the Strait of Hormuz the same day, leaving 3 crew missing; Iran's claim of 13 tankers mined was disputed by the US military.",
+   "url": "https://strategicenergymap.org/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Hormuz",
+    "Iran"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2027-01-01-event-al-faya-tanker",
+   "created": "2027-01-01",
+   "type": "event",
+   "text": "The tanker Al Faya was struck by a projectile in the Strait of Hormuz on Dec 31 heading to Fujairah. India's shipping minister said 3 crew, two of them Indian nationals, are unaccounted for; search and rescue is under way.",
+   "url": "https://strategicenergymap.org/chokepoints/strait-of-hormuz/",
+   "event_id": "2027-01-01-al-faya-tanker-hormuz-crew-missing",
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "India",
+    "Tankers"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2027-01-01-event-ocean-freedom",
+   "created": "2027-01-01",
+   "type": "event",
+   "text": "A drone struck the tanker Ocean Freedom leaving the Strait of Hormuz near Oman's Musandam Peninsula on Dec 28, killing one of its 17 Indian crew. It kept power and diverted to Khor Fakkan; the other 16 crew are safe.",
+   "url": "https://strategicenergymap.org/chokepoints/strait-of-hormuz/",
+   "event_id": "2026-12-28-ocean-freedom-drone-strike-fatality",
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Shipping",
+    "Hormuz"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2027-01-01-explainer-ras-al-juaymah-terminal",
+   "created": "2027-01-01",
+   "type": "explainer",
+   "text": "Saudi Arabia's Ras al-Ju'aymah terminal near Ras Tanura is Aramco's main LPG export point: 5.4 of its 7.1 million tonnes of 2025 LPG exports shipped from here, per Kpler data cited by Argus.",
+   "url": "https://strategicenergymap.org/facilities/ras-al-juaymah-terminal/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "SaudiArabia",
+    "Shipping"
+   ],
+   "reply_to": null
   }
  ]
 }

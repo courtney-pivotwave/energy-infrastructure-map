@@ -1,6 +1,18 @@
 {
  "entries": [
   {
+   "date": "2027-01-01",
+   "kind": "data",
+   "headline": "Brent settles up 7.1% to start the year as a tanker is hit in Hormuz and a drone strike kills a seafarer",
+   "changes": [
+    "Brent and WTI settled up 7.1% and 5.9% on Dec 31, at $90.33 and $80.87, after reports the Trump administration is weighing new strikes on Iran — the largest one-day gain since the war's early strikes.",
+    "The tanker MT Al Faya was struck by a projectile in the Strait of Hormuz on Dec 31; India's shipping minister said 3 crew are unaccounted for.",
+    "A drone strike killed an Indian seafarer aboard the tanker Ocean Freedom as it left the strait near Oman's Musandam Peninsula on Dec 28.",
+    "Iran's army claimed 13 ships struck naval mines over two nights; the US military disputed the claim, and no independent confirmation has been found.",
+    "The Saudi-led coalition said it removed 26 drifting mines from the southern Red Sea and blamed the Houthis for laying them."
+   ]
+  },
+  {
    "date": "2026-12-31",
    "kind": "data",
    "headline": "Oil swings from a 3% drop on a surprise crude-stock build to a 4-5% jump on reports Trump is weighing new Iran strikes",

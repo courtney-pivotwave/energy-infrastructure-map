@@ -1,23 +1,23 @@
 {
- "as_of": "2026-12-30",
+ "as_of": "2026-12-31",
  "benchmarks": [
   {
    "id": "brent",
    "label": "Brent",
    "unit": "$/bbl",
-   "value": 87.03,
-   "week_ago": 90.65,
+   "value": 90.33,
+   "week_ago": 93.90,
    "pre_crisis": 72.48,
    "peak": {
     "value": 126,
     "date": "2026-04-30",
     "note": "Futures intraday wartime high (Wikipedia chronology). Physical Dated Brent (EIA spot via FRED) peaked at $138.21 on 2026-04-07 and was $114.89 on 2026-09-22."
    },
-   "note": "Brent settled at $87.03/bbl on Dec 30, down 2.6%, as a surprise 5-million-barrel US crude-stock build outweighed Houthi claims of strikes on Saudi energy sites. week_ago is the Dec 23 settle, $90.65 (-3.46%). Intraday Dec 31, Brent rose to about $87.87/bbl (+4.5%, 07:30 GMT) on reports the Trump administration is weighing new Iran strikes; not yet a settlement.",
+   "note": "Brent settled at $90.33/bbl on Dec 31, up 7.1% ($6.01), after the New York Times and Axios reported the Trump administration is weighing new strikes on Iran, compounded by a drone strike that killed a seafarer on the tanker Ocean Freedom on Dec 28, a projectile strike on the VLCC Al Faya in the strait on Dec 31, and Iran's unverified claim of 13 tankers mined over two nights. week_ago is the Dec 24 settle, $93.90 (-3.80%).",
    "source": {
-    "name": "InvestingLive — Oil falls 3% with Brent near $87 as US crude stocks jump by 5 million barrels",
-    "url": "https://investinglive.com/commodities/oil-falls-3-with-brent-near-87-as-us-crude-stocks-jump-by-5-million-barrels",
-    "date": "2026-12-30"
+    "name": "Reuters, via NewsBreak — Oil surges 7% as Trump weighs resuming Iran strikes",
+    "url": "https://www.newsbreak.com/reuters-555486/5099957783988-oil-surges-7-as-trump-weighs-resuming-iran-strikes",
+    "date": "2026-12-31"
    },
    "extra_sources": [
     {
@@ -36,19 +36,19 @@
    "id": "wti",
    "label": "WTI",
    "unit": "$/bbl",
-   "value": 76.36,
-   "week_ago": 81.29,
+   "value": 80.87,
+   "week_ago": 84.34,
    "pre_crisis": 67.02,
    "peak": {
     "value": 114.58,
     "date": "2026-04-07",
     "note": "EIA Cushing spot high via FRED."
    },
-   "note": "WTI settled at $76.36/bbl on Dec 30, down 3.3%, on the same crude-stock build. week_ago is the Dec 23 settle, $81.29 (-3.62%). Intraday Dec 31, WTI rose by a similar margin to Brent's on the Iran-strike reports; not yet a settlement.",
+   "note": "WTI settled at $80.87/bbl on Dec 31, up 5.9% ($4.51), on the same Iran-strike reports as Brent. week_ago is the Dec 24 settle, $84.34 (-4.12%).",
    "source": {
-    "name": "InvestingLive — Oil falls 3% with Brent near $87 as US crude stocks jump by 5 million barrels",
-    "url": "https://investinglive.com/commodities/oil-falls-3-with-brent-near-87-as-us-crude-stocks-jump-by-5-million-barrels",
-    "date": "2026-12-30"
+    "name": "Reuters, via NewsBreak — Oil surges 7% as Trump weighs resuming Iran strikes",
+    "url": "https://www.newsbreak.com/reuters-555486/5099957783988-oil-surges-7-as-trump-weighs-resuming-iran-strikes",
+    "date": "2026-12-31"
    },
    "extra_sources": [
     {
@@ -132,22 +132,22 @@
    ]
   }
  ],
- "note": "Brent and WTI settled down 2.6% and 3.3% on Dec 30 on a surprise 5-million-barrel US crude-stock build, then rose back about 4-5% intraday on Dec 31 on reports the Trump administration is weighing new strikes on Iran; neither move is yet a settlement figure beyond Dec 30. Brent remains on track for roughly a 40% annual gain, its largest since 2021. Gas readings are unchanged from 24-25 Dec; no newer figures could be sourced this run.",
+ "note": "Brent and WTI settled up 7.1% and 5.9% on Dec 31, at $90.33 and $80.87, the largest one-day gain since the war's early strikes, after reports the Trump administration is weighing new strikes on Iran. The same day a projectile struck the tanker Al Faya in the Strait of Hormuz, leaving 3 crew unaccounted for, and Iran's army claimed 13 vessels had struck mines over two nights, a claim the US military disputed; a Dec 28 drone strike on the tanker Ocean Freedom killed an Indian seafarer. Brent ended 2026 up roughly 48% for the year, per Reuters. Gas readings are unchanged from Dec 24-25; no newer figures could be sourced this run.",
  "note_sources": [
   {
-   "name": "InvestingLive — Oil falls 3% with Brent near $87 as US crude stocks jump by 5 million barrels",
-   "url": "https://investinglive.com/commodities/oil-falls-3-with-brent-near-87-as-us-crude-stocks-jump-by-5-million-barrels",
-   "date": "2026-12-30"
-  },
-  {
-   "name": "BBN Times — Oil Price Today: Brent Falls 2.6% to $87 as US Stockpiles Jump, Despite Attacks on Saudi Energy Sites",
-   "url": "https://www.bbntimes.com/financial/oil-price-today-brent-87-us-stockpiles-saudi-attacks",
-   "date": "2026-12-30"
+   "name": "Reuters, via NewsBreak — Oil surges 7% as Trump weighs resuming Iran strikes",
+   "url": "https://www.newsbreak.com/reuters-555486/5099957783988-oil-surges-7-as-trump-weighs-resuming-iran-strikes",
+   "date": "2026-12-31"
   },
   {
    "name": "Al Jazeera — Oil prices spike after reports Trump considering new strikes on Iran",
    "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran",
    "date": "2026-12-31"
+  },
+  {
+   "name": "Gulf News — US-Iran war: 7 things UAE residents need to know today (Jan. 1, 2027)",
+   "url": "https://gulfnews.com/world/mena/us-iran-war-7-things-uae-residents-need-to-know-today-jan-1-2027-1.500802207",
+   "date": "2027-01-01"
   }
  ]
 }

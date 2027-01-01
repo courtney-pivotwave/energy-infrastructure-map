@@ -1,8 +1,105 @@
 {
- "updated": "2026-12-29",
- "situation_headline": "UKMTO and JMIC logged new tanker strikes near Hormuz and off Oman on Dec 25, 27 and 28, pushing confirmed Gulf maritime incidents since March past 250. Saudi strikes damaged four fuel tankers at Yemen's Ras Isa terminal, and a Houthi drone hit a Jeddah power transformer; Brent held near $90-91/bbl.",
+ "updated": "2027-01-01",
+ "situation_headline": "Brent settled up 7.1% at $90.33 on Dec 31 as Trump weighs new Iran strikes. A tanker hit in the Strait of Hormuz left 3 crew missing; a Dec 28 drone strike on another vessel killed an Indian seafarer. Iran's 13-tanker mine claim remains unverified.",
  "situation_summary": "US-Israeli strikes on Iran on 28 February 2026 set off a regional war. Iran closed the Strait of Hormuz, and it has not reopened to normal traffic, cutting off most Gulf oil and LNG exports; the IEA calls it the largest supply disruption in oil-market history. Retaliatory strikes damaged Gulf energy assets: Qatar lost ~17% of its LNG capacity for 3-5 years at Ras Laffan, Israel hit South Pars, and Saudi (Ras Tanura, SAMREF, Abqaiq, Jazan), Emirati (Fujairah, Shah, Habshan) and Kuwaiti (Mina al-Ahmadi) facilities were hit. An 8 April ceasefire and a 17 June US-Iran MoU briefly revived traffic and pushed oil back to pre-war levels, but the truce collapsed on 7-8 July. Since then the US has blockaded Iranian ports (from 14 July), Iran runs a permit-and-toll regime, and tanker attacks continue and have intensified since October, now concentrated on the Gulf of Oman and anchorages off the UAE (Fujairah, Khor Fakkan) rather than the strait itself. The second front is the Red Sea: the Houthis declared a ban on Saudi shipping from 20 July, struck tankers and the Jazan refinery, seized Mocha on 10 September, and in December escalated to strikes on Riyadh towers and a Saudi power station on Farasan Island. Drones from Iraq hit Abqaiq (27 July) and shut the East-West bypass pipeline (10-11 September); it restarted at reduced rates and by early December flows were back to roughly 3.5 mb/d, about half its 7 mb/d capacity. In the Black Sea, Ukrainian strikes on Russian ports and refineries (Baltic ports in March, Novorossiysk/CPC, Tuapse, Moscow) continue intermittently. Policy responses include a record 400 mb IEA stock release (US 172 mb) and the UAE's exit from OPEC (1 May). US LNG exports are at records as new trains start up, and Panama Canal and Trans Mountain flows to Asia have risen. On 10 December Israel's Knesset voted 58-50 to replace Benjamin Netanyahu with former military chief Gadi Eisenkot as prime minister; Eisenkot has said he sees no imminent need to resume strikes on Iran, a shift from Netanyahu's stance, though he has not declared a ceasefire and other fronts remain active. The same day the US House passed, 213-208, a fourth (non-binding) resolution directing the president to withdraw forces from hostilities with Iran absent congressional authorization; it needs Senate passage, which failed in November, and the White House opposes it. Both developments, combined with a forecast 2027 supply surplus, pushed Brent toward $85-86/bbl and WTI toward $77-78/bbl by 11 December, down from roughly $99-100 on 1 October (pre-crisis ~$72.5); TTF fell to around €75/MWh (pre-crisis ~€32).",
  "events": [
+  {
+   "id": "2026-12-31-oil-jumps-trump-weighs-iran-strikes",
+   "date": "2026-12-31",
+   "title": "Oil jumps as reports say Trump is weighing new strikes on Iran",
+   "summary": "Brent rose as much as 4.5% to $87.87/bbl as of 07:30 GMT and WTI rose by a similar margin in early Dec 31 trading, after the New York Times and Axios reported — citing unnamed US and Israeli officials — that the Trump administration is seriously weighing a return to major strikes on Iran, with no final decision made (reported). Iran's military separately said seven tankers struck naval mines near the Strait of Hormuz overnight, putting its claimed two-day total at 13 vessels struck by mines; the claim has no independent confirmation (Iranian military statement, unverified). Brent went on to settle the day up 7.1% at $90.33/bbl and WTI up 5.9% at $80.87/bbl, Reuters reported — the largest one-day gain since the war's early strikes. The US military disputed Iran's mine-strike claims, per Gulf News; no vessel names, flags or other independent confirmation have been found for any of the reported mine incidents.",
+   "category": "market",
+   "severity": "high",
+   "coords": null,
+   "assets": ["strait-of-hormuz"],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "Al Jazeera — Oil prices spike after reports Trump considering new strikes on Iran",
+     "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran",
+     "date": "2026-12-31"
+    },
+    {
+     "name": "Khaleej Times — Oil prices up nearly 4% following report that US is weighing new Iran strikes",
+     "url": "https://www.khaleejtimes.com/business/oil-prices-up-nearly-4-following-report-that-us-is-weighing-new-iran-strikes",
+     "date": "2026-12-31"
+    },
+    {
+     "name": "Reuters, via NewsBreak — Oil surges 7% as Trump weighs resuming Iran strikes",
+     "url": "https://www.newsbreak.com/reuters-555486/5099957783988-oil-surges-7-as-trump-weighs-resuming-iran-strikes",
+     "date": "2026-12-31"
+    },
+    {
+     "name": "Gulf News — Middle East war: Trump weighs new Iran strikes; blast heard in Riyadh after aerial threat alert",
+     "url": "https://gulfnews.com/world/mena/middle-east-war-trump-weighs-new-iran-strikes-blast-heard-in-riyadh-after-aerial-threat-alert-1.500801180",
+     "date": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-01-al-faya-tanker-hormuz-crew-missing",
+   "date": "2026-12-31",
+   "title": "Tanker MT Al Faya struck in Strait of Hormuz; 3 crew missing",
+   "summary": "The Liberia-flagged VLCC MT Al Faya was struck by a projectile in the Strait of Hormuz on Dec 31 while under way toward Fujairah. UKMTO separately logged an explosion near an unidentified tanker about 9 nautical miles north of Sohar, Oman, at 2256 UTC the same day (Warning 283-26). India's shipping minister said the vessel carried 13 Indian seafarers and that 3 crew members, two of them Indian nationals, are unaccounted for; search-and-rescue and firefighting operations were under way (confirmed: Indian government statement, via The Hans India and Gulf News). No group had claimed responsibility.",
+   "category": "shipping",
+   "severity": "medium",
+   "coords": [24.48, 56.65],
+   "assets": ["strait-of-hormuz", "fujairah"],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "The Hans India — Two Indian seafarers missing after oil tanker attacked in Strait of Hormuz",
+     "url": "https://www.thehansindia.com/news/international/two-indian-seafarers-missing-after-oil-tanker-attacked-in-strait-of-hormuz-1158220",
+     "date": "2027-01-01"
+    },
+    {
+     "name": "Gulf News — US-Iran war: 7 things UAE residents need to know today (Jan. 1, 2027)",
+     "url": "https://gulfnews.com/world/mena/us-iran-war-7-things-uae-residents-need-to-know-today-jan-1-2027-1.500802207",
+     "date": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-01-red-sea-mines-coalition-removed",
+   "date": "2026-12-31",
+   "title": "Saudi-led coalition says it cleared 26 drifting mines from southern Red Sea",
+   "summary": "The Saudi-led coalition said it removed 26 drifting naval mines from the southern Red Sea and blamed the Houthis for laying them (coalition spokesman Maj. Gen. Turki al-Maliki, unverified mine-laying attribution). Yemen's internationally recognized government navy separately reported finding four Houthi mines washed ashore near Midi port; it is unclear whether these are included in the coalition's count. The coalition also said it intercepted a Houthi cruise missile, two drones and an explosives-laden boat over the same period.",
+   "category": "shipping",
+   "severity": "medium",
+   "coords": null,
+   "assets": ["bab-el-mandeb"],
+   "confidence": "reported",
+   "sources": [
+    {
+     "name": "Gulf News — Middle East war: Trump weighs new Iran strikes; blast heard in Riyadh after aerial threat alert",
+     "url": "https://gulfnews.com/world/mena/middle-east-war-trump-weighs-new-iran-strikes-blast-heard-in-riyadh-after-aerial-threat-alert-1.500801180",
+     "date": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-30-brent-wti-drop-crude-stock-build",
+   "date": "2026-12-30",
+   "title": "Brent, WTI settle down 2.6%, 3.3% on biggest crude stock build since August",
+   "summary": "Brent settled at $87.03/bbl and WTI at $76.36/bbl on Dec 30, down 2.6% and 3.3%, after the EIA reported US crude stocks rose 5 million barrels to 428.3 million in the week to Dec 25 — about half of it oil arriving by ship from Alaska — against a Reuters poll that had expected a 2.1-million-barrel draw; distillate stocks also rose about 4.4 million barrels. A tanker was struck at Aramco's Jazan refinery on Saudi Arabia's Red Sea coast early the same day; UKMTO said the crew was safe and found no environmental damage. The Houthis separately claimed strikes on energy sites in Najran and Jazan and on an Aramco pumping station east of Yanbu; Saudi Arabia did not confirm the claims (Houthi statement, unverified).",
+   "category": "market",
+   "severity": "medium",
+   "coords": null,
+   "assets": ["jazan-refinery"],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "InvestingLive — Oil falls 3% with Brent near $87 as US crude stocks jump by 5 million barrels",
+     "url": "https://investinglive.com/commodities/oil-falls-3-with-brent-near-87-as-us-crude-stocks-jump-by-5-million-barrels",
+     "date": "2026-12-30"
+    },
+    {
+     "name": "BBN Times — Oil Price Today: Brent Falls 2.6% to $87 as US Stockpiles Jump, Despite Attacks on Saudi Energy Sites",
+     "url": "https://www.bbntimes.com/financial/oil-price-today-brent-87-us-stockpiles-saudi-attacks",
+     "date": "2026-12-30"
+    }
+   ]
+  },
   {
    "id": "2026-12-28-hormuz-tanker-strikes-251-incidents",
    "date": "2026-12-28",
@@ -46,6 +143,29 @@
      "name": "Critical Threats Project / ISW — Iran Update, December 28, 2026",
      "url": "https://www.criticalthreats.org/analysis/iran-update-december-28-2026",
      "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-ocean-freedom-drone-strike-fatality",
+   "date": "2026-12-28",
+   "title": "Drone strike on tanker Ocean Freedom near Musandam kills an Indian seafarer",
+   "summary": "A drone struck the Antigua and Barbuda-flagged MV Ocean Freedom as it left the Strait of Hormuz near Oman's Musandam Peninsula on Dec 28; one of its 17 Indian crew was seriously injured and later died, India's shipping minister said. The ship retained propulsion and no pollution was reported; it diverted to Khor Fakkan, UAE. The remaining 16 Indian crew were confirmed safe. No group claimed responsibility (confirmed: Indian government statement, via Khaleej Times and Deccan Herald).",
+   "category": "shipping",
+   "severity": "medium",
+   "coords": [26.2, 56.3],
+   "assets": ["strait-of-hormuz"],
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "name": "Khaleej Times — Indian sailor dies after attack on Antigua & Barbuda-flagged ship: Minister",
+     "url": "https://www.khaleejtimes.com/world/mena/indian-sailor-dies-drone-attack-mv-ocean-freedom-december-28-2026",
+     "date": "2026-12-29"
+    },
+    {
+     "name": "Deccan Herald — Indian seafarer killed in drone strike on Antigua & Barbuda-flagged vessel",
+     "url": "https://www.deccanherald.com/india/indian-seafarer-killed-in-drone-strike-on-antigua-barbuda-flagged-vessel-4270858",
+     "date": "2026-12-29"
     }
    ]
   },

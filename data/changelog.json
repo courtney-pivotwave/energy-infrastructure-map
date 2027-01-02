@@ -1,6 +1,18 @@
 {
  "entries": [
   {
+   "date": "2027-01-02",
+   "kind": "data",
+   "headline": "Iran's FM says the country is 'ready for war' as further Gulf tanker attacks and an Iraqi Hormuz bypass come to light",
+   "changes": [
+    "Iran's foreign minister said Dec 31 the country is “ready for war” as Trump weighs resuming strikes; Qatar and Oman said they are holding fresh talks to de-escalate.",
+    "A Qatari LNG carrier, the Bu Samra, was struck transiting the Strait of Hormuz on Dec 28 — the sixth Qatari LNG carrier hit since the war began and the sixth LNG carrier struck in December alone.",
+    "A vehicle carrier was struck and set ablaze off Fujairah, UAE, on Dec 30; its identity and the attacker remain unconfirmed.",
+    "Iraq has begun trucking some crude to Syria's Tartous port to load tankers there, bypassing the Strait of Hormuz, Bloomberg reported.",
+    "Oil markets are closed for the New Year weekend; Brent and WTI remain at their Dec 31 settlements of $90.33 and $80.87."
+   ]
+  },
+  {
    "date": "2027-01-01",
    "kind": "data",
    "headline": "Brent settles up 7.1% to start the year as a tanker is hit in Hormuz and a drone strike kills a seafarer",

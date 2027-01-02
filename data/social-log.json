@@ -3649,6 +3649,40 @@
     "at": "2027-01-01T10:47:24.939Z",
     "media": "daily-board"
    }
+  },
+  "2026-12-31-chart-chokepoints-weekly": {
+   "x": {
+    "id": "2139072232089333925",
+    "at": "2027-01-01T18:52:17.048Z",
+    "media": "chart"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n62ulua5jp2k",
+    "cid": "bafyreids7sqjeil24tczrjnvfcdhkj7xiny4hxsxwg77mkuqlk3xkxtzbi",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n62ulua5jp2k",
+     "cid": "bafyreids7sqjeil24tczrjnvfcdhkj7xiny4hxsxwg77mkuqlk3xkxtzbi"
+    },
+    "at": "2027-01-01T18:52:18.699Z",
+    "media": "chart"
+   }
+  },
+  "2027-01-01-digest": {
+   "x": {
+    "id": "2139311870532055375",
+    "at": "2027-01-02T10:44:31.302Z",
+    "media": "daily-board"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n64jslxphv2k",
+    "cid": "bafyreic3fwharkuvrhaig5ddbiopqitl3pmsstsdwbbsbqe2p76dsi5ps4",
+    "root": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n64jslxphv2k",
+     "cid": "bafyreic3fwharkuvrhaig5ddbiopqitl3pmsstsdwbbsbqe2p76dsi5ps4"
+    },
+    "at": "2027-01-02T10:44:33.257Z",
+    "media": "daily-board"
+   }
   }
  }
 }

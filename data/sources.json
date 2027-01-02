@@ -1,5 +1,5 @@
 {
- "updated": "2026-10-01",
+ "updated": "2026-12-01",
  "note": "Trusted-source registry. Changed only through the monthly source review (agent/SOURCE_REVIEW.md), via pull request.",
  "sources": [
   {
@@ -18,7 +18,7 @@
    ],
    "notes": "Daily chokepoint transit counts from AIS; the map's live feed.",
    "added": "2026-09-30",
-   "last_reviewed": "2026-10-01"
+   "last_reviewed": "2026-12-01"
   },
   {
    "id": "kpler",
@@ -37,7 +37,7 @@
    ],
    "notes": "Commercial ship-tracking; usually cited via Reuters/Bloomberg. State crude-only vs total liquids. Sixth Street made a >$1B minority growth-equity investment (June 2026, ~$3.7-4B valuation); Five Arrows exited; Kpler management retains majority control.",
    "added": "2026-09-30",
-   "last_reviewed": "2026-10-01"
+   "last_reviewed": "2026-12-01"
   },
   {
    "id": "vortexa",
@@ -134,7 +134,7 @@
    ],
    "notes": "Open infrastructure trackers (CC BY 4.0). Figures can lag operator announcements; note the tracker's update date.",
    "added": "2026-09-30",
-   "last_reviewed": "2026-10-01"
+   "last_reviewed": "2026-12-01"
   },
   {
    "id": "iea",
@@ -155,7 +155,7 @@
    ],
    "notes": "Oil and Gas Market Reports, published monthly on schedule. US officials have publicly pressured IEA over its energy-transition forecasts (2026); this is a political dispute over forward-looking analysis, not a factual or editorial-independence finding, and doesn't affect the fixed historical baseline figures the map cites from IEA. Note: iea.org blocks automated fetches (403) for this project's tools; that's an access quirk, not evidence it stopped publishing.",
    "added": "2026-09-30",
-   "last_reviewed": "2026-10-01"
+   "last_reviewed": "2026-12-01"
   },
   {
    "id": "eia",
@@ -177,7 +177,7 @@
    "affiliation": "US government",
    "notes": "Statistics agency of a party to the conflict: verifiable statistics are fine; conflict-period estimates need independent verification.",
    "added": "2026-09-30",
-   "last_reviewed": "2026-10-01"
+   "last_reviewed": "2026-12-01"
   },
   {
    "id": "ec-oil-bulletin",
@@ -195,7 +195,7 @@
    ],
    "notes": "EU member-state pump prices.",
    "added": "2026-09-30",
-   "last_reviewed": "2026-10-01"
+   "last_reviewed": "2026-12-01"
   },
   {
    "id": "uk-desnz",
@@ -213,7 +213,7 @@
    ],
    "notes": "UK pump prices.",
    "added": "2026-09-30",
-   "last_reviewed": "2026-10-01"
+   "last_reviewed": "2026-12-01"
   },
   {
    "id": "ecb",
@@ -231,7 +231,7 @@
    ],
    "notes": "FX for converting pump prices.",
    "added": "2026-09-30",
-   "last_reviewed": "2026-10-01"
+   "last_reviewed": "2026-12-01"
   },
   {
    "id": "fred",
@@ -297,7 +297,7 @@
    ],
    "notes": "Brent settlements (usually cited via Reuters/Bloomberg).",
    "added": "2026-09-30",
-   "last_reviewed": "2026-10-01"
+   "last_reviewed": "2026-12-01"
   },
   {
    "id": "cme",
@@ -452,7 +452,7 @@
    ],
    "notes": "",
    "added": "2026-09-30",
-   "last_reviewed": null
+   "last_reviewed": "2026-12-01"
   },
   {
    "id": "pbs",
@@ -467,7 +467,7 @@
    ],
    "notes": "",
    "added": "2026-09-30",
-   "last_reviewed": "2026-10-01"
+   "last_reviewed": "2026-12-01"
   },
   {
    "id": "opb",
@@ -482,7 +482,7 @@
    ],
    "notes": "Usually syndicating NPR/AP stories; cite the original where possible.",
    "added": "2026-09-30",
-   "last_reviewed": "2026-10-01"
+   "last_reviewed": "2026-12-01"
   },
   {
    "id": "nbc-news",
@@ -543,7 +543,7 @@
    ],
    "notes": "Corroborate before relying on it.",
    "added": "2026-09-30",
-   "last_reviewed": "2026-10-01"
+   "last_reviewed": "2026-12-01"
   },
   {
    "id": "rte",
@@ -556,9 +556,9 @@
    "covers": [
     "news"
    ],
-   "notes": "Irish public broadcaster.",
+   "notes": "Irish public broadcaster. Since the Oct 2026 review: a new government funding cut (reported inconsistently as €11–20M, on top of the existing €725M multi-year deal), attributed by the minister to \"slow reform progress\"; an internal pay/payments controversy (May 2026); and Irish Times reporting (Nov 12, 2026) that RTÉ overrode the media regulator Coimisiún na Meán on its remit. This is governance and funding friction with its government funder and regulator, not a finding against its hard-news reporting — flagging for continued monitoring, not a downgrade.",
    "added": "2026-09-30",
-   "last_reviewed": "2026-10-01"
+   "last_reviewed": "2026-12-01"
   },
   {
    "id": "euronews",
@@ -782,7 +782,7 @@
    ],
    "notes": "Not yet reviewed.",
    "added": "2026-09-30",
-   "last_reviewed": null
+   "last_reviewed": "2026-12-01"
   },
   {
    "id": "cdm",
@@ -875,7 +875,7 @@
    ],
    "notes": "",
    "added": "2026-09-30",
-   "last_reviewed": "2026-10-01"
+   "last_reviewed": "2026-12-01"
   },
   {
    "id": "rigzone",
@@ -981,7 +981,7 @@
    ],
    "notes": "Trade press on hydrocarbon processing and refining. Tiered paywall: a handful of free technical articles a month, then a paid \"Full Data Access\" plan for the archive — similar to Upstream's model.",
    "added": "2026-09-30",
-   "last_reviewed": "2026-10-01"
+   "last_reviewed": "2026-12-01"
   },
   {
    "id": "pipeline-journal",
@@ -996,7 +996,7 @@
    ],
    "notes": "",
    "added": "2026-09-30",
-   "last_reviewed": null
+   "last_reviewed": "2026-12-01"
   },
   {
    "id": "global-lng-hub",
@@ -1133,7 +1133,7 @@
    ],
    "notes": "Advocacy organisation; attribute analysis, never the sole source for a fact.",
    "added": "2026-09-30",
-   "last_reviewed": "2026-10-01"
+   "last_reviewed": "2026-12-01"
   },
   {
    "id": "aramco",
@@ -1151,7 +1151,7 @@
    ],
    "notes": "Governing for its own capacity figures. Aramco's claimed spare/maximum sustained capacity (~1.5 mb/d spare, 12 mb/d max) is disputed by industry sources, who estimate spare capacity closer to ~1 mb/d; corroborate any surge-capacity claim independently. Nameplate/asset capacity figures for specific facilities are not in question.",
    "added": "2026-09-30",
-   "last_reviewed": "2026-10-01"
+   "last_reviewed": "2026-12-01"
   },
   {
    "id": "qatarenergy",
@@ -1169,7 +1169,7 @@
    ],
    "notes": "Governing for its own capacity figures. The Washington Post (12 Jun 2026, citing Western intelligence officials) alleged secret Qatar-Iran talks to protect the Ras Laffan complex in exchange for halting gas production; Qatar's government denied this the same day. Unresolved and not corroborated by a second independent source — treat QatarEnergy's stated rationale for operational or force-majeure decisions as an attributed claim needing independent corroboration, separate from its asset-capacity figures (which remain governing).",
    "added": "2026-09-30",
-   "last_reviewed": "2026-10-01"
+   "last_reviewed": "2026-12-01"
   },
   {
    "id": "adnoc",
@@ -1187,7 +1187,7 @@
    ],
    "notes": "Governing for its own capacity figures. A Global Witness investigation (reported independently, including by the BBC) found ADNOC's CEO used his COP28 presidency (2023) to pursue ~$100B in oil/gas deals — a conflict-of-interest finding about lobbying conduct, not about the accuracy of ADNOC's asset-capacity figures.",
    "added": "2026-09-30",
-   "last_reviewed": "2026-10-01"
+   "last_reviewed": "2026-12-01"
   },
   {
    "id": "cheniere",
@@ -1205,7 +1205,7 @@
    ],
    "notes": "Governing for its own capacity figures.",
    "added": "2026-09-30",
-   "last_reviewed": "2026-10-01"
+   "last_reviewed": "2026-12-01"
   },
   {
    "id": "cpc",
@@ -1467,7 +1467,7 @@
    "affiliation": "Independent Russian outlet (Russia designates it \"foreign agent\"/\"undesirable\")",
    "notes": "Independent of the Russian state; based in Riga since 2014 specifically to operate outside Russian government control. Reader-crowdfunded and grant-funded; broke the Ivan Golunov fabricated-drug-charge story. Candidate rather than trusted: Proekt (an independent outlet) criticized Meduza in Dec 2022 for running unverified claims from unnamed officials, and no published corrections policy was found.",
    "added": "2026-10-01",
-   "last_reviewed": "2026-10-01"
+   "last_reviewed": "2026-12-01"
   },
   {
    "id": "sanaa-center",
@@ -1500,6 +1500,850 @@
    "notes": "Gulf business news; transparently owned by London Stock Exchange Group (via its Refinitiv acquisition), with no Gulf-state ownership stake, unlike other Gulf outlets already in this registry. Candidate rather than trusted: no explicit editorial-standards or corrections policy was found on the site.",
    "added": "2026-10-01",
    "last_reviewed": "2026-10-01"
+  },
+  {
+   "id": "maritime-executive",
+   "name": "The Maritime Executive",
+   "domains": [
+    "maritime-executive.com"
+   ],
+   "type": "trade-press",
+   "status": "use-with-care",
+   "covers": [
+    "shipping",
+    "markets"
+   ],
+   "notes": "Florida-based maritime trade magazine, founded 1997. No published corrections policy found; standard ad/sponsor-supported trade-press model.",
+   "added": "2026-12-01",
+   "last_reviewed": "2026-12-01"
+  },
+  {
+   "id": "baird-maritime",
+   "name": "Baird Maritime",
+   "domains": [
+    "bairdmaritime.com"
+   ],
+   "type": "trade-press",
+   "status": "use-with-care",
+   "covers": [
+    "shipping"
+   ],
+   "notes": "Owned by Baird Publications Pty Ltd (Melbourne, Australia), founded 1978. No independent credibility audit or corrections policy found.",
+   "added": "2026-12-01",
+   "last_reviewed": "2026-12-01"
+  },
+  {
+   "id": "cyprus-shipping-news",
+   "name": "Cyprus Shipping News",
+   "domains": [
+    "cyprusshippingnews.com"
+   ],
+   "type": "trade-press",
+   "status": "candidate",
+   "covers": [
+    "shipping"
+   ],
+   "notes": "Run by a small Cyprus PR/media firm (CSN Media & PR Cy Ltd); no independent ownership or editorial-standards disclosure found beyond its contact page. Already cited once by the map before this review; see Open questions.",
+   "added": "2026-12-01",
+   "last_reviewed": "2026-12-01"
+  },
+  {
+   "id": "mees",
+   "name": "Middle East Economic Survey (MEES)",
+   "domains": [
+    "mees.com"
+   ],
+   "type": "trade-press",
+   "status": "use-with-care",
+   "covers": [
+    "markets",
+    "prices"
+   ],
+   "notes": "Private Cyprus-registered publisher (Middle East Petroleum and Economic Publications), operating since 1957; widely cited by governments and the EIA per its own claims. No public ownership disclosure found.",
+   "added": "2026-12-01",
+   "last_reviewed": "2026-12-01"
+  },
+  {
+   "id": "egypt-oil-gas",
+   "name": "Egypt Oil & Gas",
+   "domains": [
+    "egyptoil-gas.com"
+   ],
+   "type": "trade-press",
+   "status": "use-with-care",
+   "covers": [
+    "markets",
+    "assets"
+   ],
+   "notes": "Egyptian energy trade monthly, ~14 years running. Its site has shown unrelated gambling-site links mixed into body copy in two consecutive reviews (Nov and Dec 2026) — a possible ongoing ad-tech/spam compromise, not confirmed as an editorial issue, but corroborate. The map’s existing East-West pipeline status citation to this domain should get a second source; see Open questions.",
+   "added": "2026-12-01",
+   "last_reviewed": "2026-12-01"
+  },
+  {
+   "id": "meed",
+   "name": "MEED",
+   "domains": [
+    "meed.com"
+   ],
+   "type": "trade-press",
+   "status": "use-with-care",
+   "covers": [
+    "markets",
+    "assets"
+   ],
+   "affiliation": "Dubai/UAE-based",
+   "notes": "Published by MEED Media FZ LLC. Corroborate claims about the UAE and Gulf states, the same treatment already applied to The National, Gulf News and Khaleej Times.",
+   "added": "2026-12-01",
+   "last_reviewed": "2026-12-01"
+  },
+  {
+   "id": "gmk-center",
+   "name": "GMK Center",
+   "domains": [
+    "gmk.center"
+   ],
+   "type": "trade-press",
+   "status": "use-with-care",
+   "covers": [
+    "markets",
+    "assets",
+    "flows"
+   ],
+   "affiliation": "Ukrainian outlet",
+   "notes": "Ukrainian metallurgy/energy industry-analytics portal. Ukraine is a party to the conflicts on this map; no funding disclosure found. Corroborate.",
+   "added": "2026-12-01",
+   "last_reviewed": "2026-12-01"
+  },
+  {
+   "id": "industrial-info-resources",
+   "name": "Industrial Info Resources",
+   "domains": [
+    "industrialinfo.com"
+   ],
+   "type": "company",
+   "status": "use-with-care",
+   "covers": [
+    "assets",
+    "flows"
+   ],
+   "notes": "Private US industrial/energy market-intelligence firm. No ownership or parent-company disclosure found.",
+   "added": "2026-12-01",
+   "last_reviewed": "2026-12-01"
+  },
+  {
+   "id": "mansfield-energy",
+   "name": "Mansfield Energy",
+   "domains": [
+    "mansfield.energy"
+   ],
+   "type": "company",
+   "status": "use-with-care",
+   "covers": [
+    "prices",
+    "flows"
+   ],
+   "notes": "Private, family-owned US fuel distributor/marketer (Mansfield Oil Co., est. 1957). A self-interested source for its own operations and pricing only.",
+   "added": "2026-12-01",
+   "last_reviewed": "2026-12-01"
+  },
+  {
+   "id": "knpc",
+   "name": "Kuwait National Petroleum Company",
+   "domains": [
+    "knpc.com"
+   ],
+   "type": "company",
+   "status": "trusted",
+   "covers": [
+    "assets"
+   ],
+   "governs": [
+    "asset-capacity"
+   ],
+   "affiliation": "Kuwait state-owned",
+   "notes": "Wholly state-owned subsidiary of Kuwait Petroleum Corporation. Governing for its own capacity figures, the same basis as Aramco, QatarEnergy, ADNOC and Cheniere.",
+   "added": "2026-12-01",
+   "last_reviewed": "2026-12-01"
+  },
+  {
+   "id": "bsee",
+   "name": "US Bureau of Safety and Environmental Enforcement",
+   "domains": [
+    "bsee.gov"
+   ],
+   "type": "government-agency",
+   "status": "use-with-care",
+   "covers": [
+    "assets",
+    "flows"
+   ],
+   "affiliation": "US government",
+   "notes": "Offshore-safety and environmental regulator under the Dept. of the Interior; fine for its regulatory/safety data. The US is a party to the conflicts on this map, so corroborate anything touching conflict-period claims rather than the regulator's routine data.",
+   "added": "2026-12-01",
+   "last_reviewed": "2026-12-01"
+  },
+  {
+   "id": "rferl",
+   "name": "Radio Free Europe/Radio Liberty",
+   "domains": [
+    "rferl.org"
+   ],
+   "type": "media",
+   "status": "use-with-care",
+   "covers": [
+    "news",
+    "conflict"
+   ],
+   "affiliation": "US-government funded (USAGM)",
+   "notes": "Statutory editorial firewall from its government funder, but under active political and funding strain in 2025–26 (congressionally approved funds withheld; the EU stepped in with emergency funding). Corroborate.",
+   "added": "2026-12-01",
+   "last_reviewed": "2026-12-01"
+  },
+  {
+   "id": "ewn",
+   "name": "Eyewitness News",
+   "domains": [
+    "ewn.co.za"
+   ],
+   "type": "media",
+   "status": "use-with-care",
+   "covers": [
+    "news"
+   ],
+   "notes": "South African news service owned by Primedia. No independent corrections-policy or credibility audit found.",
+   "added": "2026-12-01",
+   "last_reviewed": "2026-12-01"
+  },
+  {
+   "id": "turkiye-today",
+   "name": "Türkiye Today",
+   "domains": [
+    "turkiyetoday.com"
+   ],
+   "type": "media",
+   "status": "use-with-care",
+   "covers": [
+    "news"
+   ],
+   "affiliation": "Turkey-based, pro-government-leaning",
+   "notes": "Owned by İhlas Holding (also owns Türkiye newspaper and TGRT Haber). Media Bias/Fact Check rates it right-center with favorable coverage of the Erdoğan government.",
+   "added": "2026-12-01",
+   "last_reviewed": "2026-12-01"
+  },
+  {
+   "id": "the-edge-malaysia",
+   "name": "The Edge Malaysia",
+   "domains": [
+    "theedgemalaysia.com"
+   ],
+   "type": "trade-press",
+   "status": "use-with-care",
+   "covers": [
+    "news",
+    "markets"
+   ],
+   "notes": "Malaysia's leading business weekly (The Edge Communications Sdn Bhd). The government suspended its print titles for three months in 2015 in an action widely seen as politically motivated at the time, since resolved — noted for the press-freedom history.",
+   "added": "2026-12-01",
+   "last_reviewed": "2026-12-01"
+  },
+  {
+   "id": "bol-news",
+   "name": "BOL News",
+   "domains": [
+    "bolnews.com"
+   ],
+   "type": "media",
+   "status": "use-with-care",
+   "covers": [
+    "news"
+   ],
+   "affiliation": "Pakistan-based",
+   "notes": "Linked to Axact, whose CEO faced a Pakistani federal fraud investigation (a fake-degree scheme); PEMRA revoked its broadcast licence in 2017 over a denied security clearance, before it resumed broadcasting under new investment (reportedly ARY-linked). Corroborate independently; never a sole source.",
+   "added": "2026-12-01",
+   "last_reviewed": "2026-12-01"
+  },
+  {
+   "id": "the-print",
+   "name": "ThePrint",
+   "domains": [
+    "theprint.in"
+   ],
+   "type": "media",
+   "status": "use-with-care",
+   "covers": [
+    "news"
+   ],
+   "notes": "India-based digital outlet founded by journalist Shekhar Gupta, partly backed by the nonprofit Independent and Public-Spirited Media Foundation. No independent credibility audit found.",
+   "added": "2026-12-01",
+   "last_reviewed": "2026-12-01"
+  },
+  {
+   "id": "business-today-in",
+   "name": "Business Today",
+   "domains": [
+    "businesstoday.in"
+   ],
+   "type": "trade-press",
+   "status": "use-with-care",
+   "covers": [
+    "markets",
+    "news"
+   ],
+   "notes": "Published by Living Media India Ltd (India Today Group), a large reputable Indian media house. No independent credibility audit found.",
+   "added": "2026-12-01",
+   "last_reviewed": "2026-12-01"
+  },
+  {
+   "id": "kurdistan-24",
+   "name": "Kurdistan 24",
+   "domains": [
+    "kurdistan24.net"
+   ],
+   "type": "media",
+   "status": "use-with-care",
+   "covers": [
+    "news",
+    "conflict"
+   ],
+   "affiliation": "KDP/Barzani-family linked (Kurdistan Region of Iraq)",
+   "notes": "Independent descriptions (incl. the Middle East Institute) tie its financing to the KDP and Kurdistan PM Masrour Barzani; formal ownership is contested across sources. Treat as a party-linked outlet: corroborate, never a sole source.",
+   "added": "2026-12-01",
+   "last_reviewed": "2026-12-01"
+  },
+  {
+   "id": "rio-times",
+   "name": "The Rio Times",
+   "domains": [
+    "riotimesonline.com"
+   ],
+   "type": "media",
+   "status": "candidate",
+   "covers": [
+    "news"
+   ],
+   "notes": "Individually owned (bought in 2019 by a Swiss national). Self-describes independence from parties, governments and advertisers, but that is unverified and no independent rating was found.",
+   "added": "2026-12-01",
+   "last_reviewed": "2026-12-01"
+  },
+  {
+   "id": "propakistani",
+   "name": "ProPakistani",
+   "domains": [
+    "propakistani.pk"
+   ],
+   "type": "media",
+   "status": "use-with-care",
+   "covers": [
+    "news"
+   ],
+   "notes": "Privately funded (outside investment since 2019); self-described as independent. No independent credibility audit found.",
+   "added": "2026-12-01",
+   "last_reviewed": "2026-12-01"
+  },
+  {
+   "id": "wunc",
+   "name": "WUNC",
+   "domains": [
+    "wunc.org"
+   ],
+   "type": "media",
+   "status": "trusted",
+   "covers": [
+    "news"
+   ],
+   "notes": "NPR member station licensed to the University of North Carolina at Chapel Hill — the same public-broadcaster governance and transparency model as NPR and PBS, both already trusted here.",
+   "added": "2026-12-01",
+   "last_reviewed": "2026-12-01"
+  },
+  {
+   "id": "liga-net",
+   "name": "LIGA.net",
+   "domains": [
+    "news.liga.net"
+   ],
+   "type": "media",
+   "status": "use-with-care",
+   "covers": [
+    "news",
+    "conflict"
+   ],
+   "affiliation": "Ukrainian outlet",
+   "notes": "Privately held (Liga Group; reported Bondarenko-family ownership). Ukraine is a party to the conflicts on this map; corroborate battle-damage and conflict claims.",
+   "added": "2026-12-01",
+   "last_reviewed": "2026-12-01"
+  },
+  {
+   "id": "wlox",
+   "name": "WLOX",
+   "domains": [
+    "wlox.com"
+   ],
+   "type": "media",
+   "status": "trusted",
+   "covers": [
+    "news"
+   ],
+   "notes": "US local TV station (Biloxi, MS) owned by Gray Media, an ABC affiliate. Standard FCC-regulated US broadcast ownership; no credibility issues found.",
+   "added": "2026-12-01",
+   "last_reviewed": "2026-12-01"
+  },
+  {
+   "id": "sbs-korea",
+   "name": "SBS (Seoul Broadcasting System)",
+   "domains": [
+    "news.sbs.co.kr"
+   ],
+   "type": "media",
+   "status": "use-with-care",
+   "covers": [
+    "news"
+   ],
+   "notes": "South Korea's largest commercial (not public) broadcaster, linked to Taeyoung Construction; Korea's competition regulator has scrutinized its ownership concentration. No credibility finding, but limited independent verification this cycle.",
+   "added": "2026-12-01",
+   "last_reviewed": "2026-12-01"
+  },
+  {
+   "id": "internazionale",
+   "name": "Internazionale",
+   "domains": [
+    "internazionale.it"
+   ],
+   "type": "media",
+   "status": "trusted",
+   "covers": [
+    "news"
+   ],
+   "notes": "Italian weekly founded in 1993 by Giovanni De Mauro, still its editor. Funded mainly by subscriptions and newsstand sales rather than advertising — a genuinely independent funding model in a concentrated Italian media market.",
+   "added": "2026-12-01",
+   "last_reviewed": "2026-12-01"
+  },
+  {
+   "id": "ynetnews",
+   "name": "Ynetnews",
+   "domains": [
+    "ynetnews.com"
+   ],
+   "type": "media",
+   "status": "use-with-care",
+   "covers": [
+    "news",
+    "conflict"
+   ],
+   "affiliation": "Israeli outlet",
+   "notes": "English edition of Ynet, part of the Yedioth Media Group. Israel is a party to the conflicts on this map; treated the same as The Times of Israel and The Jerusalem Post, both already use-with-care here.",
+   "added": "2026-12-01",
+   "last_reviewed": "2026-12-01"
+  },
+  {
+   "id": "timeslive",
+   "name": "TimesLIVE",
+   "domains": [
+    "timeslive.co.za"
+   ],
+   "type": "media",
+   "status": "use-with-care",
+   "covers": [
+    "news"
+   ],
+   "notes": "South African outlet owned by Arena Holdings, via the Lebashe Investment Group since 2019. No state or conflict-party tie found, but no independent corrections-policy confirmation either.",
+   "added": "2026-12-01",
+   "last_reviewed": "2026-12-01"
+  },
+  {
+   "id": "bdnews24",
+   "name": "bdnews24.com",
+   "domains": [
+    "bdnews24.com"
+   ],
+   "type": "media",
+   "status": "use-with-care",
+   "covers": [
+    "news"
+   ],
+   "notes": "Bangladeshi digital outlet that has faced real external pressure (blocked by the telecom regulator in 2018; a newsroom attack in 2012) and has an unresolved investor-valuation dispute — flagging the pressure history, not a finding against its own reporting.",
+   "added": "2026-12-01",
+   "last_reviewed": "2026-12-01"
+  },
+  {
+   "id": "asharq-al-awsat",
+   "name": "Asharq Al-Awsat",
+   "domains": [
+    "english.aawsat.com"
+   ],
+   "type": "media",
+   "status": "use-with-care",
+   "covers": [
+    "news",
+    "conflict"
+   ],
+   "affiliation": "Saudi state-controlled",
+   "notes": "Published by the Saudi Research and Media Group. Per a 2026 State Media Monitor ownership profile, controlling ownership runs through Saudi National Bank funds, ultimately tied to Saudi Arabia's sovereign wealth fund. Treat like Arab News: corroborate claims about Saudi Arabia and the Gulf.",
+   "added": "2026-12-01",
+   "last_reviewed": "2026-12-01"
+  },
+  {
+   "id": "breitbart",
+   "name": "Breitbart News",
+   "domains": [
+    "breitbart.com"
+   ],
+   "type": "media",
+   "status": "avoid",
+   "covers": [
+    "news",
+    "conflict"
+   ],
+   "notes": "NewsGuard rates it “red”/untrustworthy; Media Bias/Fact Check labels it a “Questionable Source” (Low Credibility), citing propaganda and multiple false claims, including a 2020 hydroxychloroquine-COVID video that YouTube, Facebook and Twitter removed; Ad Fontes Media scores it in its “Mixed Reliability” band. Corrections have been documented as reactive and incomplete (e.g. a 2014 correction that left the false claim itself standing). The New Yorker reported undisclosed day-to-day editorial involvement by a financial backer (the Mercer family). Cited once in the map’s data (2026-10-26, a Houthi-claim story attributed to Reuters/Anadolu/AFP via Breitbart) — flagged for the owner’s call on re-sourcing that citation from the original wire.",
+   "added": "2026-12-01",
+   "last_reviewed": "2026-12-01"
+  },
+  {
+   "id": "ibtimes",
+   "name": "International Business Times",
+   "domains": [
+    "ibtimes.com"
+   ],
+   "type": "media",
+   "status": "use-with-care",
+   "covers": [
+    "news",
+    "markets"
+   ],
+   "notes": "Decent third-party reliability scores (MBFC \"Mostly Factual\", Ad Fontes ~42), but a troubled ownership history: a former owner left under a reported financial-fraud probe, and a 2014 investigation raised independence questions tied to a religious movement’s influence. Corroborate.",
+   "added": "2026-12-01",
+   "last_reviewed": "2026-12-01"
+  },
+  {
+   "id": "financefeeds",
+   "name": "FinanceFeeds",
+   "domains": [
+    "financefeeds.com"
+   ],
+   "type": "trade-press",
+   "status": "use-with-care",
+   "covers": [
+    "markets",
+    "prices"
+   ],
+   "notes": "Niche fintech/forex trade publication. No independent credibility rating or published corrections policy found.",
+   "added": "2026-12-01",
+   "last_reviewed": "2026-12-01"
+  },
+  {
+   "id": "whalesbook",
+   "name": "Whalesbook",
+   "domains": [
+    "whalesbook.com"
+   ],
+   "type": "aggregator",
+   "status": "use-with-care",
+   "covers": [
+    "markets",
+    "prices"
+   ],
+   "notes": "Indian retail-investor platform aggregating exchange filings and brokerage commentary. Not an audited newsroom; no visible ownership or named editorial staff.",
+   "added": "2026-12-01",
+   "last_reviewed": "2026-12-01"
+  },
+  {
+   "id": "tradingkey",
+   "name": "TradingKey",
+   "domains": [
+    "tradingkey.com"
+   ],
+   "type": "trade-press",
+   "status": "use-with-care",
+   "covers": [
+    "markets",
+    "prices"
+   ],
+   "notes": "Singapore-based markets-content site, founded 2023. No ownership/parent disclosure or independent rating found.",
+   "added": "2026-12-01",
+   "last_reviewed": "2026-12-01"
+  },
+  {
+   "id": "aol",
+   "name": "AOL",
+   "domains": [
+    "aol.com"
+   ],
+   "type": "aggregator",
+   "status": "use-with-care",
+   "covers": [
+    "news"
+   ],
+   "notes": "News portal that republishes syndicated wire content (AP and others). Cite the original wire rather than AOL where possible.",
+   "added": "2026-12-01",
+   "last_reviewed": "2026-12-01"
+  },
+  {
+   "id": "us-treasury",
+   "name": "US Department of the Treasury",
+   "domains": [
+    "home.treasury.gov"
+   ],
+   "type": "government-agency",
+   "status": "use-with-care",
+   "covers": [
+    "markets",
+    "prices",
+    "policy"
+   ],
+   "affiliation": "US government",
+   "notes": "Official primary source for its own actions and data (e.g. sanctions designations); verifiable actions are fine, but the US is a party to the conflicts on this map, so claims beyond its own official data need independent corroboration.",
+   "added": "2026-12-01",
+   "last_reviewed": "2026-12-01"
+  },
+  {
+   "id": "investing-com",
+   "name": "Investing.com",
+   "domains": [
+    "investing.com",
+    "uk.investing.com"
+   ],
+   "type": "aggregator",
+   "status": "use-with-care",
+   "covers": [
+    "markets",
+    "prices"
+   ],
+   "notes": "Operated by Fusion Media Limited. Media Bias/Fact Check rates its factual reporting only \"Mixed,\" citing unclear ownership transparency and a documented failed fact-check. Cite settlements as reported by Reuters/Bloomberg where possible.",
+   "added": "2026-12-01",
+   "last_reviewed": "2026-12-01"
+  },
+  {
+   "id": "kayrros",
+   "name": "Kayrros",
+   "domains": [
+    "kayrros.com"
+   ],
+   "type": "tracker",
+   "status": "trusted",
+   "covers": [
+    "flows",
+    "assets"
+   ],
+   "notes": "French satellite-geoanalytics firm (methane/carbon/energy monitoring). Its data is used by UNEP's International Methane Emissions Observatory and referenced by the IEA.",
+   "added": "2026-12-01",
+   "last_reviewed": "2026-12-01"
+  },
+  {
+   "id": "oxy",
+   "name": "Occidental Petroleum",
+   "domains": [
+    "oxy.com"
+   ],
+   "type": "company",
+   "status": "trusted",
+   "covers": [
+    "assets",
+    "prices"
+   ],
+   "governs": [
+    "asset-capacity"
+   ],
+   "notes": "US oil company; governing for its own capacity figures, the same basis as Cheniere.",
+   "added": "2026-12-01",
+   "last_reviewed": "2026-12-01"
+  },
+  {
+   "id": "hydro",
+   "name": "Norsk Hydro",
+   "domains": [
+    "hydro.com"
+   ],
+   "type": "company",
+   "status": "trusted",
+   "covers": [
+    "assets"
+   ],
+   "governs": [
+    "asset-capacity"
+   ],
+   "notes": "Norwegian aluminum/renewable-energy company (Norway isn't a party to these conflicts; ~34% state-owned via Norway's Ministry of Trade, Industry and Fisheries). Governing for its own capacity figures.",
+   "added": "2026-12-01",
+   "last_reviewed": "2026-12-01"
+  },
+  {
+   "id": "upstox",
+   "name": "Upstox",
+   "domains": [
+    "upstox.com"
+   ],
+   "type": "company",
+   "status": "use-with-care",
+   "covers": [
+    "markets"
+   ],
+   "notes": "Indian retail stock brokerage; cited content comes from its own \"Market Talk\" commentary/blog section, not an independent newsroom.",
+   "added": "2026-12-01",
+   "last_reviewed": "2026-12-01"
+  },
+  {
+   "id": "anewz",
+   "name": "AnewZ",
+   "domains": [
+    "anewz.tv"
+   ],
+   "type": "media",
+   "status": "use-with-care",
+   "covers": [
+    "news",
+    "conflict"
+   ],
+   "affiliation": "Azerbaijan state-adjacent",
+   "notes": "Azerbaijani English-language channel (launched 2024) run by a company whose executive director is a former deputy chairman of Azerbaijan's state broadcaster AzTV; independent outlets (OC Media, Mikroskop Media) describe it as state-funded and consistently pro-government. Corroborate; don't rely on it alone.",
+   "added": "2026-12-01",
+   "last_reviewed": "2026-12-01"
+  },
+  {
+   "id": "global-banking-finance",
+   "name": "Global Banking & Finance Review",
+   "domains": [
+    "globalbankingandfinance.com"
+   ],
+   "type": "trade-press",
+   "status": "use-with-care",
+   "covers": [
+    "markets",
+    "news"
+   ],
+   "notes": "UK finance trade magazine (GBAF Publications Ltd); its own ethics page acknowledges it doesn't verify every claim for its revenue-generating awards program — a conflict-of-interest flag for award coverage specifically.",
+   "added": "2026-12-01",
+   "last_reviewed": "2026-12-01"
+  },
+  {
+   "id": "spaziocrypto",
+   "name": "Spaziocrypto",
+   "domains": [
+    "en.spaziocrypto.com"
+   ],
+   "type": "trade-press",
+   "status": "use-with-care",
+   "covers": [
+    "markets"
+   ],
+   "notes": "Small Italian crypto/Web3 outlet. Self-described editorial-verification policy only; no independent rating found.",
+   "added": "2026-12-01",
+   "last_reviewed": "2026-12-01"
+  },
+  {
+   "id": "tasnim",
+   "name": "Tasnim News Agency",
+   "domains": [
+    "tasnimnews.ir"
+   ],
+   "type": "media",
+   "status": "use-with-care",
+   "covers": [
+    "news",
+    "conflict"
+   ],
+   "affiliation": "IRGC/Iranian state",
+   "notes": "Described by the Middle East Institute as run by the IRGC despite claiming independence; the EU and US sanctioned it in 2023 over human-rights violations in Iran. Already correctly used once in the map’s data as an explicitly attributed, `unverified` IRGC statement — that is the only acceptable use under the source policy; never a source for an independent fact.",
+   "added": "2026-12-01",
+   "last_reviewed": "2026-12-01"
+  },
+  {
+   "id": "ntd",
+   "name": "NTD (New Tang Dynasty Television)",
+   "domains": [
+    "ntd.com"
+   ],
+   "type": "media",
+   "status": "use-with-care",
+   "covers": [
+    "news"
+   ],
+   "notes": "Multilingual broadcaster founded by Falun Gong adherents, part of Epoch Media Group. Media Bias/Fact Check gives it a low-credibility rating, and other Epoch Media properties have a documented record of promoting misinformation (QAnon, anti-vaccine claims, 2020 election-fraud claims). The map’s one citation is itself Reuters content republished via NTD (“Reuters, via NTD”) — cite Reuters directly going forward.",
+   "added": "2026-12-01",
+   "last_reviewed": "2026-12-01"
+  },
+  {
+   "id": "lseg",
+   "name": "LSEG Data & Analytics",
+   "domains": [
+    "lseg.com"
+   ],
+   "type": "tracker",
+   "status": "candidate",
+   "covers": [
+    "flows",
+    "shipping"
+   ],
+   "affiliation": "Thomson Reuters Corp. (parent of Reuters News) holds an economic/voting stake in LSEG",
+   "notes": "Reuters and Bloomberg-adjacent reporting already cites LSEG/Refinitiv Eikon ship-tracking data directly. Flagged conflict: Thomson Reuters Corp. received LSEG shares when it sold Refinitiv into LSEG in 2021 and still held an equity stake per its SEC 40-F filings — Reuters' own corporate parent has a stake in a data source Reuters journalists cite. Candidate pending more independent track record given that tie.",
+   "added": "2026-12-01",
+   "last_reviewed": "2026-12-01"
+  },
+  {
+   "id": "acled",
+   "name": "ACLED (Armed Conflict Location & Event Data Project)",
+   "domains": [
+    "acleddata.com"
+   ],
+   "type": "nonprofit",
+   "status": "trusted",
+   "covers": [
+    "conflict"
+   ],
+   "affiliation": "Partial US government funding (State Department Bureau of Conflict and Stabilization Operations, among multiple other government and foundation donors)",
+   "notes": "Academic/nonprofit conflict-event database (University of Sussex-hosted). Publishes dedicated Yemen/Red Sea coverage with the Sana’a Center and the Yemen Data Project as local partners; relied on by the UN, World Bank and major outlets as a neutral event-count reference.",
+   "added": "2026-12-01",
+   "last_reviewed": "2026-12-01"
+  },
+  {
+   "id": "uani-tanker-tracker",
+   "name": "UANI Tanker Tracker",
+   "domains": [
+    "unitedagainstnucleariran.com"
+   ],
+   "type": "tracker",
+   "status": "candidate",
+   "covers": [
+    "shipping",
+    "flows",
+    "conflict"
+   ],
+   "affiliation": "US anti-Iran advocacy nonprofit (self-described mission to combat the Islamic Republic of Iran)",
+   "notes": "Reuters has directly cited and quoted UANI’s satellite/AIS tanker-tracking data in several 2026 Iran-sanctions stories, but its explicit advocacy mission against Iran — a party to these conflicts — is a material conflict of interest. Cross-check its figures against a non-advocacy tracker (Kpler, TankerTrackers.com, Windward) before using.",
+   "added": "2026-12-01",
+   "last_reviewed": "2026-12-01"
+  },
+  {
+   "id": "istories",
+   "name": "iStories",
+   "domains": [
+    "istories.media"
+   ],
+   "type": "nonprofit-investigative",
+   "status": "trusted",
+   "covers": [
+    "accountability",
+    "conflict"
+   ],
+   "affiliation": "Independent Russian outlet in exile (Russia designates it \"foreign agent\")",
+   "notes": "Founded 2020 by ex-Novaya Gazeta journalists; an OCCRP member center and ICIJ partner. Funded by reader donations and grants, no advertising; its editor-in-chief was stripped of Russian citizenship (Jan 2026) — evidence of being targeted by, not controlled by, the Russian state. The Moscow Times (already trusted here) has covered its reporting as a peer outlet.",
+   "added": "2026-12-01",
+   "last_reviewed": "2026-12-01"
+  },
+  {
+   "id": "cnn",
+   "name": "CNN",
+   "domains": [
+    "cnn.com",
+    "edition.cnn.com"
+   ],
+   "type": "media",
+   "status": "trusted",
+   "covers": [
+    "news",
+    "conflict",
+    "markets"
+   ],
+   "notes": "Major US TV/digital news network. As of late 2026, part of Paramount Skydance following its ~$81B acquisition of Warner Bros. Discovery; a new \"News Editorial Independence Board\" was mandated under a state-AG merger settlement — worth watching, not yet a finding either way.",
+   "added": "2026-12-01",
+   "last_reviewed": "2026-12-01"
   }
  ]
 }

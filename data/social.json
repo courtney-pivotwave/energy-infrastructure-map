@@ -3607,6 +3607,22 @@
    "reply_to": null
   },
   {
+   "id": "2026-12-30-correction-al-tarf-tanker-oman",
+   "created": "2026-12-30",
+   "type": "correction",
+   "text": "Correction: the two Indian crew reported missing after the Dec 24 strike on tanker Al Tarf off Oman have since died, the IMO says (earlier reports said missing).",
+   "url": "https://strategicenergymap.org/chokepoints/strait-of-hormuz/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "MaritimeSecurity",
+    "Tankers"
+   ],
+   "reply_to": "2026-12-27-event-al-tarf-tanker-oman"
+  },
+  {
    "id": "2026-12-31-digest",
    "created": "2026-12-31",
    "type": "digest",

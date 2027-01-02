@@ -370,8 +370,8 @@
   {
    "id": "2026-12-24-al-tarf-tanker-oman-crew-missing",
    "date": "2026-12-24",
-   "title": "Tanker MT Al Tarf struck off Oman's Shinas; 2 of 13 Indian crew missing",
-   "summary": "A projectile of unknown origin struck the Nicaragua-flagged tanker MT Al Tarf (UKMTO later said the impact was sustained by a tug alongside it) at anchor off Shinas, Oman, on Dec 24. India's shipping ministry and its embassy in Muscat said 8 of the vessel's 13 Indian crew were evacuated ashore, 3 were injured and hospitalized in Sohar and Shinas, and 2 remain missing, with Oman's Coast Guard searching for them (confirmed: Indian government statements via AFP, Al Jazeera, Times of Oman). Iran's IRGC navy separately claimed three tankers hit naval mines on unauthorized Hormuz routes the same day; AFP said industry sources and experts instead attribute the wave of strikes to drones and missiles (unverified).",
+   "title": "Tanker MT Al Tarf struck off Oman's Shinas; IMO confirms 2 of 13 Indian crew dead",
+   "summary": "A projectile of unknown origin struck the Nicaragua-flagged tanker MT Al Tarf (UKMTO later said the impact was sustained by a tug alongside it) at anchor off Shinas, Oman, on Dec 24. India's shipping ministry and its embassy in Muscat initially said 8 of the vessel's 13 Indian crew were evacuated ashore, 3 were injured and hospitalized in Sohar and Shinas, and 2 were missing, with Oman's Coast Guard searching for them. The International Maritime Organization has since confirmed the 2 missing seafarers died (confirmed: IMO figures reported by Marine Insight and gCaptain, Dec 27-28), updating the earlier missing-persons reports from India's government (via AFP, Al Jazeera, Times of Oman). The IMO put the region's confirmed maritime incidents at 184 and seafarer deaths at 32 since the war began, as of Dec 26. Iran's IRGC navy separately claimed three tankers hit naval mines on unauthorized Hormuz routes the same day; AFP said industry sources and experts instead attribute the wave of strikes to drones and missiles (unverified).",
    "category": "shipping",
    "severity": "medium",
    "coords": [
@@ -397,6 +397,16 @@
      "name": "Times of Oman — Two Indian crew members missing after vessel incident near Shinas",
      "url": "https://timesofoman.com/article/180790-two-indian-crew-members-missing-after-vessel-incident-near-shinas",
      "date": "2026-12-24"
+    },
+    {
+     "name": "Marine Insight — Al Tarf tanker: two seafarers dead, three injured off Oman (IMO)",
+     "url": "https://www.marineinsight.com/al-tarf-tanker-two-seafarers-dead-oman/",
+     "date": "2026-12-28"
+    },
+    {
+     "name": "gCaptain — Deadly Christmas attacks on shipping push Gulf maritime crisis past 250 incidents",
+     "url": "https://gcaptain.com/deadly-christmas-attacks-on-shipping-push-gulf-maritime-crisis-past-250-incidents/",
+     "date": "2026-12-27"
     }
    ]
   },

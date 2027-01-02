@@ -3159,6 +3159,22 @@
    "reply_to": null
   },
   {
+   "id": "2026-12-19-correction-lilac-missing",
+   "created": "2026-12-19",
+   "type": "correction",
+   "text": "Correction: reports on the Dec 16 Djibouti attack on the tanker Lilac differ. UKMTO's update says 4 missing, vessel on fire, not sunk; Reuters, citing Djibouti officials, says 7 missing of 26 aboard.",
+   "url": "https://strategicenergymap.org/events/#2026-12-18-lilac-tanker-sinks-djibouti",
+   "event_id": "2026-12-18-lilac-tanker-sinks-djibouti",
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "RedSea",
+    "Shipping"
+   ],
+   "reply_to": "2026-12-18-digest"
+  },
+  {
    "id": "2026-12-20-digest",
    "created": "2026-12-20",
    "type": "digest",

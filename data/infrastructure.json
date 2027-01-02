@@ -850,7 +850,7 @@
     },
     "as_of": "2026-05-11"
    },
-   "verified": "2026-12-07",
+   "verified": "2026-12-26",
    "coords": [
     [
      25.9,
@@ -942,7 +942,7 @@
    },
    "details": "UAE: Habshan (onshore Abu Dhabi) to Fujairah (Gulf of Oman). ~370 km. Capacity ~1.5 million bpd nameplate; reported running at 1.7–1.8 million bpd in May 2026. Commissioned 2012. Allows UAE crude exports to bypass Strait of Hormuz entirely.",
    "geo": "The UAE's Hormuz insurance policy. Fujairah sits outside the strait on the Gulf of Oman coast, enabling UAE crude to reach tankers without entering the Persian Gulf. Abu Dhabi has also built massive crude storage at Fujairah (~42 million barrels capacity). The US Navy's nearby presence and bilateral defense agreements with the UAE add a security dimension. Fujairah has emerged as the region's second-largest bunkering hub (after Singapore), and ADNOC has expanded the terminal into a major trading and storage complex.",
-   "verified": "2026-12-11"
+   "verified": "2026-12-27"
   },
   {
    "id": "cpc-pipeline",
@@ -984,7 +984,7 @@
    ],
    "details": "Kazakhstan (Tengiz) to Russia (Novorossiysk, Black Sea). ~1,510 km. Capacity ~1.4 million bpd. Commissioned 2001. Primary export route for Kazakh crude. Consortium includes Chevron, ExxonMobil, Shell, KazMunayGas, and Lukoil.",
    "geo": "Kazakhstan's most important export route — and its biggest strategic vulnerability. The pipeline transits Russia and terminates at a Russian port, giving Moscow potential leverage over Kazakh oil revenues. In 2022, Russian courts briefly ordered CPC operations suspended (officially for environmental reasons), widely interpreted as political pressure on Kazakhstan for insufficient support of Russia's war in Ukraine. Western majors (Chevron holds 15%) have a direct operational stake, creating a complex situation where US corporate interests depend on Russian territorial cooperation. Kazakhstan has accelerated exploration of trans-Caspian export alternatives to reduce this dependency.",
-   "verified": "2026-11-22"
+   "verified": "2026-12-24"
   },
   {
    "id": "trans-mountain",
@@ -1665,7 +1665,7 @@
    "size": 8,
    "details": "Qatar. QatarEnergy LNG. World's largest LNG export complex, ~77 MTPA across 14 trains, expanding toward ~142 MTPA with the North Field East and South projects. Every cargo must exit through the Strait of Hormuz.",
    "geo": "Qatar's entire LNG export capacity sits behind Hormuz, with no pipeline bypass — unlike Saudi or Emirati crude. That makes Ras Laffan the single largest point of LNG exposure in the world: roughly a fifth of global LNG supply. Long-term contracts with China, India, Japan, Korea, and (since 2022) Germany and other European buyers mean a Hormuz disruption hits Asian and European gas markets at the same time.",
-   "verified": "2026-12-09"
+   "verified": "2026-12-25"
   },
   {
    "id": "sabine-pass-lng",
@@ -1858,7 +1858,7 @@
    },
    "details": "Saudi Arabia (Jazan). Saudi Aramco. ~400,000 bpd. Red Sea coastal refinery in the southwest of the country, with an integrated power complex.",
    "geo": "Aramco's Red Sea refinery closest to Yemen, which has made it a repeated target: the Houthis have claimed several strikes on it since July 2026.",
-   "verified": "2026-12-12"
+   "verified": "2026-12-29"
   },
   {
    "id": "samref-refinery",
@@ -1874,16 +1874,16 @@
     "unit": "kb/d",
     "basis": "nameplate",
     "source": {
-     "name": "Industrial Info Resources — Saudi Oil Loaded from Port at Yanbu after Pipeline Attack",
-     "url": "https://www.industrialinfo.com/news/article/saudi-oil-loaded-from-port-at-yanbu-after-pipeline-attack--362883",
-     "date": "2026-09-24"
+     "name": "Saudi Aramco — SAMREF refinery upgrade (news release)",
+     "url": "https://www.aramco.com/en/news-media/news/2025/samref-refinery-upgrade",
+     "date": "2025-12-08"
     },
-    "as_of": "2026-09-24",
-    "note": "Design capacity"
+    "as_of": "2025-12-08",
+    "note": "Design capacity; Aramco's own release describes current capacity as 'more than 400,000 bpd'."
    },
    "details": "Saudi Arabia (Yanbu). Aramco–ExxonMobil joint venture. ~400,000 bpd. Refinery on the Red Sea coast.",
    "geo": "Yanbu became the main outlet for Saudi crude once Hormuz closed. SAMREF takes its crude from the East-West pipeline, so an attack on the pipeline cuts the refinery's runs as well as exports.",
-   "verified": "2026-11-23"
+   "verified": "2026-12-30"
   },
   {
    "id": "ras-al-juaymah-terminal",
@@ -1896,7 +1896,7 @@
    "size": 5,
    "details": "Saudi Gulf crude and LPG export terminal near Ras Tanura.",
    "geo": "With Ras Tanura, one of the two Saudi Gulf terminals that took a surge in crude loadings after the Sep 10 attack on the East-West pipeline (Kpler). Also Aramco's main LPG export point: 5.4 of its 7.1 million tonnes of LPG exports in 2025 left from here (Kpler, via Argus).",
-   "verified": "2026-11-29"
+   "verified": "2027-01-01"
   },
   {
    "id": "mesaieed-industrial-city",
@@ -1922,7 +1922,7 @@
    "size": 5,
    "details": "Iraq's southern offshore crude export terminals, ~3.3-3.5 mb/d pre-war.",
    "geo": "Carries nearly all of Iraq's crude exports, and every cargo has to pass the Strait of Hormuz. When exports stopped in March, Iraq cut Basra's field output to 0.9 mb/d from 3.3 mb/d (Reuters).",
-   "verified": "2026-12-18"
+   "verified": "2027-01-02"
   },
   {
    "id": "primorsk-terminal",
@@ -2166,7 +2166,7 @@
    ],
    "details": "Connects Red Sea to Gulf of Aden. ~29 km wide. ~4.2 million bpd of oil in the first half of 2025, down from 9.3 million in 2023 (EIA). Gateway to/from Suez Canal from the south. Houthi attacks since late 2023 have forced major rerouting around Cape of Good Hope.",
    "geo": "The Houthi campaign against Red Sea shipping (beginning Nov 2023, citing solidarity with Gaza) has demonstrated how a non-state actor with relatively low-cost anti-ship missiles and drones can disrupt a critical global trade artery. The US-UK Operation Prosperity Guardian has conducted strikes against Houthi positions but has not stopped attacks. Major container lines (Maersk, MSC, Hapag-Lloyd) rerouted around Africa. Insurance premiums for Red Sea transit spiked 10x. Djibouti, on the strait's western shore, hosts military bases from the US, China, France, Japan, and Italy — making it the most concentrated point of great-power military presence globally. The strait's vulnerability has accelerated interest in rail and pipeline alternatives.",
-   "verified": "2026-12-02"
+   "verified": "2026-12-22"
   },
   {
    "id": "strait-of-malacca",

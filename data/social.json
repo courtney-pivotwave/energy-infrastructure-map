@@ -3575,6 +3575,22 @@
    "reply_to": null
   },
   {
+   "id": "2026-12-29-correction-al-tarf-casualties",
+   "created": "2026-12-29",
+   "type": "correction",
+   "text": "Correction: the IMO confirms 2 of the 13 Indian crew aboard tanker MT Al Tarf were killed and 3 injured in the Dec 24 strike off Oman, not missing as earlier reported.",
+   "url": "https://strategicenergymap.org/events/#2026-12-24-al-tarf-tanker-oman-crew-missing",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Tankers",
+    "MaritimeSecurity"
+   ],
+   "reply_to": "2026-12-27-event-al-tarf-tanker-oman"
+  },
+  {
    "id": "2026-12-30-digest",
    "created": "2026-12-30",
    "type": "digest",

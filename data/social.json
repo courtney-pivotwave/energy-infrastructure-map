@@ -2754,6 +2754,985 @@
     "Refining"
    ],
    "reply_to": null
+  },
+  {
+   "id": "2026-12-07-digest",
+   "created": "2026-12-07",
+   "type": "digest",
+   "text": "UKMTO confirmed a tanker anchored off the UAE was hit Dec 6 — reportedly the Alexandra, sanctioned by the US in 2025 for Iran oil evasion (ISW). Brent and WTI, $91.63/$83.15 at Dec 4's close, added back over $1 in early Monday trading (Reuters).",
+   "url": "https://strategicenergymap.org/",
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "UAE",
+    "Tankers"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-07-explainer-east-west-pipeline",
+   "created": "2026-12-07",
+   "type": "explainer",
+   "text": "Saudi Arabia's East-West Pipeline moves up to 7 million bpd to Yanbu, bypassing Hormuz. It carried 5.8 million bpd as of Oct 6. Houthis claimed a fresh pumping-station strike Dec 3, unconfirmed by Riyadh.",
+   "url": "https://strategicenergymap.org/facilities/east-west-pipeline/",
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Pipelines",
+    "SaudiArabia"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-08-digest",
+   "created": "2026-12-08",
+   "type": "digest",
+   "text": "Brent and WTI fell for a third session to $89.89 and $81.59 on Dec 7, as a 2027 supply surplus outweighed fresh Hormuz tanker-attack reports. Aramco cut January crude prices to Asia to the widest discount since 2003 (Reuters).",
+   "url": "https://strategicenergymap.org/",
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "OilPrices",
+    "SaudiArabia"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-08-explainer-riyadh-refinery",
+   "created": "2026-12-08",
+   "type": "explainer",
+   "text": "Aramco's Riyadh refinery, smallest of its domestic plants at about 126,000 b/d, is the only major refinery serving central Saudi Arabia. A fire hit the site Oct 3; Houthis claimed a strike, unconfirmed by Riyadh.",
+   "url": "https://strategicenergymap.org/facilities/riyadh-refinery/",
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Refining",
+    "MiddleEast"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-09-digest",
+   "created": "2026-12-09",
+   "type": "digest",
+   "text": "JMIC raised the Gulf of Oman threat rating to 'substantial' Dec 7 after tanker attacks off the UAE. Qatar's LNG loadings hit a post-war high in November as war-risk insurance tops 5% of vessel value. Brent: $89.89/bbl (Dec 7).",
+   "url": "https://strategicenergymap.org/",
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "MaritimeSecurity",
+    "Hormuz"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-09-explainer-ras-laffan-lng",
+   "created": "2026-12-09",
+   "type": "explainer",
+   "text": "Qatar's Ras Laffan makes about 77 million tonnes of LNG a year, a fifth of global supply, all sailing through the Strait of Hormuz. Loadings hit a post-war high of 36 vessels in November, still about 40% of pre-war levels.",
+   "url": "https://strategicenergymap.org/facilities/ras-laffan-lng/",
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Qatar",
+    "LNG"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-10-digest",
+   "created": "2026-12-10",
+   "type": "digest",
+   "text": "Iran halted gas exports to Iraq without warning on Dec 8 (per ISW/CTP); Iraq normally draws a third to 40% of its power from Iranian gas. The same day a Houthi strike hit Riyadh's Kingdom Tower, injuring 13. Brent $90.10/bbl, WTI $82.35 (Dec 9).",
+   "url": "https://strategicenergymap.org/",
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Iraq",
+    "NaturalGas"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-10-chart-chokepoints-weekly",
+   "created": "2026-12-10",
+   "type": "chart",
+   "text": "Tanker traffic through energy chokepoints, 7-day average to Dec 6: Strait of Hormuz down 99% to 0.4/day, Bab el-Mandeb down 19% to 9.9/day, Suez Canal down 7% to 14.6/day (IMF PortWatch).",
+   "url": "https://strategicenergymap.org/charts/chokepoint-tanker-traffic/",
+   "event_id": null,
+   "image": "chokepoints-weekly",
+   "alt": "Bar chart of the change in 7-day average daily tanker transits vs the Sep 2025-Feb 2026 baseline for the Strait of Hormuz, Turkish Straits, Bab el-Mandeb, Strait of Malacca, Suez Canal and Panama Canal.",
+   "video": null,
+   "tags": [
+    "Shipping",
+    "DataViz"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-11-digest",
+   "created": "2026-12-11",
+   "type": "digest",
+   "text": "Israel's Knesset replaced Netanyahu with Gadi Eisenkot as PM Dec 10; the US House passed a fourth, non-binding vote to curb Iran war powers. Brent, WTI fell about 5% in early Dec 11 trade to the lowest since August, before paring losses.",
+   "url": "https://strategicenergymap.org/",
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "OOTT",
+    "OilPrices"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-11-explainer-habshan-fujairah-pipeline",
+   "created": "2026-12-11",
+   "type": "explainer",
+   "text": "ADNOC's Habshan-Fujairah pipeline moves UAE crude 370 km to the Gulf of Oman, bypassing Hormuz at ~1.7-1.8 million b/d. Tankers there have thinned since Dec 4, anchored vessels down 40+ to about 120 (Bloomberg).",
+   "url": "https://strategicenergymap.org/facilities/habshan-fujairah-pipeline/",
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "UAE",
+    "Tankers"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-12-digest",
+   "created": "2026-12-12",
+   "type": "digest",
+   "text": "Brent and WTI settled Friday at $84.77 and $77.20, their lowest since August, extending the slide since Israel's leadership change and the US House's Iran vote. ISW/CTP reported no new strikes on energy infrastructure Dec 10-11.",
+   "url": "https://strategicenergymap.org/",
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Brent",
+    "EnergySecurity"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-12-explainer-jazan-refinery",
+   "created": "2026-12-12",
+   "type": "explainer",
+   "text": "Saudi Aramco's Jazan refinery, 400,000 b/d on Saudi Arabia's Red Sea coast, has been shut since Houthi strikes in July and a Nov 26 strike that killed a worker; Aramco has not reported a restart.",
+   "url": "https://strategicenergymap.org/facilities/jazan-refinery/",
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "SaudiArabia",
+    "Refining"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-13-digest",
+   "created": "2026-12-13",
+   "type": "digest",
+   "text": "No new strikes on energy infrastructure reported since Dec 11 (ISW/CTP). US officials pressed shipowners to send more Hormuz tankers without new military backing; Brent held near $84.77/bbl, its lowest close since August.",
+   "url": "https://strategicenergymap.org/",
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Hormuz",
+    "EnergySecurity"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-13-chart-fuel-weekly",
+   "created": "2026-12-13",
+   "type": "chart",
+   "text": "Diesel prices since the Strait of Hormuz closed: US +39%, EU average +22%, UK +32% (week of Dec 7 vs week of Feb 23).",
+   "url": "https://strategicenergymap.org/fuel-prices/",
+   "image": "fuel-weekly",
+   "alt": "Bar chart of the change in diesel prices since the week of Feb 23, 2026 for the US, UK, EU average, Germany, France, Italy, Spain, the Netherlands and Poland.",
+   "video": null,
+   "tags": [
+    "Diesel",
+    "FuelPrices"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-14-digest",
+   "created": "2026-12-14",
+   "type": "digest",
+   "text": "Houthis claimed Dec 12 strikes on Saudi Arabia's East-West pipeline and Jeddah port; Saudi Arabia hasn't confirmed either (unverified). Brent held near $84.77/bbl Monday, its lowest close since August.",
+   "url": "https://strategicenergymap.org/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Pipelines",
+    "SaudiArabia"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-14-explainer-ghawar-oil",
+   "created": "2026-12-14",
+   "type": "explainer",
+   "text": "Ghawar, discovered in 1948, is still the world's largest oil field and the base of Saudi Arabia's OPEC+ swing power: Aramco's 2019 prospectus put its max output at 3.8 million b/d, over 280 km in the Eastern Province.",
+   "url": "https://strategicenergymap.org/facilities/ghawar-oil/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Oil",
+    "OPEC"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-15-digest",
+   "created": "2026-12-15",
+   "type": "digest",
+   "text": "Brent and WTI ticked up to $84.78 and $77.52 Monday, just off four-month lows. UKMTO says Hormuz traffic is down about 80% from pre-war levels; the Houthis still haven't struck Jeddah Port or a Riyadh tower despite last week's evacuation threat.",
+   "url": "https://strategicenergymap.org/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Hormuz",
+    "Geopolitics"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-15-chart-hormuz-bypass",
+   "created": "2026-12-15",
+   "type": "chart",
+   "text": "Hormuz traffic is down about 80% from pre-war levels, UKMTO says. It carried 19.9 million b/d of oil before the war; pipelines around it have only ~3.5 million b/d of spare capacity (IEA, low estimate).",
+   "url": "https://strategicenergymap.org/charts/hormuz-bypass/",
+   "event_id": null,
+   "image": "hormuz-bypass",
+   "alt": "Bar chart, million barrels a day: oil through the Strait of Hormuz before the war 19.9; spare pipeline capacity around it 3.5; no alternative route 16.4.",
+   "video": null,
+   "tags": [
+    "Pipelines",
+    "DataViz"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-16-digest",
+   "created": "2026-12-16",
+   "type": "digest",
+   "text": "Brent and WTI fell to their lowest since early August on Dec 15: $83.17 and $76.08, down about 1.9% each. Demand concerns outweighed new, unverified Houthi claims of strikes on Riyadh and Jeddah port. Hormuz stays closed to normal traffic.",
+   "url": "https://strategicenergymap.org/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Brent",
+    "OOTT"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-16-explainer-riyadh-refinery",
+   "created": "2026-12-16",
+   "type": "explainer",
+   "text": "Riyadh Refinery, fed by the East-West Pipeline rather than a coastal terminal, is Aramco's smallest domestic refinery at 126,000 b/d. Disrupted since an Oct 3 fire; Houthis claimed a new strike Dec 15 (unverified).",
+   "url": "https://strategicenergymap.org/facilities/riyadh-refinery/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Refining",
+    "SaudiArabia"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-17-digest",
+   "created": "2026-12-17",
+   "type": "digest",
+   "text": "Brent jumped 3.6% to $86.18 and WTI to $78.34 on Dec 16, the biggest one-day Brent gain since Nov 5, on a surprise US crude-stock draw and fresh Gulf attacks. US diesel: $5.02/gal, down from $5.29 a week ago.",
+   "url": "https://strategicenergymap.org/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Iraq",
+    "OOTT"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-17-chart-chokepoints-weekly",
+   "created": "2026-12-17",
+   "type": "chart",
+   "text": "Tanker traffic through energy chokepoints, 7-day average to Dec 13: Strait of Hormuz down 96% to 1.7/day, Bab el-Mandeb down 45% to 6.7/day, Suez Canal down 19% to 12.6/day (IMF PortWatch).",
+   "url": "https://strategicenergymap.org/charts/chokepoint-tanker-traffic/",
+   "event_id": null,
+   "image": "chokepoints-weekly",
+   "alt": "Bar chart of the change in 7-day average daily tanker transits vs the Sep 2025-Feb 2026 baseline for the Strait of Hormuz, Turkish Straits, Bab el-Mandeb, Strait of Malacca, Suez Canal and Panama Canal.",
+   "video": null,
+   "tags": [
+    "Tankers",
+    "DataViz"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-18-digest",
+   "created": "2026-12-18",
+   "type": "digest",
+   "text": "A Saudi-linked tanker, the Lilac, sank off Djibouti Dec 16 after a projectile strike; 19 of 26 aboard were rescued, several missing (reported). Brent topped $87/bbl Dec 17, up from $83 on Dec 15, on the attacks and a US crude-stock draw.",
+   "url": "https://strategicenergymap.org/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "MaritimeSecurity",
+    "Brent"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-18-explainer-basra-oil-terminal",
+   "created": "2026-12-18",
+   "type": "explainer",
+   "text": "Basra Oil Terminal ships nearly all Iraq's crude exports, ~3.3-3.5 million b/d pre-war. Drones hit two more tankers loading there Dec 16, days after hitting the tanker Pure Point; loadings continue as normal, Iraq says.",
+   "url": "https://strategicenergymap.org/facilities/basra-oil-terminal/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Iraq",
+    "Shipping"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-19-digest",
+   "created": "2026-12-19",
+   "type": "digest",
+   "text": "At least 7 tankers were hit by drones or projectiles across the Gulf and off Fujairah on Dec 16 — the worst single day since the war began, maritime trackers say — with 3 crew missing from the tanker Mulberry. Brent has held near $86/bbl since.",
+   "url": "https://strategicenergymap.org/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Tankers",
+    "UAE"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-19-explainer-abqaiq-processing-plant",
+   "created": "2026-12-19",
+   "type": "explainer",
+   "text": "Abqaiq stabilizes most Eastern Province crude, including Ghawar's, before export — a nameplate capacity of 7 million b/d. Drones hit it Jul 27; Aramco has never said how much was repaired.",
+   "url": "https://strategicenergymap.org/facilities/abqaiq-processing-plant/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Refining",
+    "SaudiArabia"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-20-digest",
+   "created": "2026-12-20",
+   "type": "digest",
+   "text": "No new large-scale tanker attacks confirmed since Dec 16's record wave across the Gulf. Saudi Arabia says a Houthi projectile cut power to part of Jazan; mostly restored, no casualties. Brent settled $86.18/bbl Dec 16, WTI $78.34.",
+   "url": "https://strategicenergymap.org/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "SaudiArabia",
+    "OOTT"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-20-explainer-strait-of-hormuz",
+   "created": "2026-12-20",
+   "type": "explainer",
+   "text": "The Strait of Hormuz is 21 km wide at its narrowest but carries a fifth of the world's oil, ~20 million b/d. Closed to normal traffic since Feb 28. Kpler: clearance is 9 million b/d, 53% of prewar.",
+   "url": "https://strategicenergymap.org/chokepoints/strait-of-hormuz/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "MaritimeSecurity",
+    "Shipping"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-21-digest",
+   "created": "2026-12-21",
+   "type": "digest",
+   "text": "No new large-scale tanker attacks since Dec 16's record wave of Gulf strikes, the war's worst day. Brent/WTI held near $86/$78 all week. TTF gas fell to a 3.5-month low and US diesel eased to $5.02/gal — a weather story, not falling Gulf risk.",
+   "url": "https://strategicenergymap.org/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Diesel",
+    "OOTT"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-21-chart-fuel-weekly",
+   "created": "2026-12-21",
+   "type": "chart",
+   "text": "Diesel prices since the Strait of Hormuz closed: US +32%, EU average +19%, UK +31% (week of Dec 14 vs week of Feb 23).",
+   "url": "https://strategicenergymap.org/fuel-prices/",
+   "event_id": null,
+   "image": "fuel-weekly",
+   "alt": "Bar chart of the change in diesel prices since the week of Feb 23, 2026 for the US, UK, EU average, Germany, France, Italy, Spain, the Netherlands and Poland.",
+   "video": null,
+   "tags": [
+    "FuelPrices",
+    "Diesel"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-22-digest",
+   "created": "2026-12-22",
+   "type": "digest",
+   "text": "A drone hit tanker SHT2 off Iraq's Basra on Dec 20, debris hitting a second tanker, the third such strike since Dec 15. UKMTO: 174 corroborated Hormuz transits Dec 10-16, ~80% below pre-conflict. Brent/WTI near $86/$78 since Dec 16.",
+   "url": "https://strategicenergymap.org/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Iraq",
+    "Tankers"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-22-explainer-bab-el-mandeb",
+   "created": "2026-12-22",
+   "type": "explainer",
+   "text": "Bab el-Mandeb, the Red Sea-Gulf of Aden gateway, carried ~4.2 million b/d of oil before Houthi attacks forced ships onto the longer Cape route (EIA). Still disrupted: EU forces boarded a flagless tanker nearby this week.",
+   "url": "https://strategicenergymap.org/chokepoints/bab-el-mandeb/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "RedSea",
+    "Maritime"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-23-digest",
+   "created": "2026-12-23",
+   "type": "digest",
+   "text": "Iran shut government offices nationwide Dec 22, its third fuel-saving closure this month, amid gas shortages tied to the war and US naval blockade. Brent settled the week of Dec 18 at $90.02/bbl, up 6.2%, as Gulf tanker attacks intensified.",
+   "url": "https://strategicenergymap.org/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Iran",
+    "EnergyCrisis"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-23-event-jazan-port-worker-killed",
+   "created": "2026-12-23",
+   "type": "event",
+   "text": "A Houthi strike killed a Filipino worker and injured two others at Saudi Arabia's Jazan port on Dec 20, the Energy Ministry said. Port operations weren't affected; the Saudi-led coalition blamed the Houthis.",
+   "url": "https://strategicenergymap.org/facilities/jazan-refinery/",
+   "event_id": "2026-12-20-jazan-port-worker-killed",
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "SaudiArabia",
+    "Yemen"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-23-event-hormuz-two-vessels-struck",
+   "created": "2026-12-23",
+   "type": "event",
+   "text": "A bulk carrier and a tanker were struck hours apart late Dec 20 in the Strait of Hormuz, UKMTO and Marisks said, one astern and one on the bow, both catching fire. No casualties; no party claimed responsibility.",
+   "url": "https://strategicenergymap.org/chokepoints/strait-of-hormuz/",
+   "event_id": "2026-12-20-hormuz-two-vessels-struck",
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Hormuz",
+    "MaritimeSecurity"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-24-digest",
+   "created": "2026-12-24",
+   "type": "digest",
+   "text": "A US strike killed a Kataib Hezbollah commander and 3 Iranian advisers in Iraq on Dec 21. New strikes hit at least 4 more tankers off Iraq and the UAE on Dec 21–22. Brent settled at $93.90 on Dec 22, up 13% from its Dec 15 low; WTI closed at $84.34.",
+   "url": "https://strategicenergymap.org/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Iraq",
+    "OOTT"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-24-event-khor-fakkan-lng-cargo-struck",
+   "created": "2026-12-24",
+   "type": "event",
+   "text": "An LNG tanker and a cargo ship were both struck by unknown projectiles off the UAE's Khor Fakkan on Dec 22, about two hours apart, UKMTO said. Both fires were put out; no casualties reported. No party claimed responsibility.",
+   "url": "https://strategicenergymap.org/chokepoints/strait-of-hormuz/",
+   "event_id": "2026-12-22-khor-fakkan-lng-cargo-struck",
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "LNG",
+    "UAE"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-24-explainer-cpc-pipeline",
+   "created": "2026-12-24",
+   "type": "explainer",
+   "text": "Kazakhstan's CPC pipeline runs 1,510 km from Tengiz to Russia's Novorossiysk on the Black Sea, capacity ~1.4 million b/d — its main oil export route, and its biggest vulnerability since it transits Russian territory.",
+   "url": "https://strategicenergymap.org/facilities/cpc-pipeline/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Kazakhstan",
+    "Pipelines"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-24-chart-chokepoints-weekly",
+   "created": "2026-12-24",
+   "type": "chart",
+   "text": "Tanker traffic through energy chokepoints, 7-day average to Dec 20: Strait of Hormuz down 99% to 0.6/day, Bab el-Mandeb down 45% to 6.7/day, Suez Canal down 8% to 14.3/day (IMF PortWatch).",
+   "url": "https://strategicenergymap.org/charts/chokepoint-tanker-traffic/",
+   "event_id": null,
+   "image": "chokepoints-weekly",
+   "alt": "Bar chart of the change in 7-day average daily tanker transits vs the Sep 2025-Feb 2026 baseline for the Strait of Hormuz, Turkish Straits, Bab el-Mandeb, Strait of Malacca, Suez Canal and Panama Canal.",
+   "video": null,
+   "tags": [
+    "DataViz",
+    "Shipping"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-25-digest",
+   "created": "2026-12-25",
+   "type": "digest",
+   "text": "Oil fell to $90.65 on Dec 23, erasing the prior jump to $93.90, after Trump said the US has no immediate plan to strike Iran. It held near $90.80 on Dec 24. The US disabled an 8th blockade-running ship and two LNG carriers were hit near Fujairah.",
+   "url": "https://strategicenergymap.org/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Iran",
+    "OilPrices"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-25-explainer-ras-laffan-lng",
+   "created": "2026-12-25",
+   "type": "explainer",
+   "text": "Qatar's Ras Laffan ships the world's largest LNG volumes, ~77 million tonnes a year, through Hormuz with no pipeline bypass. Two of its 14 trains remain destroyed; a second carrier, Al Shamal, was hit in the Gulf on Dec 22.",
+   "url": "https://strategicenergymap.org/facilities/ras-laffan-lng/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Qatar",
+    "LNG"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-26-digest",
+   "created": "2026-12-26",
+   "type": "digest",
+   "text": "Oil held near $90.80 (Dec 24 close) as markets closed for Christmas. A 4th tanker in 24 hours, Golden Eagle, was struck off Basra Dec 24, and Houthis claimed fresh hits on Saudi's Shedgum gas plant and a Yanbu refinery tower.",
+   "url": "https://strategicenergymap.org/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "SaudiArabia",
+    "OOTT"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-26-explainer-east-west-pipeline",
+   "created": "2026-12-26",
+   "type": "explainer",
+   "text": "Saudi Arabia's East-West Pipeline moves up to 7M bpd to Red Sea port Yanbu, bypassing Hormuz. It carried 5.8M bpd as of Oct 6. Houthis claimed a fresh strike on a Yanbu refinery tower Dec 23, unconfirmed by Riyadh.",
+   "url": "https://strategicenergymap.org/facilities/east-west-pipeline/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Pipelines",
+    "RedSea"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-27-digest",
+   "created": "2026-12-27",
+   "type": "digest",
+   "text": "Oil markets shut Dec 25-26; Brent last settled $90.80 on Dec 24, back Dec 28. Hormuz traffic averaged 11.9M b/d, about 70% of prewar, in the week to Dec 22 (Kpler); 2 Indian crew remain missing after a Dec 24 strike on tanker Al Tarf off Oman.",
+   "url": "https://strategicenergymap.org/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Oman",
+    "OOTT"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-27-event-al-tarf-tanker-oman",
+   "created": "2026-12-27",
+   "type": "event",
+   "text": "A Dec 24 strike on tanker MT Al Tarf off Oman left 2 of 13 Indian crew missing, 3 injured, India said. Iran's navy claimed tankers nearby hit mines; AFP says experts blame drones and missiles instead.",
+   "url": "https://strategicenergymap.org/chokepoints/strait-of-hormuz/",
+   "event_id": "2026-12-24-al-tarf-tanker-oman-crew-missing",
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Tankers",
+    "MaritimeSecurity"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-27-explainer-habshan-fujairah-pipeline",
+   "created": "2026-12-27",
+   "type": "explainer",
+   "text": "The UAE's Habshan-Fujairah pipeline moves crude 370 km from Abu Dhabi to Fujairah, skipping the Strait of Hormuz entirely. Nameplate capacity is 1.5M bpd; it has run at 1.7-1.8M bpd since the blockade began.",
+   "url": "https://strategicenergymap.org/facilities/habshan-fujairah-pipeline/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "UAE",
+    "Pipelines"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-28-digest",
+   "created": "2026-12-28",
+   "type": "digest",
+   "text": "Two tankers were struck off Saudi Arabia's Jubail coast this weekend (Dec 25, Dec 26); UKMTO says both fires were put out and crews stayed safe. Markets reopen today after the holiday close; Brent's last settlement remains $90.80 (Dec 24).",
+   "url": "https://strategicenergymap.org/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Tankers",
+    "SaudiArabia"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-28-chart-fuel-weekly",
+   "created": "2026-12-28",
+   "type": "chart",
+   "text": "Diesel prices since the Strait of Hormuz closed: US +32%, EU average +18%, UK +28% (week of Dec 21 vs week of Feb 23).",
+   "url": "https://strategicenergymap.org/fuel-prices/",
+   "event_id": null,
+   "image": "fuel-weekly",
+   "alt": "Bar chart of the change in diesel prices since the week of Feb 23, 2026 for the US, UK, EU average, Germany, France, Italy, Spain, the Netherlands and Poland.",
+   "video": null,
+   "tags": [
+    "Diesel",
+    "DataViz"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-29-digest",
+   "created": "2026-12-29",
+   "type": "digest",
+   "text": "JMIC's confirmed Gulf tanker-attack count passed 250 after new Hormuz-area strikes on Dec 25, 27 and 28; threat level stays 'severe'. Brent near $91/bbl Tuesday; US Strategic Petroleum Reserve fell to 255.7M barrels, lowest on record.",
+   "url": "https://strategicenergymap.org/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "MaritimeSecurity",
+    "SPR"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-29-event-ras-isa-tankers",
+   "created": "2026-12-29",
+   "type": "event",
+   "text": "Saudi-led airstrikes damaged four fuel tankers at Yemen's Ras Isa terminal on Dec 25-26; Houthi media say 2 crew died. The coalition said it targeted vessels smuggling fuel into Houthi territory (reported).",
+   "url": "https://strategicenergymap.org/chokepoints/bab-el-mandeb/",
+   "event_id": "2026-12-26-ras-isa-tanker-strikes",
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Yemen",
+    "RedSea"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-29-event-jeddah-power-substation",
+   "created": "2026-12-29",
+   "type": "event",
+   "text": "A Houthi drone hit a power-transmission transformer in Jeddah on Dec 27; the Saudi-led coalition confirmed the attack, with no word yet on damage or power-supply impact (confirmed).",
+   "url": "https://strategicenergymap.org/events/#2026-12-27-jeddah-power-substation-strike",
+   "event_id": "2026-12-27-jeddah-power-substation-strike",
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "SaudiArabia",
+    "Geopolitics"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-29-explainer-jazan-refinery",
+   "created": "2026-12-29",
+   "type": "explainer",
+   "text": "Aramco's Jazan refinery on Saudi Arabia's Red Sea coast near Yemen runs at a nameplate 400,000 bpd. A repeated Houthi target since July, it remains damaged after a Dec 20 strike on an adjoining port berth.",
+   "url": "https://strategicenergymap.org/facilities/jazan-refinery/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Refining",
+    "MiddleEast"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-30-digest",
+   "created": "2026-12-30",
+   "type": "digest",
+   "text": "Quiet day in the Gulf. Brent settled at $89.37/bbl on Dec 29 (down 0.9%) and WTI at $78.93, trimming the week's Hormuz-driven gains. Iran repeated its 7 preconditions for resuming US talks on Dec 28, including ending the naval blockade.",
+   "url": "https://strategicenergymap.org/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Hormuz",
+    "OOTT"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-30-explainer-samref-refinery",
+   "created": "2026-12-30",
+   "type": "explainer",
+   "text": "Saudi Arabia's SAMREF refinery at Yanbu runs more than 400,000 b/d, fed by the East-West pipeline, per Aramco. Yanbu became the kingdom's main Hormuz bypass outlet, making the refinery a target in the Red Sea campaign.",
+   "url": "https://strategicenergymap.org/facilities/samref-refinery/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Refining",
+    "RedSea"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-31-digest",
+   "created": "2026-12-31",
+   "type": "digest",
+   "text": "Oil jumped up to 4% early Dec 31 on reports (NYT, Axios) that Trump is weighing new strikes on Iran, after a 2.6% Brent drop to $87.03 on Dec 30 on a surprise US crude stock build; WTI settled $76.36, down 3.3%.",
+   "url": "https://strategicenergymap.org/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "OOTT",
+    "Geopolitics"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2026-12-31-chart-chokepoints-weekly",
+   "created": "2026-12-31",
+   "type": "chart",
+   "text": "Tanker traffic through energy chokepoints, 7-day average to Dec 27: Strait of Hormuz down 99% to 0.6/day, Bab el-Mandeb down 25% to 9.1/day, Suez Canal down 6% to 14.7/day (IMF PortWatch).",
+   "url": "https://strategicenergymap.org/charts/chokepoint-tanker-traffic/",
+   "event_id": null,
+   "image": "chokepoints-weekly",
+   "alt": "Bar chart of the change in 7-day average daily tanker transits vs the Sep 2025-Feb 2026 baseline for the Strait of Hormuz, Turkish Straits, Bab el-Mandeb, Strait of Malacca, Suez Canal and Panama Canal.",
+   "video": null,
+   "tags": [
+    "Tankers",
+    "DataViz"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2027-01-01-digest",
+   "created": "2027-01-01",
+   "type": "digest",
+   "text": "Brent settled up 7.1% to $90.33 and WTI up 5.9% to $80.87 on Dec 31 as Trump weighs new Iran strikes. A tanker was hit in the Strait of Hormuz the same day, leaving 3 crew missing; Iran's claim of 13 tankers mined was disputed by the US military.",
+   "url": "https://strategicenergymap.org/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Hormuz",
+    "Iran"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2027-01-01-event-al-faya-tanker",
+   "created": "2027-01-01",
+   "type": "event",
+   "text": "The tanker Al Faya was struck by a projectile in the Strait of Hormuz on Dec 31 heading to Fujairah. India's shipping minister said 3 crew, two of them Indian nationals, are unaccounted for; search and rescue is under way.",
+   "url": "https://strategicenergymap.org/chokepoints/strait-of-hormuz/",
+   "event_id": "2027-01-01-al-faya-tanker-hormuz-crew-missing",
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "India",
+    "Tankers"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2027-01-01-event-ocean-freedom",
+   "created": "2027-01-01",
+   "type": "event",
+   "text": "A drone struck the tanker Ocean Freedom leaving the Strait of Hormuz near Oman's Musandam Peninsula on Dec 28, killing one of its 17 Indian crew. It kept power and diverted to Khor Fakkan; the other 16 crew are safe.",
+   "url": "https://strategicenergymap.org/chokepoints/strait-of-hormuz/",
+   "event_id": "2026-12-28-ocean-freedom-drone-strike-fatality",
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Shipping",
+    "Hormuz"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2027-01-01-explainer-ras-al-juaymah-terminal",
+   "created": "2027-01-01",
+   "type": "explainer",
+   "text": "Saudi Arabia's Ras al-Ju'aymah terminal near Ras Tanura is Aramco's main LPG export point: 5.4 of its 7.1 million tonnes of 2025 LPG exports shipped from here, per Kpler data cited by Argus.",
+   "url": "https://strategicenergymap.org/facilities/ras-al-juaymah-terminal/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "SaudiArabia",
+    "Shipping"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2027-01-02-digest",
+   "created": "2027-01-02",
+   "type": "digest",
+   "text": "Markets are shut for New Year's weekend; Brent last settled $90.33/bbl and WTI $80.87 on Dec 31, both up roughly 6-7% on reports Trump is weighing new Iran strikes. Qatar and Oman say they are holding fresh talks to de-escalate.",
+   "url": "https://strategicenergymap.org/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Iraq",
+    "OOTT"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2027-01-02-explainer-basra-oil-terminal",
+   "created": "2027-01-02",
+   "type": "explainer",
+   "text": "Iraq's Basra Oil Terminal handles nearly all its 3.3-3.5M bpd of exports; every cargo clears the Strait of Hormuz. With 20+ tankers hit near Hormuz since Dec 14, Iraq now trucks crude to Syria's Tartous port instead.",
+   "url": "https://strategicenergymap.org/facilities/basra-oil-terminal/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "MiddleEast",
+    "Iraq"
+   ],
+   "reply_to": null
   }
  ]
 }

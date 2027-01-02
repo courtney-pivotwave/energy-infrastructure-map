@@ -1,0 +1,736 @@
+{
+ "week": {
+  "start": "2026-11-30",
+  "end": "2026-12-06"
+ },
+ "generated": "2026-12-07T22:45:19.559Z",
+ "sources": {
+  "repo": "ok",
+  "github": "ok",
+  "bluesky": "ok",
+  "x": "ok",
+  "google": "not configured: add the GSC_SERVICE_ACCOUNT secret",
+  "bing": "not configured: add the BING_WEBMASTER_KEY secret",
+  "vercel": "manual: last entered for the week ending 2026-11-15"
+ },
+ "site": {
+  "pages_in_sitemap": 137,
+  "events_total": 255,
+  "events_dated_this_week": 21,
+  "changelog_entries_this_week": 7
+ },
+ "agents": {
+  "daily_update_days": [
+   "2026-11-30",
+   "2026-12-01",
+   "2026-12-02",
+   "2026-12-03",
+   "2026-12-04",
+   "2026-12-05",
+   "2026-12-06"
+  ],
+  "daily_update_runs": "7/7",
+  "other_commits": [],
+  "prs_open": [
+   {
+    "number": 10,
+    "title": "Review: Riyadh airport attack kills at least 12",
+    "branch": "review/2026-10-11",
+    "opened": "2026-10-11",
+    "waiting_days": 57,
+    "url": "https://github.com/courtney-pivotwave/energy-infrastructure-map/pull/10"
+   },
+   {
+    "number": 12,
+    "title": "Review: Expand Kharg Island page, refresh Bab el-Mandeb flows",
+    "branch": "review/2026-10-20",
+    "opened": "2026-10-20",
+    "waiting_days": 48,
+    "url": "https://github.com/courtney-pivotwave/energy-infrastructure-map/pull/12"
+   },
+   {
+    "number": 13,
+    "title": "Review: Correct Ras Laffan LNG expansion-capacity figure",
+    "branch": "review/2026-10-23",
+    "opened": "2026-10-23",
+    "waiting_days": 45,
+    "url": "https://github.com/courtney-pivotwave/energy-infrastructure-map/pull/13"
+   },
+   {
+    "number": 14,
+    "title": "Review: Expand Ras Tanura terminal entry, add explainer",
+    "branch": "review/2026-10-27",
+    "opened": "2026-10-27",
+    "waiting_days": 41,
+    "url": "https://github.com/courtney-pivotwave/energy-infrastructure-map/pull/14"
+   },
+   {
+    "number": 15,
+    "title": "Review: UAE oil spill source identified as GEM NO.2",
+    "branch": "review/2026-10-29",
+    "opened": "2026-10-29",
+    "waiting_days": 39,
+    "url": "https://github.com/courtney-pivotwave/energy-infrastructure-map/pull/15"
+   },
+   {
+    "number": 16,
+    "title": "Review: Ras Laffan LNG capacity audit",
+    "branch": "review/2026-10-30",
+    "opened": "2026-10-30",
+    "waiting_days": 38,
+    "url": "https://github.com/courtney-pivotwave/energy-infrastructure-map/pull/16"
+   },
+   {
+    "number": 17,
+    "title": "Source review: November 2026",
+    "branch": "review/sources-2026-11",
+    "opened": "2026-11-01",
+    "waiting_days": 36,
+    "url": "https://github.com/courtney-pivotwave/energy-infrastructure-map/pull/17"
+   },
+   {
+    "number": 18,
+    "title": "Review: Al Mayeda LNG carrier struck near Hormuz, Ras Laffan capacity correction",
+    "branch": "review/2026-11-02",
+    "opened": "2026-11-02",
+    "waiting_days": 35,
+    "url": "https://github.com/courtney-pivotwave/energy-infrastructure-map/pull/18"
+   },
+   {
+    "number": 19,
+    "title": "Review: Correct Fujairah storage capacity; confirm Qeshm strike target",
+    "branch": "review/2026-11-04",
+    "opened": "2026-11-04",
+    "waiting_days": 33,
+    "url": "https://github.com/courtney-pivotwave/energy-infrastructure-map/pull/19"
+   },
+   {
+    "number": 20,
+    "title": "Review: Correct Fujairah storage capacity and bunkering rank",
+    "branch": "review/2026-11-06",
+    "opened": "2026-11-06",
+    "waiting_days": 31,
+    "url": "https://github.com/courtney-pivotwave/energy-infrastructure-map/pull/20"
+   },
+   {
+    "number": 21,
+    "title": "Review: Add Kirishi refinery after repeated drone strikes",
+    "branch": "review/2026-11-11",
+    "opened": "2026-11-11",
+    "waiting_days": 26,
+    "url": "https://github.com/courtney-pivotwave/energy-infrastructure-map/pull/21"
+   },
+   {
+    "number": 22,
+    "title": "Review: Add Ryazan refinery after drone strike",
+    "branch": "review/2026-11-16",
+    "opened": "2026-11-16",
+    "waiting_days": 21,
+    "url": "https://github.com/courtney-pivotwave/energy-infrastructure-map/pull/22"
+   },
+   {
+    "number": 23,
+    "title": "Facility pages: titles and descriptions that say what the asset is",
+    "branch": "facility-titles",
+    "opened": "2026-11-18",
+    "waiting_days": 19,
+    "url": "https://github.com/courtney-pivotwave/energy-infrastructure-map/pull/23"
+   },
+   {
+    "number": 24,
+    "title": "Review: Correct Nov 21 Bahrain attack injury count",
+    "branch": "review/2026-11-24",
+    "opened": "2026-11-24",
+    "waiting_days": 13,
+    "url": "https://github.com/courtney-pivotwave/energy-infrastructure-map/pull/24"
+   },
+   {
+    "number": 25,
+    "title": "Review: Correct Nov 27 event on OPEC+ 2027 quota outcome",
+    "branch": "review/2026-11-30",
+    "opened": "2026-11-30",
+    "waiting_days": 7,
+    "url": "https://github.com/courtney-pivotwave/energy-infrastructure-map/pull/25"
+   },
+   {
+    "number": 26,
+    "title": "Source review: December 2026",
+    "branch": "review/sources-2026-12",
+    "opened": "2026-12-01",
+    "waiting_days": 6,
+    "url": "https://github.com/courtney-pivotwave/energy-infrastructure-map/pull/26"
+   },
+   {
+    "number": 27,
+    "title": "Review: Identify Nov 30 Houthi gas-facility strike target",
+    "branch": "review/2026-12-02",
+    "opened": "2026-12-02",
+    "waiting_days": 5,
+    "url": "https://github.com/courtney-pivotwave/energy-infrastructure-map/pull/27"
+   },
+   {
+    "number": 28,
+    "title": "Review: Correct Rumaila field capacity, add explainer",
+    "branch": "review/2026-12-05",
+    "opened": "2026-12-05",
+    "waiting_days": 2,
+    "url": "https://github.com/courtney-pivotwave/energy-infrastructure-map/pull/28"
+   },
+   {
+    "number": 29,
+    "title": "Review: Add Taneco refinery after Dec 3 drone strike",
+    "branch": "review/2026-12-06",
+    "opened": "2026-12-06",
+    "waiting_days": 1,
+    "url": "https://github.com/courtney-pivotwave/energy-infrastructure-map/pull/29"
+   }
+  ],
+  "prs_closed_this_week": [],
+  "validator": "pass"
+ },
+ "social": {
+  "drafted_by_type": {
+   "digest": 7,
+   "chart": 2,
+   "explainer": 4
+  },
+  "posted": 10,
+  "posted_same_day": 1,
+  "posts": [
+   {
+    "id": "2026-11-29-explainer-ras-al-juaymah-terminal",
+    "type": "explainer",
+    "created": "2026-11-29",
+    "url": "https://strategicenergymap.org/facilities/ras-al-juaymah-terminal/",
+    "tags": [
+     "SaudiArabia",
+     "Tankers"
+    ],
+    "media": "asset-card",
+    "days_after_draft": 1,
+    "x": {
+     "id": "2127356388066177474",
+     "posted_at": "2026-11-30T10:57:42.175Z",
+     "metrics": {
+      "impressions": 11,
+      "link_clicks": null,
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0
+     }
+    },
+    "bluesky": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n3jl5rwmxg2w",
+     "posted_at": "2026-11-30T10:57:44.252Z",
+     "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0
+     }
+    }
+   },
+   {
+    "id": "2026-11-30-digest",
+    "type": "digest",
+    "created": "2026-11-30",
+    "url": "https://strategicenergymap.org/",
+    "tags": [
+     "Hormuz",
+     "OOTT"
+    ],
+    "media": "daily-board",
+    "days_after_draft": 1,
+    "x": {
+     "id": "2127718823294074926",
+     "posted_at": "2026-12-01T10:57:53.431Z",
+     "metrics": {
+      "impressions": 20,
+      "link_clicks": null,
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0
+     }
+    },
+    "bluesky": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n3m3mzzmlt2d",
+     "posted_at": "2026-12-01T10:57:55.379Z",
+     "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0
+     }
+    }
+   },
+   {
+    "id": "2026-12-01-digest",
+    "type": "digest",
+    "created": "2026-12-01",
+    "url": "https://strategicenergymap.org/",
+    "tags": [
+     "Iraq",
+     "OPEC"
+    ],
+    "media": "daily-board",
+    "days_after_draft": 1,
+    "x": {
+     "id": "2128081412318507257",
+     "posted_at": "2026-12-02T10:58:41.405Z",
+     "metrics": {
+      "impressions": 1,
+      "link_clicks": null,
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0
+     }
+    },
+    "bluesky": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n3om5f2sx72v",
+     "posted_at": "2026-12-02T10:58:43.125Z",
+     "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0
+     }
+    }
+   },
+   {
+    "id": "2026-12-02-digest",
+    "type": "digest",
+    "created": "2026-12-02",
+    "url": "https://strategicenergymap.org/",
+    "tags": [
+     "Hormuz",
+     "OilPrices"
+    ],
+    "media": "daily-board",
+    "days_after_draft": 1,
+    "x": {
+     "id": "2128443033553117362",
+     "posted_at": "2026-12-03T10:55:38.657Z",
+     "metrics": {
+      "impressions": 3,
+      "link_clicks": null,
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0
+     }
+    },
+    "bluesky": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n3r4gubxhv2e",
+     "posted_at": "2026-12-03T10:55:40.488Z",
+     "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0
+     }
+    }
+   },
+   {
+    "id": "2026-12-02-explainer-bab-el-mandeb",
+    "type": "explainer",
+    "created": "2026-12-02",
+    "url": "https://strategicenergymap.org/chokepoints/bab-el-mandeb/",
+    "tags": [
+     "RedSea",
+     "SupplyChain"
+    ],
+    "media": "no-image",
+    "days_after_draft": 1,
+    "x": {
+     "id": "2128481500609806577",
+     "posted_at": "2026-12-03T13:28:29.862Z",
+     "metrics": {
+      "impressions": 8,
+      "link_clicks": null,
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0
+     }
+    },
+    "bluesky": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n3rey74ejq2f",
+     "posted_at": "2026-12-03T13:28:31.566Z",
+     "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0
+     }
+    }
+   },
+   {
+    "id": "2026-12-03-digest",
+    "type": "digest",
+    "created": "2026-12-03",
+    "url": "https://strategicenergymap.org/",
+    "tags": [
+     "Tankers",
+     "SaudiArabia"
+    ],
+    "media": "daily-board",
+    "days_after_draft": 1,
+    "x": {
+     "id": "2128806147620819224",
+     "posted_at": "2026-12-04T10:58:31.760Z",
+     "metrics": {
+      "impressions": 6,
+      "link_clicks": null,
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0
+     }
+    },
+    "bluesky": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n3tn2wt7c42f",
+     "posted_at": "2026-12-04T10:58:33.624Z",
+     "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0
+     }
+    }
+   },
+   {
+    "id": "2026-12-03-chart-chokepoints-weekly",
+    "type": "chart",
+    "created": "2026-12-03",
+    "url": "https://strategicenergymap.org/charts/chokepoint-tanker-traffic/",
+    "tags": [
+     "Shipping",
+     "DataViz"
+    ],
+    "media": "chart",
+    "days_after_draft": 1,
+    "x": {
+     "id": "2128938310756409590",
+     "posted_at": "2026-12-04T19:43:41.915Z",
+     "metrics": {
+      "impressions": 17,
+      "link_clicks": null,
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0
+     }
+    },
+    "bluesky": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n3ukfzadq52p",
+     "posted_at": "2026-12-04T19:43:43.647Z",
+     "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0
+     }
+    }
+   },
+   {
+    "id": "2026-12-04-digest",
+    "type": "digest",
+    "created": "2026-12-04",
+    "url": "https://strategicenergymap.org/",
+    "tags": [
+     "Hormuz",
+     "OilPrices"
+    ],
+    "media": "daily-board",
+    "days_after_draft": 1,
+    "x": {
+     "id": "2129167345989882339",
+     "posted_at": "2026-12-05T10:53:48.191Z",
+     "metrics": {
+      "impressions": 4,
+      "link_clicks": null,
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0
+     }
+    },
+    "bluesky": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n3wzchwuc72e",
+     "posted_at": "2026-12-05T19:15:30.489Z",
+     "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0
+     }
+    }
+   },
+   {
+    "id": "2026-12-05-digest",
+    "type": "digest",
+    "created": "2026-12-05",
+    "url": "https://strategicenergymap.org/",
+    "tags": [
+     "OOTT",
+     "Iran"
+    ],
+    "media": "daily-board",
+    "days_after_draft": 1,
+    "x": {
+     "id": "2129530574981169270",
+     "posted_at": "2026-12-06T10:57:08.779Z",
+     "metrics": {
+      "impressions": 28,
+      "link_clicks": null,
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0
+     }
+    },
+    "bluesky": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n3ynwckfva2a",
+     "posted_at": "2026-12-06T10:57:10.610Z",
+     "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0
+     }
+    }
+   },
+   {
+    "id": "2026-12-06-digest",
+    "type": "digest",
+    "created": "2026-12-06",
+    "url": "https://strategicenergymap.org/",
+    "tags": [
+     "Hormuz",
+     "OilPrices"
+    ],
+    "media": "daily-board",
+    "days_after_draft": 0,
+    "x": {
+     "id": "2129656368944587113",
+     "posted_at": "2026-12-06T19:17:00.373Z",
+     "metrics": {
+      "impressions": 4,
+      "link_clicks": null,
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0
+     }
+    },
+    "bluesky": {
+     "uri": "at://did:plc:q4ftjekb2e6bfoztr3eozief/app.bsky.feed.post/3n3zju4z5l22f",
+     "posted_at": "2026-12-06T19:17:01.751Z",
+     "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0
+     }
+    }
+   }
+  ],
+  "failed": [],
+  "bluesky": {
+   "followers": 59,
+   "following": 61,
+   "posts_all_time": 174,
+   "interactions": 0,
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0,
+   "quotes": 0,
+   "by_type": {
+    "explainer": {
+     "posts": 2,
+     "likes": 0,
+     "reposts": 0,
+     "replies": 0,
+     "quotes": 0
+    },
+    "digest": {
+     "posts": 7,
+     "likes": 0,
+     "reposts": 0,
+     "replies": 0,
+     "quotes": 0
+    },
+    "chart": {
+     "posts": 1,
+     "likes": 0,
+     "reposts": 0,
+     "replies": 0,
+     "quotes": 0
+    }
+   },
+   "by_media": {
+    "asset-card": {
+     "posts": 1,
+     "likes": 0,
+     "reposts": 0,
+     "replies": 0,
+     "quotes": 0
+    },
+    "daily-board": {
+     "posts": 7,
+     "likes": 0,
+     "reposts": 0,
+     "replies": 0,
+     "quotes": 0
+    },
+    "no-image": {
+     "posts": 1,
+     "likes": 0,
+     "reposts": 0,
+     "replies": 0,
+     "quotes": 0
+    },
+    "chart": {
+     "posts": 1,
+     "likes": 0,
+     "reposts": 0,
+     "replies": 0,
+     "quotes": 0
+    }
+   }
+  },
+  "x": {
+   "followers": 7,
+   "impressions": 102,
+   "link_clicks": 0,
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0,
+   "quotes": 0,
+   "by_type": {
+    "explainer": {
+     "posts": 2,
+     "impressions": 19,
+     "link_clicks": 0,
+     "likes": 0,
+     "reposts": 0,
+     "replies": 0,
+     "quotes": 0
+    },
+    "digest": {
+     "posts": 7,
+     "impressions": 66,
+     "link_clicks": 0,
+     "likes": 0,
+     "reposts": 0,
+     "replies": 0,
+     "quotes": 0
+    },
+    "chart": {
+     "posts": 1,
+     "impressions": 17,
+     "link_clicks": 0,
+     "likes": 0,
+     "reposts": 0,
+     "replies": 0,
+     "quotes": 0
+    }
+   },
+   "by_media": {
+    "asset-card": {
+     "posts": 1,
+     "impressions": 11,
+     "link_clicks": 0,
+     "likes": 0,
+     "reposts": 0,
+     "replies": 0,
+     "quotes": 0
+    },
+    "daily-board": {
+     "posts": 7,
+     "impressions": 66,
+     "link_clicks": 0,
+     "likes": 0,
+     "reposts": 0,
+     "replies": 0,
+     "quotes": 0
+    },
+    "no-image": {
+     "posts": 1,
+     "impressions": 8,
+     "link_clicks": 0,
+     "likes": 0,
+     "reposts": 0,
+     "replies": 0,
+     "quotes": 0
+    },
+    "chart": {
+     "posts": 1,
+     "impressions": 17,
+     "link_clicks": 0,
+     "likes": 0,
+     "reposts": 0,
+     "replies": 0,
+     "quotes": 0
+    }
+   }
+  }
+ },
+ "search": {
+  "google": null,
+  "bing": null
+ },
+ "traffic": {
+  "vercel": {
+   "week_ending": "2026-11-15",
+   "visitors": 415,
+   "page_views": 503,
+   "bounce_rate": 0.89,
+   "top_pages": {
+    "/chokepoints/strait-of-hormuz": 137,
+    "/dashboard": 71,
+    "/": 55,
+    "/events": 42,
+    "/chokepoints/bab-el-mandeb": 26,
+    "/facilities/east-west-pipeline": 10,
+    "/chokepoints/panama-canal": 8
+   },
+   "referrers": {
+    "google.com": 30,
+    "bing.com": 23,
+    "duckduckgo.com": 15,
+    "baidu.com": 11,
+    "facebook.com": 4,
+    "perplexity.ai": 4,
+    "search.yahoo.com": 3
+   },
+   "countries_pct": {
+    "US": 34,
+    "SG": 22,
+    "CN": 5,
+    "DE": 4,
+    "GB": 2
+   },
+   "devices_pct": {
+    "desktop": 86,
+    "mobile": 14
+   },
+   "change_vs_previous_7_days": {
+    "visitors_pct": -3,
+    "page_views_pct": -4,
+    "bounce_rate_pts": 1
+   },
+   "likely_automated": {
+    "visitors": 93,
+    "page_views": 99,
+    "why": "Singapore, up 323% on the week before: no referrer on any visit, 100% desktop, 95% Windows, one page per visit, spread across deep chokepoint and facility pages. Real visitors are likely nearer 322."
+   },
+   "note": "Vercel's 'Last 7 days' view as of Nov 17 (about Nov 10–16), one day off the metrics week of Nov 9–15. Includes the owner's own visits unless opted out with ?notrack=1. Bounce rate overstates leaving: map interactions don't count as page views.",
+   "how": "Vercel → energy-infrastructure-map → Analytics, last 7 days, production. Replace the numbers and set week_ending to the Sunday the week ends on. Copied by hand because Vercel's analytics API isn't available for this project.",
+   "current": false
+  }
+ }
+}

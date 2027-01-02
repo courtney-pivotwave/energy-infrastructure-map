@@ -3701,6 +3701,38 @@
     "Shipping"
    ],
    "reply_to": null
+  },
+  {
+   "id": "2027-01-02-digest",
+   "created": "2027-01-02",
+   "type": "digest",
+   "text": "Markets are shut for New Year's weekend; Brent last settled $90.33/bbl and WTI $80.87 on Dec 31, both up roughly 6-7% on reports Trump is weighing new Iran strikes. Qatar and Oman say they are holding fresh talks to de-escalate.",
+   "url": "https://strategicenergymap.org/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "Iraq",
+    "OOTT"
+   ],
+   "reply_to": null
+  },
+  {
+   "id": "2027-01-02-explainer-basra-oil-terminal",
+   "created": "2027-01-02",
+   "type": "explainer",
+   "text": "Iraq's Basra Oil Terminal handles nearly all its 3.3-3.5M bpd of exports; every cargo clears the Strait of Hormuz. With 20+ tankers hit near Hormuz since Dec 14, Iraq now trucks crude to Syria's Tartous port instead.",
+   "url": "https://strategicenergymap.org/facilities/basra-oil-terminal/",
+   "event_id": null,
+   "image": null,
+   "alt": null,
+   "video": null,
+   "tags": [
+    "MiddleEast",
+    "Iraq"
+   ],
+   "reply_to": null
   }
  ]
 }
